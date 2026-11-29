@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-28T15:16:48.502888+00:00",
-  "source_run_id": "60519079-46b8-4e7b-9ddd-f0b9e8fe4202",
+  "generated_at": "2026-11-29T15:18:52.812982+00:00",
+  "source_run_id": "05205f24-c86a-4d79-9ac7-41e799104d51",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
   "data": {
     "schema_version": 1,
-    "generated_at": "2026-11-28T15:16:48.288270+00:00",
+    "generated_at": "2026-11-29T15:18:52.572267+00:00",
     "matches": {
-      "c6ad5040eb7d5db1032da7fda936b0e7": {
+      "1c17267f77d11a1f1d72fe83ae1fd092": {
         "match": {
-          "match_id": "c6ad5040eb7d5db1032da7fda936b0e7",
+          "match_id": "1c17267f77d11a1f1d72fe83ae1fd092",
           "team1": "Australia",
           "team2": "England",
           "venue": "",
-          "time": "2026-11-29T08:15:00Z",
+          "time": "2026-12-02T08:15:00Z",
           "status": null
         },
         "prediction": {
@@ -24,8 +24,48 @@
           "predicted_first_innings": null
         },
         "market": {
-          "team1_implied_prob": 0.4495,
-          "team2_implied_prob": 0.5505,
+          "team1_implied_prob": 0.4737,
+          "team2_implied_prob": 0.5263,
+          "total_line": null
+        },
+        "venue": {},
+        "weather": {
+          "temperature": null,
+          "humidity": null,
+          "dew_flag": false,
+          "windspeed": null
+        },
+        "team_form": {
+          "team1": [],
+          "team2": []
+        },
+        "key_rivalries": [],
+        "top_props": [],
+        "data_status": {
+          "fixtures": "available",
+          "odds": "unavailable",
+          "weather": "unavailable",
+          "rivalries": "unavailable"
+        }
+      },
+      "6de8571872c8a400a0b01a7de5f16284": {
+        "match": {
+          "match_id": "6de8571872c8a400a0b01a7de5f16284",
+          "team1": "South Africa",
+          "team2": "Bangladesh",
+          "venue": "",
+          "time": "2026-12-01T08:00:00Z",
+          "status": null
+        },
+        "prediction": {
+          "team1_win_prob": 0.9856,
+          "team2_win_prob": 0.0144,
+          "predicted_total": null,
+          "predicted_first_innings": null
+        },
+        "market": {
+          "team1_implied_prob": 0.7979,
+          "team2_implied_prob": 0.2021,
           "total_line": null
         },
         "venue": {},

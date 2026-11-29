@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T15:16:48.306460+00:00",
-  "source_run_id": "60519079-46b8-4e7b-9ddd-f0b9e8fe4202",
+  "generated_at": "2026-11-29T15:18:52.597494+00:00",
+  "source_run_id": "05205f24-c86a-4d79-9ac7-41e799104d51",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
@@ -10,10 +10,21 @@
       "bet": "Australia ML",
       "type": "Match Winner",
       "model_prob": 0.9856,
-      "implied_prob": 0.4495,
-      "edge": 0.5361,
-      "dk_odds": "+110",
-      "kelly_stake": "10.9%",
+      "implied_prob": 0.4737,
+      "edge": 0.5119,
+      "dk_odds": "+100",
+      "kelly_stake": "11.5%",
+      "tier": "Elite Pick"
+    },
+    {
+      "match": "South Africa vs Bangladesh",
+      "bet": "South Africa ML",
+      "type": "Match Winner",
+      "model_prob": 0.9856,
+      "implied_prob": 0.7979,
+      "edge": 0.1877,
+      "dk_odds": "-525",
+      "kelly_stake": "18.5%",
       "tier": "Elite Pick"
     }
   ]
