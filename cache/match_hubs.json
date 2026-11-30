@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T15:18:52.812982+00:00",
-  "source_run_id": "05205f24-c86a-4d79-9ac7-41e799104d51",
+  "generated_at": "2026-11-30T18:48:20.162107+00:00",
+  "source_run_id": "96780875-7ef0-4d3f-9dac-9abdc425be73",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
   "data": {
     "schema_version": 1,
-    "generated_at": "2026-11-29T15:18:52.572267+00:00",
+    "generated_at": "2026-11-30T18:48:19.716344+00:00",
     "matches": {
       "1c17267f77d11a1f1d72fe83ae1fd092": {
         "match": {
@@ -18,14 +18,14 @@
           "status": null
         },
         "prediction": {
-          "team1_win_prob": 0.9856,
-          "team2_win_prob": 0.0144,
+          "team1_win_prob": 0.0599,
+          "team2_win_prob": 0.9401,
           "predicted_total": null,
           "predicted_first_innings": null
         },
         "market": {
-          "team1_implied_prob": 0.4737,
-          "team2_implied_prob": 0.5263,
+          "team1_implied_prob": 0.4843,
+          "team2_implied_prob": 0.5157,
           "total_line": null
         },
         "venue": {},
@@ -36,48 +36,130 @@
           "windspeed": null
         },
         "team_form": {
-          "team1": [],
-          "team2": []
-        },
-        "key_rivalries": [],
-        "top_props": [],
-        "data_status": {
-          "fixtures": "available",
-          "odds": "unavailable",
-          "weather": "unavailable",
-          "rivalries": "unavailable"
-        }
-      },
-      "6de8571872c8a400a0b01a7de5f16284": {
-        "match": {
-          "match_id": "6de8571872c8a400a0b01a7de5f16284",
-          "team1": "South Africa",
-          "team2": "Bangladesh",
-          "venue": "",
-          "time": "2026-12-01T08:00:00Z",
-          "status": null
-        },
-        "prediction": {
-          "team1_win_prob": 0.9856,
-          "team2_win_prob": 0.0144,
-          "predicted_total": null,
-          "predicted_first_innings": null
-        },
-        "market": {
-          "team1_implied_prob": 0.7979,
-          "team2_implied_prob": 0.2021,
-          "total_line": null
-        },
-        "venue": {},
-        "weather": {
-          "temperature": null,
-          "humidity": null,
-          "dew_flag": false,
-          "windspeed": null
-        },
-        "team_form": {
-          "team1": [],
-          "team2": []
+          "team1": [
+            {
+              "match_id": 1525661,
+              "date": "2026-10-27",
+              "innings": 4,
+              "opponent": "South Africa",
+              "result": "W",
+              "score": 429,
+              "opp_score": 329,
+              "wickets": 10,
+              "powerplay_runs": 40,
+              "death_economy": 7.5
+            },
+            {
+              "match_id": 1525661,
+              "date": "2026-10-27",
+              "innings": 2,
+              "opponent": "South Africa",
+              "result": "W",
+              "score": 429,
+              "opp_score": 329,
+              "wickets": 10,
+              "powerplay_runs": 40,
+              "death_economy": 7.5
+            },
+            {
+              "match_id": 1525660,
+              "date": "2026-10-18",
+              "innings": 3,
+              "opponent": "South Africa",
+              "result": "L",
+              "score": 99,
+              "opp_score": 425,
+              "wickets": 10,
+              "powerplay_runs": 24,
+              "death_economy": 3.25
+            },
+            {
+              "match_id": 1525660,
+              "date": "2026-10-18",
+              "innings": 2,
+              "opponent": "South Africa",
+              "result": "L",
+              "score": 99,
+              "opp_score": 425,
+              "wickets": 10,
+              "powerplay_runs": 24,
+              "death_economy": 3.25
+            },
+            {
+              "match_id": 1525659,
+              "date": "2026-10-09",
+              "innings": 3,
+              "opponent": "South Africa",
+              "result": "W",
+              "score": 390,
+              "opp_score": 284,
+              "wickets": 6,
+              "powerplay_runs": 36,
+              "death_economy": 12.0
+            }
+          ],
+          "team2": [
+            {
+              "match_id": 1496584,
+              "date": "2026-09-09",
+              "innings": 4,
+              "opponent": "Pakistan",
+              "result": "W",
+              "score": 453,
+              "opp_score": 133,
+              "wickets": 2,
+              "powerplay_runs": 43,
+              "death_economy": 11.25
+            },
+            {
+              "match_id": 1496584,
+              "date": "2026-09-09",
+              "innings": 2,
+              "opponent": "Pakistan",
+              "result": "W",
+              "score": 453,
+              "opp_score": 133,
+              "wickets": 10,
+              "powerplay_runs": 43,
+              "death_economy": 11.25
+            },
+            {
+              "match_id": 1496583,
+              "date": "2026-08-27",
+              "innings": 3,
+              "opponent": "Pakistan",
+              "result": "W",
+              "score": 290,
+              "opp_score": 110,
+              "wickets": 10,
+              "powerplay_runs": 42,
+              "death_economy": 13.0
+            },
+            {
+              "match_id": 1496583,
+              "date": "2026-08-27",
+              "innings": 1,
+              "opponent": "Pakistan",
+              "result": "W",
+              "score": 290,
+              "opp_score": 110,
+              "wickets": 10,
+              "powerplay_runs": 42,
+              "death_economy": 13.0
+            },
+            {
+              "match_id": 1496582,
+              "date": "2026-08-19",
+              "innings": 2,
+              "opponent": "Pakistan",
+              "result": "W",
+              "score": 409,
+              "opp_score": 171,
+              "wickets": 10,
+              "powerplay_runs": 27,
+              "death_economy": 9.0
+            }
+          ]
         },
         "key_rivalries": [],
         "top_props": [],
