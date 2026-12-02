@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T18:48:19.915596+00:00",
-  "source_run_id": "96780875-7ef0-4d3f-9dac-9abdc425be73",
+  "generated_at": "2026-12-02T01:45:30.541150+00:00",
+  "source_run_id": "47e58b2f-3274-4874-b0ed-a286d01fea67",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
@@ -9,11 +9,22 @@
       "match": "Australia vs England",
       "bet": "England ML",
       "type": "Match Winner",
-      "model_prob": 0.9401,
-      "implied_prob": 0.5157,
-      "edge": 0.4244,
-      "dk_odds": "-120",
-      "kelly_stake": "11.3%",
+      "model_prob": 0.9761,
+      "implied_prob": 0.4592,
+      "edge": 0.5169,
+      "dk_odds": "+105",
+      "kelly_stake": "11.0%",
+      "tier": "Elite Pick"
+    },
+    {
+      "match": "South Africa vs Bangladesh",
+      "bet": "South Africa ML",
+      "type": "Match Winner",
+      "model_prob": 0.9993,
+      "implied_prob": 0.8437,
+      "edge": 0.1556,
+      "dk_odds": "-900",
+      "kelly_stake": "21.0%",
       "tier": "Elite Pick"
     }
   ]
