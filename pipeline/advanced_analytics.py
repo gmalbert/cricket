@@ -85,6 +85,11 @@ def build_advanced_analytics(
             match_results = balls.drop_duplicates("match_id").copy()
             output["toss_advantage"] = _records(compute_toss_advantage(match_results))
             output["stadium_finals"] = build_stadium_finals(match_results)
+        else:
+            missing = ", ".join(sorted(result_columns - set(balls.columns)))
+            output["errors"].append(
+                f"result analytics: skipped — the ball-by-ball archive has no {missing} data"
+            )
     except Exception as exc:
         output["errors"].append(f"result analytics: {exc}")
     # Auction values are estimates only when the source has compatible fields.

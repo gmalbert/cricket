@@ -9,12 +9,21 @@ def classify_death_over_bowlers(pbp: pd.DataFrame, format_overs: int = 20) -> pd
     if pbp.empty:
         return pd.DataFrame()
     work = pbp.copy()
-    over_col = "over_num" if "over_num" in work else "over"
+    if "over_num" not in work.columns and "over" in work.columns:
+        work = work.rename(columns={"over": "over_num"})
+    if "over_num" not in work.columns and "ball" in work.columns:
+        # Cricsheet-style "O.B" delivery labels use a zero-based over index
+        # ("0.1" is the first ball of over 1). Normalise to 1-based over numbers.
+        over_index = pd.to_numeric(
+            work["ball"].astype(str).str.split(".").str[0], errors="coerce"
+        ).fillna(0)
+        work["over_num"] = over_index + 1
+    if "over_num" not in work.columns:
+        raise KeyError("over_num")
     run_col = "total_runs" if "total_runs" in work else "runs_off_bat"
-    ball_col = "ball" if "ball" in work else over_col
     dismissal_col = next((c for c in ("player_dismissed", "wicket_type") if c in work), None)
     threshold = 16 if format_overs == 20 else max(1, int(format_overs * 0.8))
-    work["is_death"] = pd.to_numeric(work[over_col], errors="coerce").fillna(0) >= threshold
+    work["is_death"] = pd.to_numeric(work["over_num"], errors="coerce").fillna(0) >= threshold
     work["_dismissal"] = work[dismissal_col].notna() if dismissal_col else False
     work["_legal"] = ~work.get("wides", pd.Series(0, index=work.index)).fillna(0).astype(float).gt(0)
     stats = []

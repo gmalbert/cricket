@@ -6,6 +6,7 @@ player-level aggregates needed for feature engineering.
 
 import io
 import logging
+import re
 import time
 import zipfile
 from datetime import UTC, datetime
@@ -15,6 +16,22 @@ import pandas as pd
 import requests
 
 from pipeline.competitions import get_competition
+
+
+def _match_csv_files(namelist: list[str]) -> list[str]:
+    """Return only per-match CSVs from a Cricsheet zip's file list.
+
+    Cricsheet zips now also ship an ``all_matches.csv`` aggregate alongside
+    the per-match files; parsing both would concatenate every delivery twice
+    and double every aggregate computed from the archive. Per-match files are
+    named ``<match_id>.csv`` (purely numeric), so prefer those and fall back
+    to name-based exclusion if the naming convention ever changes.
+    """
+    csvs = [name for name in namelist if name.endswith(".csv") and "_info" not in name]
+    per_match = [name for name in csvs if re.fullmatch(r"\d+\.csv", name.split("/")[-1])]
+    if per_match:
+        return per_match
+    return [name for name in csvs if not name.split("/")[-1].startswith("all_matches")]
 
 
 def _fallback_to_cache(cached_path: Path) -> pd.DataFrame:
@@ -144,8 +161,8 @@ def download_ipl_data() -> pd.DataFrame:
 
             frames = []
             with zipfile.ZipFile(io.BytesIO(resp.content)) as zf:
-                csv_files = [f for f in zf.namelist() if f.endswith(".csv") and "_info" not in f]
-                logger.info("Found %d CSV files in archive", len(csv_files))
+                csv_files = _match_csv_files(zf.namelist())
+                logger.info("Found %d per-match CSV files in archive", len(csv_files))
                 for name in csv_files:
                     try:
                         with zf.open(name) as f:
@@ -379,6 +396,8 @@ def compute_player_stats(bbb: pd.DataFrame) -> dict:
         agg_dict = {
             "runs": ("runs_off_bat", "sum"),
             "balls": ("runs_off_bat", "count"),
+            "sixes": ("runs_off_bat", lambda values: int((values == 6).sum())),
+            "fours": ("runs_off_bat", lambda values: int((values == 4).sum())),
         }
         # Only include start_date in aggregation if it exists
         if "start_date" in bbb.columns:
@@ -401,6 +420,12 @@ def compute_player_stats(bbb: pd.DataFrame) -> dict:
                 "recent_scores": scores,
                 "recent_avg": avg,
                 "recent_sr": sr,
+                # Career aggregates feed the season leaderboards
+                # (orange cap / most sixes) with verified archive totals.
+                "total_runs": int(grp["runs"].sum()),
+                "total_sixes": int(grp["sixes"].sum()),
+                "total_fours": int(grp["fours"].sum()),
+                "matches": int(len(grp)),
             }
 
     bowlers = {}
@@ -431,6 +456,10 @@ def compute_player_stats(bbb: pd.DataFrame) -> dict:
                 "wickets_last5": wickets_list,
                 "recent_economy": economy,
                 "recent_wickets_per_match": round(sum(wickets_list) / len(wickets_list), 2) if wickets_list else 0,
+                # Career aggregates feed the purple-cap leaderboard.
+                "total_wickets": int(grp["wickets"].sum()),
+                "balls": int(grp["balls"].sum()),
+                "matches": int(len(grp)),
             }
 
     return {"batters": batters, "bowlers": bowlers}
