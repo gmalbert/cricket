@@ -30,6 +30,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
+from utils.browser_time import format_eastern_timestamp  # noqa: E402,F401  (kept for parity docs)
 from utils.cache import (  # noqa: E402
     get_cache_metadata,
     is_cache_stale,
@@ -44,7 +45,6 @@ from utils.data import (  # noqa: E402
     get_batter_profile,
     get_bowler_profile,
 )
-from utils.browser_time import format_eastern_timestamp  # noqa: E402,F401  (kept for parity docs)
 
 DEFAULT_OUT = ROOT / "web" / "public" / "data"
 
