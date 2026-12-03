@@ -9,6 +9,8 @@ import os
 from datetime import datetime
 
 import requests
+
+from utils.redaction import redact_sensitive
 from dotenv import load_dotenv
 
 from pipeline.competitions import Competition, enabled_competitions, get_competition
@@ -192,9 +194,9 @@ def run() -> list[dict]:
             requested += 1
             matches.extend(parse_odds(fetch_odds_for_competition(competition)))
         except requests.HTTPError as exc:
-            logger.warning("Odds unavailable for %s: %s", competition.slug, exc)
+            logger.warning("Odds unavailable for %s: %s", competition.slug, redact_sensitive(exc))
         except Exception as exc:
-            logger.warning("Odds fetch failed for %s: %s", competition.slug, exc)
+            logger.warning("Odds fetch failed for %s: %s", competition.slug, redact_sensitive(exc))
     logger.info("Parsed odds for %d registered matches", len(matches))
     return matches
 

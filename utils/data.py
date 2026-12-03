@@ -353,17 +353,9 @@ def get_points_table():
 
 
 def get_model_performance():
-    """Return model performance metrics from cache.
-
-    In production mode, returns None if no cache exists.
-    In development mode, falls back to mock data.
-    """
+    """Return only persisted model performance; never simulate evaluation."""
     cached = load_cache_data_only("model_performance")
-    if cached:
-        return cached
-    if IS_PRODUCTION:
-        return None
-    return _mock_model_performance()
+    return cached or None
 
 
 def get_prediction_log():
@@ -372,15 +364,12 @@ def get_prediction_log():
     completed match where a prediction was made and the actual result
     was later reconciled automatically by the nightly pipeline.
 
-    In production mode, returns empty list if no cache exists.
-    In development mode, falls back to mock data.
+    Performance accounting never falls back to mock records.
     """
     cached = load_cache_data_only("prediction_log")
     if cached and len(cached) > 0:
         return cached
-    if IS_PRODUCTION:
-        return []
-    return _mock_prediction_log()
+    return []
 
 
 def get_matchup_edge_history():
@@ -391,15 +380,12 @@ def get_matchup_edge_history():
       - Edge-size bucket (0-3%, 3-6%, 6-10%, 10-15%, 15%+)
       - 30-game rolling ROI curve
 
-    In production mode, returns empty dict if no cache exists.
-    In development mode, falls back to mock data.
+    This surface never falls back to synthesized ROI history.
     """
     cached = load_cache_data_only("matchup_edge_history")
     if cached and cached.get("matchups"):
         return cached
-    if IS_PRODUCTION:
-        return {"matchups": []}
-    return _mock_matchup_edge_history()
+    return {"matchups": [], "status": "insufficient_real_price_history"}
 
 
 def get_playoff_probabilities():

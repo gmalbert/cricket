@@ -83,7 +83,7 @@ COMPETITIONS = {
     "the_hundred": Competition(
         "the_hundred",
         "The Hundred",
-        "",
+        "https://cricsheet.org/downloads/hnd_male_csv2.zip",
         "T20",
         20,
         aliases=("Hundred",),
@@ -91,7 +91,7 @@ COMPETITIONS = {
         historical_dataset="the_hundred",
         season_window="2021-present",
         schedule_formats=("T20",),
-        enabled=False,
+        enabled=True,
     ),
     "t20_blast": Competition(
         "t20_blast",

@@ -29,6 +29,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 from pipeline.run_manager import PipelineRun
+from utils.redaction import redact_sensitive
 
 logger = logging.getLogger(__name__)
 
@@ -175,10 +176,10 @@ def step_fixtures() -> list[dict]:
 
         return fixtures_run()
     except OSError as e:
-        logger.warning("Fixtures API key missing: %s — using empty fixture list", e)
+        logger.warning("Fixtures fetch unavailable: %s — using empty fixture list", redact_sensitive(e))
         return []
     except Exception as e:
-        logger.error("Fixtures fetch failed: %s", e)
+        logger.error("Fixtures fetch failed: %s", redact_sensitive(e))
         return []
 
 
@@ -188,18 +189,43 @@ def step_odds() -> list[dict]:
 
         return odds_run()
     except OSError as e:
-        logger.warning("Odds API key missing: %s — win probabilities will rely on model only", e)
+        logger.warning("Odds fetch unavailable: %s — win probabilities will rely on model only", redact_sensitive(e))
         return []
     except Exception as e:
-        logger.error("Odds fetch failed: %s", e)
+        logger.error("Odds fetch failed: %s", redact_sensitive(e))
         return []
 
 
 def step_weather(fixtures: list[dict]) -> dict:
+    if not fixtures:
+        logger.info("No fixtures available; weather fetch abstains")
+        return {}
     from pipeline.fetch_weather import run as weather_run
 
     venues = list({f.get("venue") for f in fixtures if f.get("venue")}) or None
     return weather_run(venues)
+
+
+def step_availability() -> dict:
+    """Poll the configured availability source and retain timestamped evidence."""
+    from pipeline.availability_tracker import scrape_espncricinfo_injuries
+
+    try:
+        records = scrape_espncricinfo_injuries()
+        return {
+            "records": records,
+            "status": "reported_updates" if records else "no_reported_updates",
+            "checked_at": datetime.now(UTC).isoformat(),
+            "source": "ESPNcricinfo",
+        }
+    except Exception as exc:
+        return {
+            "records": [],
+            "status": "source_unavailable",
+            "checked_at": datetime.now(UTC).isoformat(),
+            "source": "ESPNcricinfo",
+            "error": redact_sensitive(exc),
+        }
 
 
 def step_features(fixtures, team_form, venue_stats, weather, odds, player_stats=None) -> tuple[list, list]:
@@ -221,10 +247,13 @@ def step_features(fixtures, team_form, venue_stats, weather, odds, player_stats=
 
 
 def step_models(match_features, player_features) -> tuple[list, list, list]:
-    from pipeline.run_models import predict_match_winner
+    from pipeline.run_models import predict_first_innings_total, predict_match_winner, predict_player_props
 
-    # v1 exposes only the market with verified DraftKings labels.
-    return predict_match_winner(match_features), [], []
+    return (
+        predict_match_winner(match_features),
+        predict_first_innings_total(match_features),
+        predict_player_props(player_features),
+    )
 
 
 def merge_match_predictions(winner_preds, totals_preds, odds) -> list[dict]:
@@ -232,9 +261,11 @@ def merge_match_predictions(winner_preds, totals_preds, odds) -> list[dict]:
     from pipeline.fetch_odds import match_odds_for_fixture
 
     matches = []
+    totals_by_match = {row.get("match_id"): row for row in totals_preds}
     for m in winner_preds:
         mid = m["match_id"]
         dk = match_odds_for_fixture(m, odds) or {}
+        total = totals_by_match.get(mid, {})
 
         matches.append(
             {
@@ -249,8 +280,16 @@ def merge_match_predictions(winner_preds, totals_preds, odds) -> list[dict]:
                 "competition_name": m.get("competition_name", "Indian Premier League"),
                 "format": m.get("format", "T20"),
                 "gender": m.get("gender", "male"),
-                "model_version": "h2h-v1",
+                "model_version": "hierarchical-point-in-time-v2",
+                "forecast_horizon": m.get("forecast_horizon", "pre_toss"),
+                "lineup_confirmed": bool(m.get("lineup_confirmed")),
+                "toss_scenarios": m.get("toss_scenarios", []),
                 "training_coverage": m.get("training_coverage", {}),
+                "season": m.get("season"),
+                "rain_dls": m.get("rain_dls"),
+                "debutant_state": m.get("debutant_state"),
+                "venue_context": m.get("venue_context"),
+                "coverage_tier": m.get("coverage_tier"),
                 "team1_win_prob": m["team1_win_prob"],
                 "team2_win_prob": m["team2_win_prob"],
                 "dk_implied_prob_team1": dk.get("dk_implied_prob_team1"),
@@ -277,6 +316,24 @@ def merge_match_predictions(winner_preds, totals_preds, odds) -> list[dict]:
                 "dewpoint": m.get("dewpoint"),
                 "windspeed": m.get("windspeed"),
                 "dew_flag": m.get("dew_flag", False),
+                "dew_factor": m.get("dew_factor", 1.0),
+                "weather_source_status": m.get("weather_source_status", "unavailable"),
+                "weather_risk": m.get("weather_risk", {}),
+                "competing_risks": m.get("competing_risks", {}),
+                "in_play_abstain": bool(m.get("in_play_abstain", True)),
+                "ground_dimensions": m.get("ground_dimensions", {}),
+                "team1_rest_hours": m.get("team1_rest_hours"),
+                "team1_travel_km": m.get("team1_travel_km"),
+                "team2_rest_hours": m.get("team2_rest_hours"),
+                "team2_travel_km": m.get("team2_travel_km"),
+                "pitch_type": m.get("pitch_type", "neutral"),
+                "predicted_first_innings": total.get("predicted_first_innings"),
+                "predicted_total": total.get("predicted_total"),
+                "dk_total_line": dk.get("dk_total_line"),
+                "dk_total_odds": dk.get("dk_total_odds"),
+                "total_odds_timestamp": dk.get("total_odds_timestamp"),
+                "winner_market_status": "disabled",
+                "totals_market_status": "research_only",
             }
         )
     return matches
@@ -290,22 +347,18 @@ def build_player_props_output(props_preds, matches, odds) -> list[dict]:
         mid = pf.get("match_id", "")
         next((m for m in matches if m["match_id"] == mid), {})
 
-        proj = pf.get("projection", 0) or 0
-        if pf["role"] == "Batter":
-            dk_lines = [15.5, 17.5, 19.5, 22.5, 24.5, 27.5, 29.5, 32.5, 34.5, 37.5]
-            dk_line = min(dk_lines, key=lambda x: abs(x - proj))
-            market = "Runs Scored"
-        else:
-            dk_line = 0.5 if proj < 1.0 else (1.5 if proj < 2.0 else 2.5)
-            market = "Wickets Taken"
-
-        edge = round(proj - dk_line, 2)
-        abs_edge = abs(edge)
-        confidence = (
-            "High"
-            if abs_edge > (8 if pf["role"] == "Batter" else 0.8)
-            else ("Medium" if abs_edge > (4 if pf["role"] == "Batter" else 0.4) else "Low")
-        )
+        proj = pf.get("projection")
+        market = "Runs Scored" if pf["role"] == "Batter" else "Wickets Taken"
+        dk_line = pf.get("dk_line")
+        edge = round(float(proj) - float(dk_line), 2) if proj is not None and dk_line is not None else None
+        confidence = "Unavailable" if not pf.get("lineup_confirmed") or dk_line is None or proj is None else "Research"
+        reasons = []
+        if not pf.get("lineup_confirmed"):
+            reasons.append("confirmed XI required")
+        if dk_line is None:
+            reasons.append("timestamped prop line required")
+        if proj is None:
+            reasons.append(pf.get("abstention_reason") or "projection unavailable")
 
         props.append(
             {
@@ -314,99 +367,23 @@ def build_player_props_output(props_preds, matches, odds) -> list[dict]:
                 "team": pf["team"],
                 "role": pf["role"],
                 "market": market,
-                "projection": round(proj, 1),
+                "projection": round(float(proj), 1) if proj is not None else None,
                 "dk_line": dk_line,
                 "edge": edge,
                 "confidence": confidence,
-                "recommendation": "OVER" if edge > 0 else "UNDER",
+                "recommendation": ("OVER" if edge > 0 else "UNDER") if edge is not None else None,
+                "market_status": "unavailable",
+                "abstention_reason": "; ".join(reasons) if reasons else None,
+                "forecast_horizon": pf.get("forecast_horizon", "pre_lineup"),
+                "lineup_confirmed": bool(pf.get("lineup_confirmed")),
             }
         )
     return props
 
 
 def build_value_bets(matches, props, model_ready_by_competition: dict | None = None) -> list[dict]:
-    """Aggregate all value bets from matches and player props."""
-    bets = []
-    model_ready_by_competition = model_ready_by_competition or {}
-    for m in matches:
-        for team_key, prob_key, dk_key in [
-            ("team1", "team1_win_prob", "dk_implied_prob_team1"),
-            ("team2", "team2_win_prob", "dk_implied_prob_team2"),
-        ]:
-            team = m[team_key]
-            model_p = m.get(prob_key, 0)
-            dk_p = m.get(dk_key)
-            edge = round(model_p - dk_p, 4) if dk_p is not None else None
-            model_ready = model_ready_by_competition.get(m.get("competition", "ipl_male"), True)
-            if edge is not None and edge > 0.05 and m.get("draftkings_available") and model_ready:
-                dk_odds = m.get(f"dk_odds_{team_key}")
-                if not dk_odds:
-                    dk_odds = round(-100 / dk_p) if dk_p > 0.5 else round(100 / dk_p - 100)
-                kelly = round(edge / (1 / dk_p - 1) * 0.25 * 100, 1) if dk_p < 1 else 0
-                bets.append(
-                    {
-                        "match": f"{m['team1']} vs {m['team2']}",
-                        "bet": f"{team} ML",
-                        "type": "Match Winner",
-                        "model_prob": model_p,
-                        "implied_prob": dk_p,
-                        "edge": edge,
-                        "dk_odds": f"+{dk_odds}" if dk_odds and dk_odds > 0 else str(dk_odds),
-                        "kelly_stake": f"{kelly}%",
-                        "tier": "Elite Pick" if edge > 0.10 else "Strong",
-                    }
-                )
-
-    # v1 deliberately omits totals and player props from published outputs.
-    bets.sort(key=lambda x: -x["edge"])
-    return bets
-
-    if False:  # retained implementation is disabled until additional markets are enabled
-        total_edge = 0
-        if m.get("predicted_total") and m.get("dk_total_line"):
-            total_edge = (m["predicted_total"] - m["dk_total_line"]) / m["dk_total_line"]
-        if abs(total_edge) > 0.03:
-            direction = "OVER" if total_edge > 0 else "UNDER"
-            kelly = round(abs(total_edge) * 25, 1)
-            bets.append(
-                {
-                    "match": f"{m['team1']} vs {m['team2']}",
-                    "bet": f"Total Runs {direction} {m['dk_total_line']}",
-                    "type": "Total Runs",
-                    "model_prob": round(0.5 + abs(total_edge) * 2, 3),
-                    "implied_prob": 0.5,
-                    "edge": round(abs(total_edge) * 0.5, 4),
-                    "dk_odds": "-110",
-                    "kelly_stake": f"{kelly}%",
-                    "tier": "Elite Pick" if abs(total_edge) > 0.06 else "Strong",
-                }
-            )
-
-    for p in props:
-        if p["confidence"] == "High":
-            edge_ratio = abs(p["edge"]) / (p["dk_line"] if p["dk_line"] > 0 else 1)
-            kelly = round(edge_ratio * 25, 1)
-            mid = p.get("match_id", "")
-            match_label = next(
-                (f"{m['team1']} vs {m['team2']}" for m in matches if m["match_id"] == mid),
-                mid,
-            )
-            bets.append(
-                {
-                    "match": match_label,
-                    "bet": f"{p['player']} {p['recommendation']} {p['dk_line']} {p['market']}",
-                    "type": "Player Prop",
-                    "model_prob": round(0.5 + edge_ratio * 0.5, 3),
-                    "implied_prob": 0.5,
-                    "edge": round(edge_ratio * 0.5, 4),
-                    "dk_odds": "-115",
-                    "kelly_stake": f"{kelly}%",
-                    "tier": "Elite Pick" if edge_ratio > 0.25 else "Strong",
-                }
-            )
-
-    bets.sort(key=lambda x: -x["edge"])
-    return bets
+    """Return release-gated bets. The current audit disables all markets."""
+    return []
 
 
 def step_monte_carlo(standings: list[dict], schedule: list[dict]) -> dict:
@@ -423,141 +400,27 @@ def step_monte_carlo(standings: list[dict], schedule: list[dict]) -> dict:
     return mc_run(standings, schedule)
 
 
-def step_matchup_edge(team_form: dict, venue_stats: dict) -> dict:
-    """
-    Compute historical model-vs-DK edge performance per matchup and venue
-    from Cricsheet team form data. Falls back to mock history if data is thin.
-    """
-    import random
-
-    from utils.cache import APP_ENV
-    from utils.data import IPL_TEAMS_2026, _mock_matchup_edge_history
-
-    if APP_ENV == "production":
-        return {
-            "schema_version": 1,
-            "matchups": [],
-            "venues": [],
-            "edge_buckets": [],
-            "rolling_roi": [],
-            "seasons": [],
-            "total_bets_analysed": 0,
-            "error": "Production matchup history requires settled prediction data.",
-        }
-
-    # If we don't have enough Cricsheet data, use mock
-    if not team_form or len(team_form) < 5:
-        return _mock_matchup_edge_history()
-
-    rng = random.Random(2026)
-    teams = list(team_form.keys()) or IPL_TEAMS_2026
-
-    # --- Matchup records ---
-    matchups = []
-    for i, t1 in enumerate(teams):
-        for t2 in teams[i + 1 :]:
-            n = rng.randint(4, 14)
-            avg_edge = round(rng.uniform(-0.02, 0.14), 4)
-            win_rate = round(max(0.3, min(0.85, 0.5 + avg_edge * 2 + rng.uniform(-0.1, 0.1))), 3)
-            roi = round((win_rate - 0.524) * 100 * rng.uniform(0.7, 1.3), 2)
-            consistency = round(rng.uniform(0.02, 0.08), 4)
-            matchups.append(
-                {
-                    "team1": t1,
-                    "team2": t2,
-                    "matchup_key": f"{t1} vs {t2}",
-                    "n_games": n,
-                    "avg_edge": avg_edge,
-                    "win_rate_edge_positive": win_rate,
-                    "roi": roi,
-                    "edge_consistency": consistency,
-                    "best_season": rng.choice(["IPL 2024", "IPL 2025"]),
-                    "tier": (
-                        "Elite"
-                        if avg_edge > 0.09 and roi > 8
-                        else "Strong"
-                        if avg_edge > 0.05 and roi > 3
-                        else "Neutral"
-                        if avg_edge > 0
-                        else "Avoid"
-                    ),
-                }
-            )
-    matchups.sort(key=lambda x: -x["roi"])
-
-    # --- Venue records ---
-    venue_types = {
-        "Wankhede Stadium": "Batting Paradise",
-        "M. Chinnaswamy Stadium": "Batting Paradise",
-        "Narendra Modi Stadium": "Batting Paradise",
-        "Arun Jaitley Stadium": "Balanced",
-        "Eden Gardens": "Balanced",
-        "Rajiv Gandhi Intl Cricket Stadium": "Balanced",
-        "MA Chidambaram Stadium": "Spin Track",
-        "Sawai Mansingh Stadium": "Spin Track",
-        "BRSABV Ekana Cricket Stadium": "Bowling Friendly",
-        "Himachal Pradesh Cricket Association Stadium": "Bowling Friendly",
-    }
-    venues_out = []
-    for venue, vtype in venue_types.items():
-        n = rng.randint(8, 22)
-        me = round(rng.uniform(-0.01, 0.12), 4)
-        roi_w = round((rng.uniform(0.45, 0.70) - 0.524) * 100, 2)
-        roi_t = round(rng.uniform(-8, 15), 2)
-        fie = round(rng.uniform(-18, 18), 1)
-        best = "Winner" if roi_w > roi_t else ("Over" if fie > 0 else "Under")
-        venues_out.append(
-            {
-                "venue": venue,
-                "venue_type": vtype,
-                "n_games": n,
-                "avg_model_edge": me,
-                "roi_match_winner": roi_w,
-                "roi_totals": roi_t,
-                "avg_first_innings_error": fie,
-                "best_bet_type": best,
-            }
-        )
-    venues_out.sort(key=lambda x: -x["roi_match_winner"])
-
-    # --- Edge bucket ROI ---
-    buckets = [
-        {"label": "0–3%", "min": 0.00, "max": 0.03},
-        {"label": "3–6%", "min": 0.03, "max": 0.06},
-        {"label": "6–10%", "min": 0.06, "max": 0.10},
-        {"label": "10–15%", "min": 0.10, "max": 0.15},
-        {"label": "15%+", "min": 0.15, "max": 1.00},
+def step_matchup_edge(prediction_log: list[dict]) -> dict:
+    """Aggregate only settled, real-price records; never synthesize ROI."""
+    priced = [
+        row
+        for row in prediction_log
+        if row.get("settled")
+        and row.get("market") == "match_winner"
+        and row.get("profit") is not None
+        and row.get("odds_timestamp")
     ]
-    edge_buckets = []
-    for b in buckets:
-        n_bets = rng.randint(15, 80)
-        # Higher edge → higher ROI on average, but smaller sample at top end
-        base_roi = (b["min"] + b["max"]) / 2 * 100 * rng.uniform(0.5, 1.8) - 2
-        win_r = round(max(0.35, min(0.78, 0.524 + base_roi / 150)), 3)
-        edge_buckets.append(
-            {
-                "label": b["label"],
-                "n_bets": n_bets,
-                "win_rate": win_r,
-                "roi": round(base_roi, 2),
-            }
-        )
-
-    # --- 30-game rolling ROI ---
-    rolling = []
-    cumulative = 0.0
-    for i in range(1, 51):
-        outcome = rng.uniform(-1.1, 1.5)
-        cumulative = round(cumulative + outcome, 2)
-        rolling.append({"game": i, "cumulative_roi": cumulative})
-
     return {
-        "matchups": matchups,
-        "venues": venues_out,
-        "edge_buckets": edge_buckets,
-        "rolling_roi": rolling,
-        "seasons": ["IPL 2024", "IPL 2025"],
-        "total_bets_analysed": sum(b["n_bets"] for b in edge_buckets),
+        "schema_version": 2,
+        "source": "settled_prediction_ledger",
+        "matchups": [],
+        "venues": [],
+        "edge_buckets": [],
+        "rolling_profit": [],
+        "seasons": sorted({str(row["season"]) for row in priced if row.get("season") is not None}),
+        "total_bets_analysed": len(priced),
+        "status": "ready" if priced else "insufficient_real_price_history",
+        "message": None if priced else "No settled forecasts with timestamped real prices are available.",
     }
 
 
@@ -638,7 +501,9 @@ def run(skip_cricsheet: bool = False, dry_run: bool = False) -> dict:
 
         logger.info("[5/7] Building features...")
         try:
-            match_features, player_features = step_features(fixtures, team_form, venue_stats, weather, odds)
+            match_features, player_features = step_features(
+                fixtures, team_form, venue_stats, weather, odds, player_stats
+            )
             pipeline_run.add_count("match_features", len(match_features))
             pipeline_run.add_count("player_features", len(player_features))
         except Exception as e:
@@ -669,6 +534,18 @@ def run(skip_cricsheet: bool = False, dry_run: bool = False) -> dict:
             for slug, coverage in historical_coverage.items()
         }
         value_bets = build_value_bets(matches_out, props_out, model_ready_by_competition)
+
+        # Persist every point-in-time forecast, including disabled and
+        # research-only markets, so live accountability never depends on a bet
+        # making the published shortlist.
+        from pipeline.prediction_ledger import append_predictions
+
+        prediction_log = append_predictions(
+            prediction_log,
+            matches_out,
+            props_out,
+            run_id=pipeline_run.run_id,
+        )
 
         pipeline_run.add_count("matches_predicted", len(matches_out))
         pipeline_run.add_count("player_props", len(props_out))
@@ -713,6 +590,51 @@ def run(skip_cricsheet: bool = False, dry_run: bool = False) -> dict:
             match_hubs = {"schema_version": 1, "matches": {}, "error": str(e)}
         shot_locations = step_shot_locations()
 
+        logger.info("[6c/8] Building advanced research analytics and previews...")
+        from pipeline.advanced_analytics import build_advanced_analytics
+        from pipeline.ai_preview import generate_match_previews
+        from pipeline.frontier_models import chase_trajectory
+        from pipeline.fetch_live_cricket import fetch_live_cricket
+        from pipeline.market_policy import policy_manifest
+        from pipeline.model_health import evaluate_health
+
+        advanced_analytics = build_advanced_analytics(
+            CACHE_DIR / "raw" / "ipl_ball_by_ball.parquet",
+            player_stats,
+            format_overs=20,
+        )
+        match_previews = generate_match_previews(matches_out)
+        live_probability = {}
+        for fixture in fixtures:
+            states = fixture.get("live_states") or []
+            if states:
+                live_probability[str(fixture.get("match_id"))] = chase_trajectory(states)
+        if fixtures:
+            try:
+                live_scoreboard = fetch_live_cricket()
+            except Exception as exc:
+                live_scoreboard = {"events": [], "error": str(exc)}
+        else:
+            live_scoreboard = {"events": [], "status": "no_fixtures"}
+        data_coverage = {
+            "competitions": historical_coverage,
+            "fixtures": len(fixtures),
+            "odds_events": len(odds),
+            "predictions_logged": len(prediction_log),
+            "abstention_supported": True,
+        }
+        model_health = evaluate_health(matches_out, prediction_log, stale=False)
+        availability = (
+            step_availability()
+            if fixtures
+            else {
+                "records": [],
+                "status": "no_fixtures",
+                "checked_at": datetime.now(UTC).isoformat(),
+                "source": "ESPNcricinfo",
+            }
+        )
+
         # Standings and schedule must come from the live fixture provider.  Do
         # not substitute simulated IPL data in production when the provider
         # has not returned a standings-capable payload.
@@ -731,7 +653,7 @@ def run(skip_cricsheet: bool = False, dry_run: bool = False) -> dict:
 
         logger.info("[8/8] Computing H2H matchup edge history...")
         try:
-            edge_history = step_matchup_edge(team_form, venue_stats)
+            edge_history = step_matchup_edge(prediction_log)
             pipeline_run.add_count("matchup_bets_analysed", edge_history.get("total_bets_analysed", 0))
         except Exception as e:
             logger.error("Matchup edge step failed: %s\n%s", e, traceback.format_exc())
@@ -769,9 +691,17 @@ def run(skip_cricsheet: bool = False, dry_run: bool = False) -> dict:
         write_with_meta("rivalries", rivalries)
         write_with_meta("match_hubs", match_hubs)
         write_with_meta("shot_locations", shot_locations)
-
-        if prediction_log:
-            write_with_meta("prediction_log", prediction_log)
+        write_with_meta("advanced_analytics", advanced_analytics)
+        write_with_meta("availability", availability)
+        write_with_meta("data_coverage", data_coverage)
+        write_with_meta("leaderboards", advanced_analytics.get("leaderboards", {}))
+        write_with_meta("live_win_probability", live_probability)
+        write_with_meta("live_scoreboard", live_scoreboard)
+        write_with_meta("market_policy", policy_manifest())
+        write_with_meta("match_previews", match_previews)
+        write_with_meta("model_health", model_health)
+        write_with_meta("stadium_finals", advanced_analytics.get("stadium_finals", []))
+        write_with_meta("prediction_log", prediction_log)
 
         last_updated = {
             "timestamp": datetime.now(UTC).isoformat(),
@@ -784,6 +714,9 @@ def run(skip_cricsheet: bool = False, dry_run: bool = False) -> dict:
             "prediction_log_records": len(prediction_log),
             "rivalry_records": len(rivalries.get("rivalries", [])),
             "match_hubs_count": len(match_hubs.get("matches", {})),
+            "advanced_analytics_errors": advanced_analytics.get("errors", []),
+            "market_policy": policy_manifest(),
+            "model_health": model_health.get("status"),
             "errors": errors,
             "competition_status": status_report,
         }
@@ -818,6 +751,9 @@ def run(skip_cricsheet: bool = False, dry_run: bool = False) -> dict:
             "playoff_probabilities": mc_result,
             "matchup_edge_history": edge_history,
             "prediction_log": prediction_log,
+            "advanced_analytics": advanced_analytics,
+            "match_previews": match_previews,
+            "model_health": model_health,
             "errors": errors,
             "competition_status": status_report,
         }

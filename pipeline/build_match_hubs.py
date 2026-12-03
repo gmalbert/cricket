@@ -59,10 +59,20 @@ def build_match_hubs(
             reverse=True,
         )[:5]
         hubs[match_id] = {
-            "match": {key: match.get(key) for key in ("match_id", "team1", "team2", "venue", "time", "status")},
+            "match": {
+                key: match.get(key)
+                for key in (
+                    "match_id", "team1", "team2", "venue", "time", "status", "format",
+                    "competition", "competition_name", "lineup_confirmed", "forecast_horizon",
+                    "toss_winner", "toss_decision",
+                )
+            },
             "prediction": {
                 key: match.get(key)
-                for key in ("team1_win_prob", "team2_win_prob", "predicted_total", "predicted_first_innings")
+                for key in (
+                    "team1_win_prob", "team2_win_prob", "predicted_total", "predicted_first_innings",
+                    "toss_scenarios", "winner_market_status", "totals_market_status",
+                )
             },
             "market": {
                 "team1_implied_prob": match.get("dk_implied_prob_team1"),
@@ -76,9 +86,11 @@ def build_match_hubs(
             "top_props": top_props,
             "data_status": {
                 "fixtures": "available",
-                "odds": "available" if match.get("dk_total_line") is not None else "unavailable",
+                "h2h_odds": "available" if match.get("draftkings_available") else "unavailable",
+                "totals_odds": "available" if match.get("dk_total_line") is not None else "unavailable",
                 "weather": "available" if match.get("temperature") is not None else "unavailable",
                 "rivalries": "available" if selected_rivalries else "unavailable",
+                "playing_xi": "available" if match.get("lineup_confirmed") else "unconfirmed",
             },
         }
     return {

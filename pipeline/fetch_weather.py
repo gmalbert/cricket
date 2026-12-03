@@ -78,11 +78,20 @@ def fetch_venue_weather(lat: float, lon: float, match_hour_utc: int = DEFAULT_MA
     params = {
         "latitude": lat,
         "longitude": lon,
-        "hourly": "temperature_2m,relative_humidity_2m,windspeed_10m,dewpoint_2m",
+        "hourly": "temperature_2m,relative_humidity_2m,windspeed_10m,dewpoint_2m,precipitation_probability",
         "forecast_days": 2,
         "timezone": "UTC",
     }
-    _fallback = {"temperature": 28, "humidity": 60, "windspeed": 10, "dewpoint": 15, "dew_flag": False}
+    unavailable = {
+        "temperature": None,
+        "humidity": None,
+        "windspeed": None,
+        "dewpoint": None,
+        "precipitation_probability": None,
+        "dew_flag": None,
+        "source_status": "unavailable",
+        "observed_at": None,
+    }
     data: dict = {}
     last_exc: Exception | None = None
     session = _get_session()
@@ -104,7 +113,7 @@ def fetch_venue_weather(lat: float, lon: float, match_hour_utc: int = DEFAULT_MA
                 time.sleep(wait_time)
     else:
         logger.warning("Open-Meteo request failed after %d attempts: %s", _MAX_RETRIES, last_exc)
-        return _fallback
+        return unavailable
 
     hourly = data.get("hourly", {})
     times = hourly.get("time", [])
@@ -112,6 +121,7 @@ def fetch_venue_weather(lat: float, lon: float, match_hour_utc: int = DEFAULT_MA
     humidities = hourly.get("relative_humidity_2m", [])
     winds = hourly.get("windspeed_10m", [])
     dewpoints = hourly.get("dewpoint_2m", [])
+    precipitation = hourly.get("precipitation_probability", [])
 
     today = datetime.now(UTC).strftime("%Y-%m-%d")
     target_time = f"{today}T{match_hour_utc:02d}:00"
@@ -128,23 +138,31 @@ def fetch_venue_weather(lat: float, lon: float, match_hour_utc: int = DEFAULT_MA
         if idx is None:
             idx = 0
 
-    def safe_get(lst, i, default):
-        return lst[i] if lst and i < len(lst) else default
+    def safe_get(lst, i):
+        return lst[i] if lst and i is not None and i < len(lst) else None
 
-    temperature = safe_get(temps, idx, 28)
-    humidity = safe_get(humidities, idx, 60)
-    windspeed = safe_get(winds, idx, 10)
-    dewpoint = safe_get(dewpoints, idx, 15)
+    temperature = safe_get(temps, idx)
+    humidity = safe_get(humidities, idx)
+    windspeed = safe_get(winds, idx)
+    dewpoint = safe_get(dewpoints, idx)
+    precipitation_probability = safe_get(precipitation, idx)
 
     is_evening = match_hour_utc >= 13
-    dew_flag = bool(humidity > 75 and is_evening)
+    dew_flag = bool(humidity > 75 and is_evening) if humidity is not None else None
 
     return {
-        "temperature": round(temperature, 1),
-        "humidity": int(humidity),
-        "windspeed": round(windspeed, 1),
-        "dewpoint": round(dewpoint, 1),
+        "temperature": round(float(temperature), 1) if temperature is not None else None,
+        "humidity": int(humidity) if humidity is not None else None,
+        "windspeed": round(float(windspeed), 1) if windspeed is not None else None,
+        "dewpoint": round(float(dewpoint), 1) if dewpoint is not None else None,
         "dew_flag": dew_flag,
+        "precipitation_probability": (
+            round(float(precipitation_probability) / 100, 4)
+            if precipitation_probability is not None
+            else None
+        ),
+        "source_status": "forecast",
+        "observed_at": datetime.now(UTC).isoformat(),
     }
 
 
@@ -160,7 +178,16 @@ def fetch_all_venue_weather(venues: list[str] | None = None, match_hour_utc: int
             coords = VENUE_COORDS.get(short)
         if not coords:
             logger.warning("No coordinates found for venue: %s", name)
-            results[name] = {"temperature": 28, "humidity": 60, "windspeed": 10, "dew_flag": False}
+            results[name] = {
+                "temperature": None,
+                "humidity": None,
+                "windspeed": None,
+                "dewpoint": None,
+                "precipitation_probability": None,
+                "dew_flag": None,
+                "source_status": "unavailable",
+                "observed_at": None,
+            }
             continue
         logger.info("Fetching weather for %s", name)
         results[name] = fetch_venue_weather(coords["lat"], coords["lon"], match_hour_utc)

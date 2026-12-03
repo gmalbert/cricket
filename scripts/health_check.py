@@ -18,6 +18,7 @@ if hasattr(sys.stdout, "reconfigure"):
 # Add project root to path
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
+from pipeline.model_health import run_health_check
 from utils.cache import APP_ENV, get_cache_metadata, is_cache_stale, is_mock_data
 from utils.data import get_competition_status
 
@@ -161,6 +162,17 @@ def check_api_keys() -> tuple[HealthStatus, str]:
     return HealthStatus.OK, "API keys configured"
 
 
+def check_model_health() -> tuple[HealthStatus, str]:
+    """Check calibration, CLV, settlement volume, and release gates."""
+    result = run_health_check(persist=False)
+    flags = ", ".join(result.get("flags", [])) or "no degradation flags"
+    if result.get("status") == "DEGRADED":
+        return HealthStatus.CRITICAL, f"Model degraded: {flags}"
+    if result.get("status") == "WARNING":
+        return HealthStatus.WARNING, f"Model evidence incomplete: {flags}"
+    return HealthStatus.OK, "Model calibration, CLV, and freshness checks healthy"
+
+
 def main():
     """Run all health checks and report status."""
     print("=" * 60)
@@ -175,6 +187,7 @@ def main():
         ("Competition Status", check_competition_status),
         ("Required Cache Files", check_required_cache_files),
         ("Pipeline Errors", check_pipeline_errors),
+        ("Model Health", check_model_health),
         ("API Keys", check_api_keys),
     ]
 

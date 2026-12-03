@@ -34,6 +34,20 @@ def render() -> None:
     c2.metric(match.get("team2", "Team 2"), _percent(prediction.get("team2_win_prob")))
     c3.metric("Projected total", prediction.get("predicted_total") or "N/A")
     c4.metric("Market total", market.get("total_line") or "N/A")
+    st.warning("Winner market: disabled · Totals: research-only · Staking: flat paper only")
+
+    scenarios = prediction.get("toss_scenarios", [])
+    if scenarios and not match.get("toss_winner"):
+        st.subheader("Playing-XI / toss scenarios")
+        decisions = [row["decision"] for row in scenarios]
+        decision = st.segmented_control("Assumed toss decision", decisions, default=decisions[0])
+        selected = next(row for row in scenarios if row["decision"] == decision)
+        st.metric(
+            f"{match.get('team1', 'Team 1')} scenario probability",
+            _percent(selected.get("team1_probability")),
+        )
+        if not match.get("lineup_confirmed"):
+            st.info("Playing XI is unconfirmed; player-level forecasts abstain.")
 
     st.subheader("Conditions")
     venue, weather = hub.get("venue", {}), hub.get("weather", {})
@@ -81,3 +95,12 @@ def render() -> None:
     unavailable = [name for name, status in hub.get("data_status", {}).items() if status != "available"]
     if unavailable:
         st.caption("Unavailable cached inputs: " + ", ".join(unavailable) + ".")
+
+    previews = load_cache_data_only("match_previews") or {}
+    preview = previews.get(match_id)
+    if preview:
+        st.subheader("Automated preview")
+        st.write(preview.get("text", ""))
+        provider = preview.get("provider", "deterministic")
+        model = f" · {preview['model']}" if preview.get("model") else ""
+        st.caption(f"Provider: {provider}{model}")

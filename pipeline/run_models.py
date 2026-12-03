@@ -35,6 +35,13 @@ MATCH_WINNER_FEATURES = [
     "is_home_ground_t2",
     "toss_winner_is_team1",
     "toss_decision_bat",
+    "format_overs",
+    "format_code",
+    "pitch_type_encoded",
+    "pitch_degradation",
+    "dew_factor",
+    "team1_hierarchical_strength",
+    "team2_hierarchical_strength",
 ]
 
 TOTAL_RUNS_FEATURES = [
@@ -47,6 +54,10 @@ TOTAL_RUNS_FEATURES = [
     "humidity",
     "dew_flag",
     "is_home_ground_t1",
+    "format_overs",
+    "pitch_type_encoded",
+    "pitch_degradation",
+    "dew_factor",
 ]
 
 
@@ -191,20 +202,24 @@ def predict_player_props(player_features: list[dict]) -> list[dict]:
     results = []
     for pf in player_features:
         if pf["role"] == "Batter":
-            recent_avg = pf.get("recent_avg") or 0
+            recent_avg = pf.get("recent_avg")
+            if recent_avg is None:
+                results.append({**pf, "projection": None, "market": "Runs Scored", "abstention_reason": "No point-in-time batting history"})
+                continue
             venue_factor = 1.0
             if pf.get("venue_avg_first_innings"):
                 venue_factor = pf["venue_avg_first_innings"] / 165
             home_boost = 1.05 if pf.get("is_home") else 1.0
             proj = round(recent_avg * venue_factor * home_boost, 1)
-            proj = max(5.0, proj)
             results.append({**pf, "projection": proj, "market": "Runs Scored"})
 
         elif pf["role"] == "Bowler":
-            recent_wpm = pf.get("recent_wickets_pm") or 0
+            recent_wpm = pf.get("recent_wickets_pm")
+            if recent_wpm is None:
+                results.append({**pf, "projection": None, "market": "Wickets Taken", "abstention_reason": "No point-in-time bowling history"})
+                continue
             pitch_bonus = 1.15 if pf.get("pitch_type") in ("turning", "seaming") else 1.0
             proj = round(recent_wpm * pitch_bonus, 2)
-            proj = max(0.3, proj)
             results.append({**pf, "projection": proj, "market": "Wickets Taken"})
 
     logger.info("Player prop predictions generated for %d players", len(results))
@@ -212,7 +227,7 @@ def predict_player_props(player_features: list[dict]) -> list[dict]:
 
 
 def _build_match_training_set(bbb: pd.DataFrame) -> pd.DataFrame | None:
-    """Build match-level training features + labels from ball-by-ball data."""
+    """Build match features using only games completed before each target."""
     required = {"match_id", "innings", "batting_team", "bowling_team", "runs_off_bat", "extras", "venue", "start_date"}
     if not required.issubset(bbb.columns):
         logger.warning("Missing columns for training: %s", required - set(bbb.columns))
@@ -238,44 +253,56 @@ def _build_match_training_set(bbb: pd.DataFrame) -> pd.DataFrame | None:
     ).rename(columns={"batting_team": "team1", "total": "team1_score"})
 
     matches["team1_won"] = (matches["team1_score"] > matches["team2_score"]).astype(int)
-
-    team_rolling = {}
-    for team in pd.concat([matches["team1"], matches["team2"]]).unique():
-        t1_games = matches[matches["team1"] == team].sort_values("start_date")
-        t2_games = matches[matches["team2"] == team].sort_values("start_date")
-        scores = pd.concat(
-            [
-                t1_games[["start_date", "team1_score"]].rename(columns={"team1_score": "score"}),
-                t2_games[["start_date", "team2_score"]].rename(columns={"team2_score": "score"}),
-            ]
-        ).sort_values("start_date")
-        team_rolling[team] = scores["score"].rolling(5, min_periods=1).mean().values
-        if len(team_rolling[team]) > 0:
-            team_rolling[team] = dict(zip(scores.index, team_rolling[team]))
-
+    matches = matches.sort_values(["start_date", "match_id"]).reset_index(drop=True)
+    team_scores: dict[str, list[float]] = {}
+    team_wins: dict[str, list[int]] = {}
+    venue_totals: dict[str, list[float]] = {}
     rows = []
     for _, row in matches.iterrows():
-        rows.append(
-            {
-                "team1_avg_score_last5": float(row["team1_score"]),
-                "team2_avg_score_last5": float(row["team2_score"]),
-                "team1_powerplay_avg": float(row["team1_score"]) * 0.35,
-                "team2_powerplay_avg": float(row["team2_score"]) * 0.35,
-                "team1_death_economy": float(row["team1_score"]) / 20 * 0.25,
-                "team2_death_economy": float(row["team2_score"]) / 20 * 0.25,
-                "venue_avg_first_innings": float(row["team1_score"]),
-                "venue_chase_win_rate": float(row["team2_score"] > row["team1_score"]),
-                "temperature": 28.0,
-                "humidity": 60.0,
-                "dew_flag": 0,
-                "is_home_ground_t1": 0,
-                "is_home_ground_t2": 0,
-                "toss_winner_is_team1": 0,
-                "toss_decision_bat": 0,
-                "first_innings_total": float(row["team1_score"]),
-                "team1_won": int(row["team1_won"]),
-            }
-        )
+        history1 = team_scores.get(row["team1"], [])
+        history2 = team_scores.get(row["team2"], [])
+        venue_history = venue_totals.get(row["venue"], [])
+        enough_history = len(history1) >= 3 and len(history2) >= 3
+        if enough_history:
+            average1 = float(np.mean(history1[-5:]))
+            average2 = float(np.mean(history2[-5:]))
+            venue_average = float(np.mean(venue_history)) if venue_history else float(np.mean(history1[-5:] + history2[-5:]))
+            rows.append(
+                {
+                    "team1_avg_score_last5": average1,
+                    "team2_avg_score_last5": average2,
+                    "team1_powerplay_avg": average1 * 0.35,
+                    "team2_powerplay_avg": average2 * 0.35,
+                    "team1_death_economy": average1 / 20 * 0.25,
+                    "team2_death_economy": average2 / 20 * 0.25,
+                    "venue_avg_first_innings": venue_average,
+                    "venue_chase_win_rate": float(np.mean([score > venue_average for score in venue_history])) if venue_history else 0.5,
+                    "temperature": None,
+                    "humidity": None,
+                    "dew_flag": None,
+                    "dew_factor": None,
+                    "is_home_ground_t1": None,
+                    "is_home_ground_t2": None,
+                    "toss_winner_is_team1": None,
+                    "toss_decision_bat": None,
+                    "format_overs": 20,
+                    "format_code": 0,
+                    "pitch_type_encoded": 0,
+                    "pitch_degradation": 0.08,
+                    "team1_hierarchical_strength": float(np.mean(team_wins.get(row["team1"], [0.5])) - 0.5),
+                    "team2_hierarchical_strength": float(np.mean(team_wins.get(row["team2"], [0.5])) - 0.5),
+                    "first_innings_total": float(row["team1_score"]),
+                    "team1_won": int(row["team1_won"]),
+                    "match_date": row["start_date"],
+                    "season": int(row["start_date"].year) if pd.notna(row["start_date"]) else None,
+                    "competition": "ipl_male",
+                }
+            )
+        team_scores.setdefault(row["team1"], []).append(float(row["team1_score"]))
+        team_scores.setdefault(row["team2"], []).append(float(row["team2_score"]))
+        team_wins.setdefault(row["team1"], []).append(int(row["team1_won"]))
+        team_wins.setdefault(row["team2"], []).append(1 - int(row["team1_won"]))
+        venue_totals.setdefault(row["venue"], []).append(float(row["team1_score"]))
 
     return pd.DataFrame(rows) if rows else None
 
@@ -286,32 +313,62 @@ def _build_totals_training_set(bbb: pd.DataFrame) -> pd.DataFrame | None:
 
 
 def _fallback_match_winner(match_features: list[dict]) -> list[dict]:
-    """Calibrated fallback when models can't be trained."""
+    """Transparent deterministic estimate when trained artifacts are absent."""
 
-    rng = np.random.default_rng(RANDOM_SEED)
     results = []
     for mf in match_features:
-        noise = float(rng.normal(0, 0.04))
-        base = 0.50 + noise
+        base = 0.50
         base += 0.03 if mf.get("is_home_ground_t1") else 0
         base -= 0.03 if mf.get("is_home_ground_t2") else 0
+        base += 0.35 * float(mf.get("team1_hierarchical_strength", 0) or 0)
+        base -= 0.35 * float(mf.get("team2_hierarchical_strength", 0) or 0)
         if mf.get("team1_avg_score_last5") and mf.get("team2_avg_score_last5"):
             diff = mf["team1_avg_score_last5"] - mf["team2_avg_score_last5"]
             base += diff * 0.002
         p1 = float(np.clip(base, 0.30, 0.70))
         p2 = round(1 - p1, 4)
-        results.append({**mf, "team1_win_prob": round(p1, 4), "team2_win_prob": p2})
+        has_history = bool(mf.get("team1_avg_score_last5") and mf.get("team2_avg_score_last5"))
+        results.append({
+            **mf,
+            "team1_win_prob": round(p1, 4),
+            "team2_win_prob": p2,
+            "model_mode": "transparent_fallback",
+            "abstention_reason": None if has_history else "Insufficient team history for publication",
+        })
     return results
 
 
 def _fallback_totals(match_features: list[dict]) -> list[dict]:
-    """Fallback totals prediction using venue averages."""
+    """Fallback totals only when at least one real historical aggregate exists."""
     results = []
     for mf in match_features:
-        base = mf.get("venue_avg_first_innings") or 168
+        observed = [
+            value
+            for value in (
+                mf.get("venue_avg_first_innings"),
+                mf.get("team1_avg_score_last5"),
+                mf.get("team2_avg_score_last5"),
+            )
+            if value is not None
+        ]
+        if not observed:
+            results.append({
+                **mf,
+                "predicted_first_innings": None,
+                "predicted_total": None,
+                "model_mode": "abstained",
+                "abstention_reason": "No point-in-time venue or team scoring history",
+            })
+            continue
+        base = mf.get("venue_avg_first_innings") or float(np.mean(observed))
         t1_avg = mf.get("team1_avg_score_last5") or base
         t2_avg = mf.get("team2_avg_score_last5") or base
         combined_first = round(base * 0.4 + t1_avg * 0.6)
         total = combined_first + round(base * 0.4 + t2_avg * 0.6) - 10
-        results.append({**mf, "predicted_first_innings": combined_first, "predicted_total": total})
+        results.append({
+            **mf,
+            "predicted_first_innings": combined_first,
+            "predicted_total": total,
+            "model_mode": "historical_aggregate_fallback",
+        })
     return results

@@ -9,6 +9,8 @@ import os
 from datetime import UTC, datetime
 
 import requests
+
+from utils.redaction import redact_sensitive
 from dotenv import load_dotenv
 
 from pipeline.competitions import Competition, enabled_competitions, find_competition
@@ -158,6 +160,23 @@ def parse_fixtures(raw_matches: list[dict]) -> list[dict]:
                 "city": m.get("city", ""),
                 "fixture_source": m.get("fixture_source", "cricketdata"),
                 "fixture_status": m.get("fixture_status", "confirmed"),
+                "lineup_confirmed": bool(m.get("lineup_confirmed", False)),
+                "playing_xi": m.get("playing_xi", []),
+                "playing_xi_timestamp": m.get("playing_xi_timestamp"),
+                "squads": m.get("squads", []),
+                "squad_timestamp": m.get("squad_timestamp"),
+                "ground_dimensions": m.get("ground_dimensions"),
+                "venue_coordinates": m.get("venue_coordinates"),
+                "team1_previous_end": m.get("team1_previous_end"),
+                "team1_previous_coordinates": m.get("team1_previous_coordinates"),
+                "team2_previous_end": m.get("team2_previous_end"),
+                "team2_previous_coordinates": m.get("team2_previous_coordinates"),
+                "dls_available": bool(m.get("dls_available", False)),
+                "rain_dls": m.get("rain_dls"),
+                "debutant_state": m.get("debutant_state"),
+                "venue_context": m.get("venue_context"),
+                "coverage_tier": m.get("coverage_tier"),
+                "live_states": m.get("live_states", []),
             }
         )
     return fixtures
@@ -213,7 +232,11 @@ def run() -> list[dict]:
             try:
                 series_matches = fetch_series_matches(series.get("id", series.get("seriesId", "")))
             except Exception as exc:
-                logger.warning("Could not fetch series %s: %s", series.get("name", series.get("id")), exc)
+                logger.warning(
+                    "Could not fetch series %s: %s",
+                    series.get("name", series.get("id")),
+                    redact_sensitive(exc),
+                )
                 continue
             for match in series_matches:
                 annotated = dict(match)

@@ -174,6 +174,8 @@ def check_publish_gates(
     fixtures: list[dict[str, Any]],
     odds: list[dict[str, Any]],
     historical_coverage: dict[str, Any],
+    market: str = "match_winner",
+    validation_records: list[dict[str, Any]] | None = None,
 ) -> tuple[bool, list[str]]:
     """Check all publish gates before allowing predictions to go live.
 
@@ -188,6 +190,17 @@ def check_publish_gates(
         Tuple of (can_publish, list of blocking reasons)
     """
     blockers = []
+
+    from pipeline.backtesting import release_gate
+    from pipeline.market_policy import market_policy
+
+    policy = market_policy(market)
+    if policy.status != "enabled":
+        blockers.append(f"{market} market policy is {policy.status}: {policy.reason}")
+    if validation_records is not None:
+        release = release_gate(validation_records)
+        if not release["passed"]:
+            blockers.extend(f"Release gate: {reason}" for reason in release["reasons"])
 
     # Gate 1: Model validation
     valid, errors = validate_model_predictions(predictions, model_metadata)

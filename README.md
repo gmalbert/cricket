@@ -8,6 +8,10 @@
 
 Wicket Oracle is a production-grade web app for cricket bettors who want data-driven insights. Every day before matches start, a nightly pipeline pulls the latest fixtures, weather, and DraftKings lines, then runs validated predictions. You see, side by side, what the model thinks will happen and what the bookmaker is pricing — so you can spot the gaps.
 
+> 2026 audit update: match-winner betting is disabled; totals and in-play are research-only with flat paper stakes; player props abstain until confirmed-XI and timestamped-price gates pass. Kelly staking is not published.
+
+The frontier implementation adds multi-format coverage, point-in-time logging, leakage-safe forward validation, live win probability, toss/XI scenarios, matchup shrinkage, advanced venue/phase analytics, model health, and optional OpenCode Zen previews through `OPENCODE_API_KEY`.
+
 **Production Features:**
 - ✅ **No mock data in production** — Never shows simulated predictions as real
 - ✅ **Atomic cache updates** — Failed pipeline runs preserve last known good data
@@ -22,13 +26,13 @@ Wicket Oracle is a production-grade web app for cricket bettors who want data-dr
 ## What's inside
 
 **Today's Matches**
-Win probabilities for each match, compared against current DraftKings lines. Includes venue stats and weather conditions at match time. Each prediction shows model version and verification status.
+Research forecasts for each match with format-aware context, venue and weather inputs, toss/XI scenarios, forecast horizon, data coverage, and model verification status. Captured market prices are shown for comparison only while winner publishing is disabled.
 
 **Player Props**
-Projected runs for key batters and wickets for key bowlers, benchmarked against DraftKings over/under lines. Each prop is labelled Low / Medium / High confidence.
+Research projections for batters and bowlers. The app explicitly abstains instead of inventing lines, and props remain unavailable until confirmed-XI, timestamped-price, sample-size, and validation gates pass.
 
-**Value Bets**
-A ranked shortlist of bets where the model's edge over the bookmaker is largest — match winners, run totals, and player props in one place, with Kelly Criterion stake sizes. Only shows bets meeting edge threshold (>5%) and data quality gates.
+**Market Release Gates**
+An auditable view of per-market policy and validation status. Match-winner publishing is disabled; totals and in-play are research-only with flat paper stakes; props and futures remain unavailable. No Kelly stakes are published.
 
 **Team Deep Dive**
 Recent form, batting and bowling breakdowns by phase of play (powerplay / middle overs / death), head-to-head records, and venue-specific performance for any team in the competition.
@@ -211,6 +215,8 @@ There's nowhere to hide a bad run. Every bet recommendation is backed by a live,
 | `APP_ENV` | Yes | Controls mock data behavior | `production` or `development` |
 | `ODDS_API_KEY` | Production only | The Odds API access | `abc123...` |
 | `CRICKET_DATA_API_KEY` | Production only | CricketData.org access | `xyz789...` |
+| `OPENCODE_API_KEY` | Optional | OpenCode Zen evidence-based match previews | `your-secret` |
+| `OPENCODE_PREVIEWS_ENABLED` | Optional | Override preview calls; defaults on when `OPENCODE_API_KEY` exists | `true` or `false` |
 
 **Never commit `.env` files** — use environment secrets in production.
 

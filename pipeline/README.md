@@ -61,7 +61,7 @@ python -m pipeline.run_pipeline --dry-run
 | `cache/team_form.json` | Last 10 T20 results per team |
 | `cache/player_stats.json` | Rolling batter/bowler stats from Cricsheet |
 | `cache/venue_stats.json` | First innings avg + chase win rate per venue |
-| `cache/value_bets.json` | Aggregated best bets with Kelly sizing |
+| `cache/value_bets.json` | Release-gated market output; currently empty by audit policy |
 | `cache/model_performance.json` | Backtesting metrics (IPL 2024/2025) |
 | `cache/last_updated.json` | Pipeline run timestamp + error summary |
 

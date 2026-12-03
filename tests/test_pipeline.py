@@ -153,9 +153,9 @@ class TestCricsheetFallbacks:
 
 
 class TestWeatherFallbacks:
-    """Weather fetches should always fall back to safe defaults on upstream timeouts."""
+    """Weather failures must remain explicit rather than look like observations."""
 
-    def test_fetch_venue_weather_returns_defaults_on_timeout(self, monkeypatch):
+    def test_fetch_venue_weather_marks_data_unavailable_on_timeout(self, monkeypatch):
         # Reset the module-level session to ensure clean test state
         fetch_weather._reset_session()
 
@@ -170,8 +170,9 @@ class TestWeatherFallbacks:
 
         result = fetch_weather.fetch_venue_weather(18.9388, 72.8258)
 
-        assert result["temperature"] == 28
-        assert result["humidity"] == 60
+        assert result["temperature"] is None
+        assert result["source_status"] == "unavailable"
+        assert result["humidity"] is None
 
 
 class TestCricsheetHttpFallbacks:

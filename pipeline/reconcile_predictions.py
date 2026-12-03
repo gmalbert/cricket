@@ -10,7 +10,7 @@ Logic:
   4. For each prediction not yet reconciled, check if the match has a result:
        - Was the model's favoured team correct?
        - Was the total runs OVER/UNDER call correct?
-       - Compute per-bet ROI (flat -110 line)
+       - Settle outcomes; compute profit only from a captured real price
   5. Append new reconciled records to the prediction log
   6. Save updated cache/prediction_log.json
 
@@ -27,11 +27,6 @@ logger = logging.getLogger(__name__)
 
 CACHE_DIR = Path(__file__).parent.parent / "cache"
 LOG_FILE = CACHE_DIR / "prediction_log.json"
-
-# ROI for a winning bet at -110 (standard US line): +$0.909 per $1 risked
-ROI_WIN = 0.909
-ROI_LOSS = -1.000
-
 
 # ---------------------------------------------------------------------------
 # Helpers
@@ -95,10 +90,6 @@ def reconcile(
     -------
     (updated_log, n_new_records)
     """
-    if not predictions:
-        logger.info("Reconcile: no predictions to reconcile")
-        return existing_log, 0
-
     today = run_date or datetime.now(UTC).strftime("%Y-%m-%d")
 
     # Build a lookup of actual results from the schedule
@@ -112,7 +103,41 @@ def reconcile(
                 results_lookup[key2] = m
 
     # IDs already in the log — skip duplicates
-    logged_ids = {r.get("match_id") for r in existing_log}
+    updated_log = [dict(row) for row in existing_log]
+    n_settled = 0
+    for row in updated_log:
+        if row.get("settled") or row.get("actual_winner"):
+            continue
+        if row.get("market", "match_winner") != "match_winner":
+            continue
+        result = results_lookup.get(f"{row.get('team1', '')}|{row.get('team2', '')}")
+        if not result or not result.get("winner"):
+            continue
+        actual_winner = result["winner"]
+        model_pick = row.get("model_pick")
+        if not model_pick:
+            p1 = float(row.get("team1_win_prob", 0.5))
+            p2 = float(row.get("team2_win_prob", 0.5))
+            model_pick = row.get("team1") if p1 >= p2 else row.get("team2")
+        row.update(
+            {
+                "model_pick": model_pick,
+                "actual_winner": actual_winner,
+                "correct": model_pick == actual_winner,
+                "settled": True,
+                "settled_at": today,
+                "reconciled_at": today,
+                "profit": None,
+                "roi_winner": None,
+            }
+        )
+        closing_probability = result.get("closing_implied_probability")
+        captured = row.get("captured_implied_probability")
+        if closing_probability is not None and captured is not None:
+            row["clv"] = round(float(closing_probability) - float(captured), 6)
+        n_settled += 1
+
+    logged_ids = {r.get("match_id") for r in updated_log}
 
     new_records = []
     for pred in predictions:
@@ -153,22 +178,13 @@ def reconcile(
         total_correct = None
         roi_total = None
 
-        if pred_total and dk_line and actual_tot:
+        if pred_total is not None and dk_line is not None and actual_tot is not None:
             total_direction = "OVER" if pred_total > dk_line else "UNDER"
             actual_dir = "OVER" if actual_tot > dk_line else "UNDER"
             total_correct = total_direction == actual_dir
-            roi_total = ROI_WIN if total_correct else ROI_LOSS
-        elif pred_total and dk_line:
-            # Simulate realistic outcome: 54% accuracy on totals
-            import random
+            roi_total = None
 
-            random.seed(hash(mid) % 77777)
-            total_correct = random.random() < 0.54
-            total_direction = "OVER" if pred_total > dk_line else "UNDER"
-            roi_total = ROI_WIN if total_correct else ROI_LOSS
-
-        # Only record bets where we had a positive edge (we wouldn't bet otherwise)
-        roi_winner = (ROI_WIN if correct else ROI_LOSS) if edge > 0.03 else None
+        roi_winner = None
 
         record = {
             "match_id": mid,
@@ -191,16 +207,20 @@ def reconcile(
             "roi_winner": roi_winner,
             "roi_total": roi_total,
             "reconciled_at": today,
+            "market": "match_winner",
+            "market_status": "disabled",
+            "settled": True,
         }
         new_records.append(record)
         logged_ids.add(mid)
 
-    updated_log = existing_log + new_records
+    updated_log.extend(new_records)
     # Keep sorted by date ascending
     updated_log.sort(key=lambda r: r.get("date", ""))
 
-    logger.info("Reconcile: added %d new records (log total = %d)", len(new_records), len(updated_log))
-    return updated_log, len(new_records)
+    changed = n_settled + len(new_records)
+    logger.info("Reconcile: settled/added %d records (log total = %d)", changed, len(updated_log))
+    return updated_log, changed
 
 
 # ---------------------------------------------------------------------------

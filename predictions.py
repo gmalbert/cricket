@@ -3,8 +3,14 @@
 import streamlit as st
 
 from pages_app import (
+    advanced_analytics,
+    fantasy_lab,
     fixtures_table,
+    leaderboards,
+    live_win_probability,
     match_hub,
+    matchup_explorer,
+    model_health,
     model_performance,
     player_props,
     rivalry_analyzer,
@@ -119,6 +125,7 @@ pg = st.navigation(
     {
         "": [st.Page(status_page, title="Status", icon="🏠", url_path="status", default=True)],
         "Live": [
+            st.Page(live_win_probability.render, title="Live Win Probability", url_path="live-win-probability"),
             st.Page(todays_matches.render, title="Today's Matches", icon="📅", url_path="todays-matches"),
             st.Page(match_hub.render, title="Match Hub", icon="🧭", url_path="match-hub"),
         ],
@@ -131,6 +138,11 @@ pg = st.navigation(
             st.Page(fixtures_table.render, title="Fixtures & Table", icon="📅", url_path="fixtures-table"),
         ],
         "Research": [
+            st.Page(model_health.render, title="Health & Coverage", url_path="model-health"),
+            st.Page(matchup_explorer.render, title="Matchup Explorer", url_path="matchup-explorer"),
+            st.Page(advanced_analytics.render, title="Advanced Intelligence", url_path="advanced-intelligence"),
+            st.Page(leaderboards.render, title="Leaderboards", url_path="leaderboards"),
+            st.Page(fantasy_lab.render, title="Fantasy Lab", url_path="fantasy-lab"),
             st.Page(statistics.render, title="Statistics", icon="📋", url_path="statistics"),
             st.Page(rivalry_analyzer.render, title="Rivalry Analyzer", icon="⚔️", url_path="rivalry-analyzer"),
         ],

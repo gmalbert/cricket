@@ -33,6 +33,17 @@ CACHE_FILES = {
     "competition_status": "competition_status.json",
     "odds_history": "odds_history.json",
     "run_manifest": "run_manifest.json",
+    "advanced_analytics": "advanced_analytics.json",
+    "availability": "availability.json",
+    "data_coverage": "data_coverage.json",
+    "leaderboards": "leaderboards.json",
+    "live_win_probability": "live_win_probability.json",
+    "live_scoreboard": "live_scoreboard.json",
+    "market_policy": "market_policy.json",
+    "match_previews": "match_previews.json",
+    "model_health": "model_health.json",
+    "stadium_finals": "stadium_finals.json",
+    "team_elo": "team_elo.json",
 }
 
 
