@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T01:45:30.761154+00:00",
-  "source_run_id": "47e58b2f-3274-4874-b0ed-a286d01fea67",
+  "generated_at": "2026-12-03T06:42:28.240281+00:00",
+  "source_run_id": "e7735750-6d8e-4f21-aefc-ddfb6058dc00",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
   "data": {
     "schema_version": 1,
-    "generated_at": "2026-12-02T01:45:30.363594+00:00",
+    "generated_at": "2026-12-03T06:42:27.785455+00:00",
     "matches": {
       "eb1f70fd-3e19-4fb0-9f57-015512b72328": {
         "match": {
@@ -235,7 +235,7 @@
         },
         "venue": {
           "avg_first_innings": 245.1,
-          "chase_win_rate": 0.286
+          "chase_win_rate": 0.375
         },
         "weather": {
           "temperature": 28,
@@ -321,7 +321,7 @@
         },
         "venue": {
           "avg_first_innings": 245.1,
-          "chase_win_rate": 0.286
+          "chase_win_rate": 0.375
         },
         "weather": {
           "temperature": 28,
@@ -542,8 +542,8 @@
           "status": null
         },
         "prediction": {
-          "team1_win_prob": 0.4888,
-          "team2_win_prob": 0.5112,
+          "team1_win_prob": 0.4934,
+          "team2_win_prob": 0.5066,
           "predicted_total": null,
           "predicted_first_innings": null
         },
@@ -627,6 +627,30 @@
           ],
           "team2": [
             {
+              "match_id": 1539443,
+              "date": "2026-11-27",
+              "innings": 3,
+              "opponent": "India",
+              "result": "W",
+              "score": 356,
+              "opp_score": 246,
+              "wickets": 5,
+              "powerplay_runs": 29,
+              "death_economy": 5.5
+            },
+            {
+              "match_id": 1539443,
+              "date": "2026-11-27",
+              "innings": 1,
+              "opponent": "India",
+              "result": "W",
+              "score": 356,
+              "opp_score": 246,
+              "wickets": 10,
+              "powerplay_runs": 29,
+              "death_economy": 5.5
+            },
+            {
               "match_id": 1539442,
               "date": "2026-11-19",
               "innings": 3,
@@ -661,30 +685,6 @@
               "wickets": 9,
               "powerplay_runs": 46,
               "death_economy": 13.75
-            },
-            {
-              "match_id": 1496573,
-              "date": "2026-06-25",
-              "innings": 1,
-              "opponent": "England",
-              "result": "W",
-              "score": 438,
-              "opp_score": 354,
-              "wickets": 10,
-              "powerplay_runs": 46,
-              "death_economy": 13.75
-            },
-            {
-              "match_id": 1496572,
-              "date": "2026-06-17",
-              "innings": 3,
-              "opponent": "England",
-              "result": "W",
-              "score": 391,
-              "opp_score": 291,
-              "wickets": 10,
-              "powerplay_runs": 31,
-              "death_economy": 15.75
             }
           ]
         },
@@ -1563,6 +1563,30 @@
         "team_form": {
           "team1": [
             {
+              "match_id": 1539443,
+              "date": "2026-11-27",
+              "innings": 4,
+              "opponent": "New Zealand",
+              "result": "L",
+              "score": 246,
+              "opp_score": 356,
+              "wickets": 1,
+              "powerplay_runs": 36,
+              "death_economy": 8.0
+            },
+            {
+              "match_id": 1539443,
+              "date": "2026-11-27",
+              "innings": 2,
+              "opponent": "New Zealand",
+              "result": "L",
+              "score": 246,
+              "opp_score": 356,
+              "wickets": 10,
+              "powerplay_runs": 36,
+              "death_economy": 8.0
+            },
+            {
               "match_id": 1539442,
               "date": "2026-11-19",
               "innings": 2,
@@ -1597,30 +1621,6 @@
               "wickets": 10,
               "powerplay_runs": 36,
               "death_economy": 4.25
-            },
-            {
-              "match_id": 1544001,
-              "date": "2026-08-15",
-              "innings": 1,
-              "opponent": "Sri Lanka",
-              "result": "W",
-              "score": 462,
-              "opp_score": 284,
-              "wickets": 10,
-              "powerplay_runs": 36,
-              "death_economy": 4.25
-            },
-            {
-              "match_id": 1496551,
-              "date": "2026-07-10",
-              "innings": 3,
-              "opponent": "England",
-              "result": "W",
-              "score": 285,
-              "opp_score": 170,
-              "wickets": 7,
-              "powerplay_runs": 48,
-              "death_economy": 8.75
             }
           ],
           "team2": [
@@ -2034,6 +2034,30 @@
         "team_form": {
           "team1": [
             {
+              "match_id": 1539443,
+              "date": "2026-11-27",
+              "innings": 4,
+              "opponent": "New Zealand",
+              "result": "L",
+              "score": 246,
+              "opp_score": 356,
+              "wickets": 1,
+              "powerplay_runs": 36,
+              "death_economy": 8.0
+            },
+            {
+              "match_id": 1539443,
+              "date": "2026-11-27",
+              "innings": 2,
+              "opponent": "New Zealand",
+              "result": "L",
+              "score": 246,
+              "opp_score": 356,
+              "wickets": 10,
+              "powerplay_runs": 36,
+              "death_economy": 8.0
+            },
+            {
               "match_id": 1539442,
               "date": "2026-11-19",
               "innings": 2,
@@ -2068,30 +2092,6 @@
               "wickets": 10,
               "powerplay_runs": 36,
               "death_economy": 4.25
-            },
-            {
-              "match_id": 1544001,
-              "date": "2026-08-15",
-              "innings": 1,
-              "opponent": "Sri Lanka",
-              "result": "W",
-              "score": 462,
-              "opp_score": 284,
-              "wickets": 10,
-              "powerplay_runs": 36,
-              "death_economy": 4.25
-            },
-            {
-              "match_id": 1496551,
-              "date": "2026-07-10",
-              "innings": 3,
-              "opponent": "England",
-              "result": "W",
-              "score": 285,
-              "opp_score": 170,
-              "wickets": 7,
-              "powerplay_runs": 48,
-              "death_economy": 8.75
             }
           ],
           "team2": []
@@ -2562,7 +2562,7 @@
         },
         "venue": {
           "avg_first_innings": 245.1,
-          "chase_win_rate": 0.286
+          "chase_win_rate": 0.375
         },
         "weather": {
           "temperature": 28,
@@ -2675,6 +2675,30 @@
           ],
           "team2": [
             {
+              "match_id": 1539443,
+              "date": "2026-11-27",
+              "innings": 4,
+              "opponent": "New Zealand",
+              "result": "L",
+              "score": 246,
+              "opp_score": 356,
+              "wickets": 1,
+              "powerplay_runs": 36,
+              "death_economy": 8.0
+            },
+            {
+              "match_id": 1539443,
+              "date": "2026-11-27",
+              "innings": 2,
+              "opponent": "New Zealand",
+              "result": "L",
+              "score": 246,
+              "opp_score": 356,
+              "wickets": 10,
+              "powerplay_runs": 36,
+              "death_economy": 8.0
+            },
+            {
               "match_id": 1539442,
               "date": "2026-11-19",
               "innings": 2,
@@ -2709,30 +2733,6 @@
               "wickets": 10,
               "powerplay_runs": 36,
               "death_economy": 4.25
-            },
-            {
-              "match_id": 1544001,
-              "date": "2026-08-15",
-              "innings": 1,
-              "opponent": "Sri Lanka",
-              "result": "W",
-              "score": 462,
-              "opp_score": 284,
-              "wickets": 10,
-              "powerplay_runs": 36,
-              "death_economy": 4.25
-            },
-            {
-              "match_id": 1496551,
-              "date": "2026-07-10",
-              "innings": 3,
-              "opponent": "England",
-              "result": "W",
-              "score": 285,
-              "opp_score": 170,
-              "wickets": 7,
-              "powerplay_runs": 48,
-              "death_economy": 8.75
             }
           ]
         },
@@ -2908,8 +2908,8 @@
           "predicted_first_innings": null
         },
         "market": {
-          "team1_implied_prob": 0.8437,
-          "team2_implied_prob": 0.1563,
+          "team1_implied_prob": 0.8292,
+          "team2_implied_prob": 0.1708,
           "total_line": null
         },
         "venue": {
@@ -3150,8 +3150,8 @@
           "status": null
         },
         "prediction": {
-          "team1_win_prob": 0.5004,
-          "team2_win_prob": 0.4996,
+          "team1_win_prob": 0.5,
+          "team2_win_prob": 0.5,
           "predicted_total": null,
           "predicted_first_innings": null
         },
@@ -3162,7 +3162,7 @@
         },
         "venue": {
           "avg_first_innings": 245.1,
-          "chase_win_rate": 0.286
+          "chase_win_rate": 0.375
         },
         "weather": {
           "temperature": 28,
@@ -3172,6 +3172,30 @@
         },
         "team_form": {
           "team1": [
+            {
+              "match_id": 1539443,
+              "date": "2026-11-27",
+              "innings": 3,
+              "opponent": "India",
+              "result": "W",
+              "score": 356,
+              "opp_score": 246,
+              "wickets": 5,
+              "powerplay_runs": 29,
+              "death_economy": 5.5
+            },
+            {
+              "match_id": 1539443,
+              "date": "2026-11-27",
+              "innings": 1,
+              "opponent": "India",
+              "result": "W",
+              "score": 356,
+              "opp_score": 246,
+              "wickets": 10,
+              "powerplay_runs": 29,
+              "death_economy": 5.5
+            },
             {
               "match_id": 1539442,
               "date": "2026-11-19",
@@ -3207,30 +3231,6 @@
               "wickets": 9,
               "powerplay_runs": 46,
               "death_economy": 13.75
-            },
-            {
-              "match_id": 1496573,
-              "date": "2026-06-25",
-              "innings": 1,
-              "opponent": "England",
-              "result": "W",
-              "score": 438,
-              "opp_score": 354,
-              "wickets": 10,
-              "powerplay_runs": 46,
-              "death_economy": 13.75
-            },
-            {
-              "match_id": 1496572,
-              "date": "2026-06-17",
-              "innings": 3,
-              "opponent": "England",
-              "result": "W",
-              "score": 391,
-              "opp_score": 291,
-              "wickets": 10,
-              "powerplay_runs": 31,
-              "death_economy": 15.75
             }
           ],
           "team2": [
@@ -3667,8 +3667,8 @@
           "status": null
         },
         "prediction": {
-          "team1_win_prob": 0.5011,
-          "team2_win_prob": 0.4989,
+          "team1_win_prob": 0.5006,
+          "team2_win_prob": 0.4994,
           "predicted_total": null,
           "predicted_first_innings": null
         },
@@ -3689,6 +3689,30 @@
         },
         "team_form": {
           "team1": [
+            {
+              "match_id": 1539443,
+              "date": "2026-11-27",
+              "innings": 3,
+              "opponent": "India",
+              "result": "W",
+              "score": 356,
+              "opp_score": 246,
+              "wickets": 5,
+              "powerplay_runs": 29,
+              "death_economy": 5.5
+            },
+            {
+              "match_id": 1539443,
+              "date": "2026-11-27",
+              "innings": 1,
+              "opponent": "India",
+              "result": "W",
+              "score": 356,
+              "opp_score": 246,
+              "wickets": 10,
+              "powerplay_runs": 29,
+              "death_economy": 5.5
+            },
             {
               "match_id": 1539442,
               "date": "2026-11-19",
@@ -3724,30 +3748,6 @@
               "wickets": 9,
               "powerplay_runs": 46,
               "death_economy": 13.75
-            },
-            {
-              "match_id": 1496573,
-              "date": "2026-06-25",
-              "innings": 1,
-              "opponent": "England",
-              "result": "W",
-              "score": 438,
-              "opp_score": 354,
-              "wickets": 10,
-              "powerplay_runs": 46,
-              "death_economy": 13.75
-            },
-            {
-              "match_id": 1496572,
-              "date": "2026-06-17",
-              "innings": 3,
-              "opponent": "England",
-              "result": "W",
-              "score": 391,
-              "opp_score": 291,
-              "wickets": 10,
-              "powerplay_runs": 31,
-              "death_economy": 15.75
             }
           ],
           "team2": [
@@ -4202,8 +4202,8 @@
           "status": null
         },
         "prediction": {
-          "team1_win_prob": 0.5001,
-          "team2_win_prob": 0.4999,
+          "team1_win_prob": 0.7334,
+          "team2_win_prob": 0.2666,
           "predicted_total": null,
           "predicted_first_innings": null
         },
@@ -4287,6 +4287,30 @@
           ],
           "team2": [
             {
+              "match_id": 1539443,
+              "date": "2026-11-27",
+              "innings": 3,
+              "opponent": "India",
+              "result": "W",
+              "score": 356,
+              "opp_score": 246,
+              "wickets": 5,
+              "powerplay_runs": 29,
+              "death_economy": 5.5
+            },
+            {
+              "match_id": 1539443,
+              "date": "2026-11-27",
+              "innings": 1,
+              "opponent": "India",
+              "result": "W",
+              "score": 356,
+              "opp_score": 246,
+              "wickets": 10,
+              "powerplay_runs": 29,
+              "death_economy": 5.5
+            },
+            {
               "match_id": 1539442,
               "date": "2026-11-19",
               "innings": 3,
@@ -4321,30 +4345,6 @@
               "wickets": 9,
               "powerplay_runs": 46,
               "death_economy": 13.75
-            },
-            {
-              "match_id": 1496573,
-              "date": "2026-06-25",
-              "innings": 1,
-              "opponent": "England",
-              "result": "W",
-              "score": 438,
-              "opp_score": 354,
-              "wickets": 10,
-              "powerplay_runs": 46,
-              "death_economy": 13.75
-            },
-            {
-              "match_id": 1496572,
-              "date": "2026-06-17",
-              "innings": 3,
-              "opponent": "England",
-              "result": "W",
-              "score": 391,
-              "opp_score": 291,
-              "wickets": 10,
-              "powerplay_runs": 31,
-              "death_economy": 15.75
             }
           ]
         },
@@ -4762,8 +4762,8 @@
           "status": null
         },
         "prediction": {
-          "team1_win_prob": 0.5004,
-          "team2_win_prob": 0.4996,
+          "team1_win_prob": 0.5,
+          "team2_win_prob": 0.5,
           "predicted_total": null,
           "predicted_first_innings": null
         },
@@ -4781,6 +4781,30 @@
         },
         "team_form": {
           "team1": [
+            {
+              "match_id": 1539443,
+              "date": "2026-11-27",
+              "innings": 3,
+              "opponent": "India",
+              "result": "W",
+              "score": 356,
+              "opp_score": 246,
+              "wickets": 5,
+              "powerplay_runs": 29,
+              "death_economy": 5.5
+            },
+            {
+              "match_id": 1539443,
+              "date": "2026-11-27",
+              "innings": 1,
+              "opponent": "India",
+              "result": "W",
+              "score": 356,
+              "opp_score": 246,
+              "wickets": 10,
+              "powerplay_runs": 29,
+              "death_economy": 5.5
+            },
             {
               "match_id": 1539442,
               "date": "2026-11-19",
@@ -4816,30 +4840,6 @@
               "wickets": 9,
               "powerplay_runs": 46,
               "death_economy": 13.75
-            },
-            {
-              "match_id": 1496573,
-              "date": "2026-06-25",
-              "innings": 1,
-              "opponent": "England",
-              "result": "W",
-              "score": 438,
-              "opp_score": 354,
-              "wickets": 10,
-              "powerplay_runs": 46,
-              "death_economy": 13.75
-            },
-            {
-              "match_id": 1496572,
-              "date": "2026-06-17",
-              "innings": 3,
-              "opponent": "England",
-              "result": "W",
-              "score": 391,
-              "opp_score": 291,
-              "wickets": 10,
-              "powerplay_runs": 31,
-              "death_economy": 15.75
             }
           ],
           "team2": []
@@ -4886,6 +4886,30 @@
         "team_form": {
           "team1": [
             {
+              "match_id": 1539443,
+              "date": "2026-11-27",
+              "innings": 4,
+              "opponent": "New Zealand",
+              "result": "L",
+              "score": 246,
+              "opp_score": 356,
+              "wickets": 1,
+              "powerplay_runs": 36,
+              "death_economy": 8.0
+            },
+            {
+              "match_id": 1539443,
+              "date": "2026-11-27",
+              "innings": 2,
+              "opponent": "New Zealand",
+              "result": "L",
+              "score": 246,
+              "opp_score": 356,
+              "wickets": 10,
+              "powerplay_runs": 36,
+              "death_economy": 8.0
+            },
+            {
               "match_id": 1539442,
               "date": "2026-11-19",
               "innings": 2,
@@ -4920,30 +4944,6 @@
               "wickets": 10,
               "powerplay_runs": 36,
               "death_economy": 4.25
-            },
-            {
-              "match_id": 1544001,
-              "date": "2026-08-15",
-              "innings": 1,
-              "opponent": "Sri Lanka",
-              "result": "W",
-              "score": 462,
-              "opp_score": 284,
-              "wickets": 10,
-              "powerplay_runs": 36,
-              "death_economy": 4.25
-            },
-            {
-              "match_id": 1496551,
-              "date": "2026-07-10",
-              "innings": 3,
-              "opponent": "England",
-              "result": "W",
-              "score": 285,
-              "opp_score": 170,
-              "wickets": 7,
-              "powerplay_runs": 48,
-              "death_economy": 8.75
             }
           ],
           "team2": []
@@ -4990,6 +4990,30 @@
         "team_form": {
           "team1": [
             {
+              "match_id": 1539443,
+              "date": "2026-11-27",
+              "innings": 4,
+              "opponent": "New Zealand",
+              "result": "L",
+              "score": 246,
+              "opp_score": 356,
+              "wickets": 1,
+              "powerplay_runs": 36,
+              "death_economy": 8.0
+            },
+            {
+              "match_id": 1539443,
+              "date": "2026-11-27",
+              "innings": 2,
+              "opponent": "New Zealand",
+              "result": "L",
+              "score": 246,
+              "opp_score": 356,
+              "wickets": 10,
+              "powerplay_runs": 36,
+              "death_economy": 8.0
+            },
+            {
               "match_id": 1539442,
               "date": "2026-11-19",
               "innings": 2,
@@ -5024,30 +5048,6 @@
               "wickets": 10,
               "powerplay_runs": 36,
               "death_economy": 4.25
-            },
-            {
-              "match_id": 1544001,
-              "date": "2026-08-15",
-              "innings": 1,
-              "opponent": "Sri Lanka",
-              "result": "W",
-              "score": 462,
-              "opp_score": 284,
-              "wickets": 10,
-              "powerplay_runs": 36,
-              "death_economy": 4.25
-            },
-            {
-              "match_id": 1496551,
-              "date": "2026-07-10",
-              "innings": 3,
-              "opponent": "England",
-              "result": "W",
-              "score": 285,
-              "opp_score": 170,
-              "wickets": 7,
-              "powerplay_runs": 48,
-              "death_economy": 8.75
             }
           ],
           "team2": [
@@ -5212,8 +5212,8 @@
           "status": null
         },
         "prediction": {
-          "team1_win_prob": 0.9991,
-          "team2_win_prob": 0.0009,
+          "team1_win_prob": 0.999,
+          "team2_win_prob": 0.001,
           "predicted_total": null,
           "predicted_first_innings": null
         },
@@ -5418,8 +5418,8 @@
           "status": null
         },
         "prediction": {
-          "team1_win_prob": 0.9991,
-          "team2_win_prob": 0.0009,
+          "team1_win_prob": 0.999,
+          "team2_win_prob": 0.001,
           "predicted_total": null,
           "predicted_first_innings": null
         },
@@ -5504,8 +5504,8 @@
           "status": null
         },
         "prediction": {
-          "team1_win_prob": 0.9991,
-          "team2_win_prob": 0.0009,
+          "team1_win_prob": 0.999,
+          "team2_win_prob": 0.001,
           "predicted_total": null,
           "predicted_first_innings": null
         },
@@ -5587,8 +5587,8 @@
           "status": null
         },
         "prediction": {
-          "team1_win_prob": 0.9991,
-          "team2_win_prob": 0.0009,
+          "team1_win_prob": 0.999,
+          "team2_win_prob": 0.001,
           "predicted_total": null,
           "predicted_first_innings": null
         },
@@ -5630,8 +5630,8 @@
           "status": null
         },
         "prediction": {
-          "team1_win_prob": 0.9991,
-          "team2_win_prob": 0.0009,
+          "team1_win_prob": 0.999,
+          "team2_win_prob": 0.001,
           "predicted_total": null,
           "predicted_first_innings": null
         },
@@ -5713,8 +5713,8 @@
           "status": null
         },
         "prediction": {
-          "team1_win_prob": 0.9991,
-          "team2_win_prob": 0.0009,
+          "team1_win_prob": 0.999,
+          "team2_win_prob": 0.001,
           "predicted_total": null,
           "predicted_first_innings": null
         },
@@ -5756,8 +5756,8 @@
           "status": null
         },
         "prediction": {
-          "team1_win_prob": 0.9991,
-          "team2_win_prob": 0.0009,
+          "team1_win_prob": 0.999,
+          "team2_win_prob": 0.001,
           "predicted_total": null,
           "predicted_first_innings": null
         },
@@ -5879,8 +5879,8 @@
           "status": null
         },
         "prediction": {
-          "team1_win_prob": 0.9991,
-          "team2_win_prob": 0.0009,
+          "team1_win_prob": 0.999,
+          "team2_win_prob": 0.001,
           "predicted_total": null,
           "predicted_first_innings": null
         },
@@ -6088,8 +6088,8 @@
           "status": null
         },
         "prediction": {
-          "team1_win_prob": 0.9991,
-          "team2_win_prob": 0.0009,
+          "team1_win_prob": 0.999,
+          "team2_win_prob": 0.001,
           "predicted_total": null,
           "predicted_first_innings": null
         },
@@ -6131,8 +6131,8 @@
           "status": null
         },
         "prediction": {
-          "team1_win_prob": 0.9991,
-          "team2_win_prob": 0.0009,
+          "team1_win_prob": 0.999,
+          "team2_win_prob": 0.001,
           "predicted_total": null,
           "predicted_first_innings": null
         },
@@ -6214,8 +6214,8 @@
           "status": null
         },
         "prediction": {
-          "team1_win_prob": 0.9991,
-          "team2_win_prob": 0.0009,
+          "team1_win_prob": 0.999,
+          "team2_win_prob": 0.001,
           "predicted_total": null,
           "predicted_first_innings": null
         },
@@ -6377,8 +6377,8 @@
           "status": null
         },
         "prediction": {
-          "team1_win_prob": 0.9991,
-          "team2_win_prob": 0.0009,
+          "team1_win_prob": 0.999,
+          "team2_win_prob": 0.001,
           "predicted_total": null,
           "predicted_first_innings": null
         },
@@ -6543,8 +6543,8 @@
           "status": null
         },
         "prediction": {
-          "team1_win_prob": 0.9991,
-          "team2_win_prob": 0.0009,
+          "team1_win_prob": 0.999,
+          "team2_win_prob": 0.001,
           "predicted_total": null,
           "predicted_first_innings": null
         },
@@ -6749,8 +6749,8 @@
           "status": null
         },
         "prediction": {
-          "team1_win_prob": 0.9991,
-          "team2_win_prob": 0.0009,
+          "team1_win_prob": 0.999,
+          "team2_win_prob": 0.001,
           "predicted_total": null,
           "predicted_first_innings": null
         },
@@ -6859,168 +6859,6 @@
           "fixtures": "available",
           "odds": "unavailable",
           "weather": "available",
-          "rivalries": "unavailable"
-        }
-      },
-      "1c17267f77d11a1f1d72fe83ae1fd092": {
-        "match": {
-          "match_id": "1c17267f77d11a1f1d72fe83ae1fd092",
-          "team1": "Australia",
-          "team2": "England",
-          "venue": "",
-          "time": "2026-12-02T08:15:00Z",
-          "status": null
-        },
-        "prediction": {
-          "team1_win_prob": 0.0239,
-          "team2_win_prob": 0.9761,
-          "predicted_total": null,
-          "predicted_first_innings": null
-        },
-        "market": {
-          "team1_implied_prob": 0.5408,
-          "team2_implied_prob": 0.4592,
-          "total_line": null
-        },
-        "venue": {},
-        "weather": {
-          "temperature": null,
-          "humidity": null,
-          "dew_flag": false,
-          "windspeed": null
-        },
-        "team_form": {
-          "team1": [
-            {
-              "match_id": 1525661,
-              "date": "2026-10-27",
-              "innings": 4,
-              "opponent": "South Africa",
-              "result": "W",
-              "score": 429,
-              "opp_score": 329,
-              "wickets": 10,
-              "powerplay_runs": 40,
-              "death_economy": 7.5
-            },
-            {
-              "match_id": 1525661,
-              "date": "2026-10-27",
-              "innings": 2,
-              "opponent": "South Africa",
-              "result": "W",
-              "score": 429,
-              "opp_score": 329,
-              "wickets": 10,
-              "powerplay_runs": 40,
-              "death_economy": 7.5
-            },
-            {
-              "match_id": 1525660,
-              "date": "2026-10-18",
-              "innings": 3,
-              "opponent": "South Africa",
-              "result": "L",
-              "score": 99,
-              "opp_score": 425,
-              "wickets": 10,
-              "powerplay_runs": 24,
-              "death_economy": 3.25
-            },
-            {
-              "match_id": 1525660,
-              "date": "2026-10-18",
-              "innings": 2,
-              "opponent": "South Africa",
-              "result": "L",
-              "score": 99,
-              "opp_score": 425,
-              "wickets": 10,
-              "powerplay_runs": 24,
-              "death_economy": 3.25
-            },
-            {
-              "match_id": 1525659,
-              "date": "2026-10-09",
-              "innings": 3,
-              "opponent": "South Africa",
-              "result": "W",
-              "score": 390,
-              "opp_score": 284,
-              "wickets": 6,
-              "powerplay_runs": 36,
-              "death_economy": 12.0
-            }
-          ],
-          "team2": [
-            {
-              "match_id": 1496584,
-              "date": "2026-09-09",
-              "innings": 4,
-              "opponent": "Pakistan",
-              "result": "W",
-              "score": 453,
-              "opp_score": 133,
-              "wickets": 2,
-              "powerplay_runs": 43,
-              "death_economy": 11.25
-            },
-            {
-              "match_id": 1496584,
-              "date": "2026-09-09",
-              "innings": 2,
-              "opponent": "Pakistan",
-              "result": "W",
-              "score": 453,
-              "opp_score": 133,
-              "wickets": 10,
-              "powerplay_runs": 43,
-              "death_economy": 11.25
-            },
-            {
-              "match_id": 1496583,
-              "date": "2026-08-27",
-              "innings": 3,
-              "opponent": "Pakistan",
-              "result": "W",
-              "score": 290,
-              "opp_score": 110,
-              "wickets": 10,
-              "powerplay_runs": 42,
-              "death_economy": 13.0
-            },
-            {
-              "match_id": 1496583,
-              "date": "2026-08-27",
-              "innings": 1,
-              "opponent": "Pakistan",
-              "result": "W",
-              "score": 290,
-              "opp_score": 110,
-              "wickets": 10,
-              "powerplay_runs": 42,
-              "death_economy": 13.0
-            },
-            {
-              "match_id": 1496582,
-              "date": "2026-08-19",
-              "innings": 2,
-              "opponent": "Pakistan",
-              "result": "W",
-              "score": 409,
-              "opp_score": 171,
-              "wickets": 10,
-              "powerplay_runs": 27,
-              "death_economy": 9.0
-            }
-          ]
-        },
-        "key_rivalries": [],
-        "top_props": [],
-        "data_status": {
-          "fixtures": "available",
-          "odds": "unavailable",
-          "weather": "unavailable",
           "rivalries": "unavailable"
         }
       }

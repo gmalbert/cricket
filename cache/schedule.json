@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T01:45:30.550397+00:00",
-  "source_run_id": "47e58b2f-3274-4874-b0ed-a286d01fea67",
+  "generated_at": "2026-12-03T06:42:28.004263+00:00",
+  "source_run_id": "e7735750-6d8e-4f21-aefc-ddfb6058dc00",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
@@ -1964,24 +1964,6 @@
       "city": "",
       "fixture_source": "cricketdata",
       "fixture_status": "confirmed"
-    },
-    {
-      "match_id": "1c17267f77d11a1f1d72fe83ae1fd092",
-      "team1": "Australia",
-      "team2": "England",
-      "venue": "",
-      "city": "",
-      "time": "2026-12-02T08:15:00Z",
-      "scheduled_start": "2026-12-02T08:15:00Z",
-      "status": "Scheduled from DraftKings market",
-      "matchStarted": false,
-      "matchEnded": false,
-      "competition": "international_t20",
-      "competition_name": "International T20",
-      "format": "T20",
-      "gender": "male",
-      "fixture_source": "odds_api",
-      "fixture_status": "provisional"
     }
   ]
 }
