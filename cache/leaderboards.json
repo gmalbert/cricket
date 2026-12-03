@@ -1,173 +1,1415 @@
 {
-  "generated_at": "2026-12-03T22:07:09.761562+00:00",
-  "source_run_id": "e1693881-b6fd-4dda-a982-36f9069c032b",
+  "generated_at": "2026-12-03T22:19:25.011469+00:00",
+  "source_run_id": "f85764db-1284-4f78-bc6c-8c878309c1af",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
   "data": {
-    "orange_cap": [],
-    "purple_cap": [],
-    "most_sixes": [],
+    "orange_cap": [
+      {
+        "player": "JE Root",
+        "recent_scores": [
+          70,
+          28,
+          66,
+          39,
+          123,
+          9,
+          166,
+          15,
+          58,
+          153
+        ],
+        "recent_avg": 72.7,
+        "recent_sr": 60.0,
+        "total_runs": 14278,
+        "total_sixes": 46,
+        "total_fours": 1545,
+        "matches": 169
+      },
+      {
+        "player": "AN Cook",
+        "recent_scores": [
+          218,
+          29,
+          46,
+          21,
+          13,
+          46,
+          71,
+          16,
+          7,
+          49
+        ],
+        "recent_avg": 51.6,
+        "recent_sr": 44.0,
+        "total_runs": 12472,
+        "total_sixes": 11,
+        "total_fours": 1445,
+        "matches": 161
+      },
+      {
+        "player": "SPD Smith",
+        "recent_scores": [
+          31,
+          52,
+          42,
+          115,
+          150,
+          33,
+          84,
+          19,
+          53,
+          74
+        ],
+        "recent_avg": 65.3,
+        "recent_sr": 57.7,
+        "total_runs": 11003,
+        "total_sixes": 72,
+        "total_fours": 1207,
+        "matches": 126
+      },
+      {
+        "player": "KS Williamson",
+        "recent_scores": [
+          18,
+          36,
+          71,
+          53,
+          61,
+          200,
+          41,
+          154,
+          53,
+          85
+        ],
+        "recent_avg": 77.2,
+        "recent_sr": 58.9,
+        "total_runs": 9515,
+        "total_sixes": 28,
+        "total_fours": 1068,
+        "matches": 110
+      },
+      {
+        "player": "V Kohli",
+        "recent_scores": [
+          23,
+          41,
+          3,
+          18,
+          105,
+          5,
+          18,
+          70,
+          76,
+          23
+        ],
+        "recent_avg": 38.2,
+        "recent_sr": 55.7,
+        "total_runs": 9230,
+        "total_sixes": 30,
+        "total_fours": 1028,
+        "matches": 121
+      },
+      {
+        "player": "HM Amla",
+        "recent_scores": [
+          32,
+          19,
+          112,
+          26,
+          71,
+          25,
+          15,
+          43,
+          62,
+          83
+        ],
+        "recent_avg": 48.8,
+        "recent_sr": 40.8,
+        "total_runs": 9146,
+        "total_sixes": 14,
+        "total_fours": 1150,
+        "matches": 121
+      },
+      {
+        "player": "DA Warner",
+        "recent_scores": [
+          91,
+          44,
+          164,
+          84,
+          60,
+          5,
+          91,
+          45,
+          44,
+          15
+        ],
+        "recent_avg": 64.3,
+        "recent_sr": 59.5,
+        "total_runs": 8786,
+        "total_sixes": 70,
+        "total_fours": 1055,
+        "matches": 112
+      },
+      {
+        "player": "KC Sangakkara",
+        "recent_scores": [
+          50,
+          45,
+          34,
+          68,
+          208,
+          7,
+          81,
+          242,
+          72,
+          100
+        ],
+        "recent_avg": 90.7,
+        "recent_sr": 54.6,
+        "total_runs": 8489,
+        "total_sixes": 39,
+        "total_fours": 961,
+        "matches": 84
+      },
+      {
+        "player": "AB de Villiers",
+        "recent_scores": [
+          75,
+          127,
+          154,
+          71,
+          11,
+          100,
+          100,
+          53,
+          0,
+          36
+        ],
+        "recent_avg": 72.7,
+        "recent_sr": 65.7,
+        "total_runs": 8182,
+        "total_sixes": 63,
+        "total_fours": 944,
+        "matches": 105
+      },
+      {
+        "player": "MJ Clarke",
+        "recent_scores": [
+          15,
+          23,
+          13,
+          39,
+          42,
+          61,
+          18,
+          135,
+          52,
+          5
+        ],
+        "recent_avg": 40.3,
+        "recent_sr": 57.7,
+        "total_runs": 8146,
+        "total_sixes": 32,
+        "total_fours": 921,
+        "matches": 107
+      },
+      {
+        "player": "KP Pietersen",
+        "recent_scores": [
+          9,
+          120,
+          64,
+          57,
+          44,
+          112,
+          70,
+          121,
+          7,
+          78
+        ],
+        "recent_avg": 68.2,
+        "recent_sr": 52.1,
+        "total_runs": 8079,
+        "total_sixes": 79,
+        "total_fours": 979,
+        "matches": 100
+      },
+      {
+        "player": "AD Mathews",
+        "recent_scores": [
+          47,
+          77,
+          48,
+          76,
+          26,
+          88,
+          86,
+          35,
+          58,
+          65
+        ],
+        "recent_avg": 60.6,
+        "recent_sr": 45.4,
+        "total_runs": 8073,
+        "total_sixes": 88,
+        "total_fours": 821,
+        "matches": 116
+      },
+      {
+        "player": "LRPL Taylor",
+        "recent_scores": [
+          28,
+          71,
+          7,
+          13,
+          58,
+          80,
+          47,
+          12,
+          82,
+          9
+        ],
+        "recent_avg": 40.7,
+        "recent_sr": 49.2,
+        "total_runs": 7597,
+        "total_sixes": 53,
+        "total_fours": 929,
+        "matches": 109
+      },
+      {
+        "player": "GC Smith",
+        "recent_scores": [
+          8,
+          23,
+          14,
+          74,
+          112,
+          234,
+          47,
+          5,
+          48,
+          76
+        ],
+        "recent_avg": 64.1,
+        "recent_sr": 59.7,
+        "total_runs": 7584,
+        "total_sixes": 19,
+        "total_fours": 954,
+        "matches": 94
+      },
+      {
+        "player": "IR Bell",
+        "recent_scores": [
+          40,
+          50,
+          68,
+          23,
+          1,
+          118,
+          12,
+          61,
+          13,
+          30
+        ],
+        "recent_avg": 41.6,
+        "recent_sr": 41.6,
+        "total_runs": 7416,
+        "total_sixes": 38,
+        "total_fours": 889,
+        "matches": 114
+      },
+      {
+        "player": "JH Kallis",
+        "recent_scores": [
+          115,
+          34,
+          7,
+          5,
+          23,
+          57,
+          8,
+          60,
+          39,
+          104
+        ],
+        "recent_avg": 45.2,
+        "recent_sr": 48.3,
+        "total_runs": 7405,
+        "total_sixes": 59,
+        "total_fours": 824,
+        "matches": 89
+      },
+      {
+        "player": "BA Stokes",
+        "recent_scores": [
+          45,
+          12,
+          1,
+          18,
+          88,
+          69,
+          8,
+          141,
+          77,
+          33
+        ],
+        "recent_avg": 49.2,
+        "recent_sr": 46.3,
+        "total_runs": 7273,
+        "total_sixes": 138,
+        "total_fours": 833,
+        "matches": 121
+      },
+      {
+        "player": "CA Pujara",
+        "recent_scores": [
+          41,
+          42,
+          60,
+          31,
+          7,
+          30,
+          192,
+          79,
+          52,
+          56
+        ],
+        "recent_avg": 59.0,
+        "recent_sr": 46.2,
+        "total_runs": 7160,
+        "total_sixes": 16,
+        "total_fours": 858,
+        "matches": 100
+      },
+      {
+        "player": "Azhar Ali",
+        "recent_scores": [
+          45,
+          67,
+          9,
+          95,
+          20,
+          185,
+          56,
+          24,
+          22,
+          40
+        ],
+        "recent_avg": 56.3,
+        "recent_sr": 41.7,
+        "total_runs": 7142,
+        "total_sixes": 23,
+        "total_fours": 697,
+        "matches": 97
+      },
+      {
+        "player": "Younis Khan",
+        "recent_scores": [
+          53,
+          5,
+          64,
+          188,
+          45,
+          65,
+          13,
+          3,
+          51,
+          156
+        ],
+        "recent_avg": 64.3,
+        "recent_sr": 46.5,
+        "total_runs": 7135,
+        "total_sixes": 53,
+        "total_fours": 724,
+        "matches": 80
+      }
+    ],
+    "purple_cap": [
+      {
+        "player": "JM Anderson",
+        "wickets_last5": [
+          4,
+          2,
+          2,
+          2,
+          5
+        ],
+        "recent_economy": 2.81,
+        "recent_wickets_per_match": 3.0,
+        "total_wickets": 705,
+        "balls": 39114,
+        "matches": 181
+      },
+      {
+        "player": "SCJ Broad",
+        "wickets_last5": [
+          4,
+          2,
+          5,
+          5,
+          6
+        ],
+        "recent_economy": 3.26,
+        "recent_wickets_per_match": 4.4,
+        "total_wickets": 616,
+        "balls": 33896,
+        "matches": 166
+      },
+      {
+        "player": "NM Lyon",
+        "wickets_last5": [
+          5,
+          2,
+          3,
+          1,
+          5
+        ],
+        "recent_economy": 2.67,
+        "recent_wickets_per_match": 3.2,
+        "total_wickets": 599,
+        "balls": 35776,
+        "matches": 144
+      },
+      {
+        "player": "R Ashwin",
+        "wickets_last5": [
+          1,
+          3,
+          5,
+          1,
+          5
+        ],
+        "recent_economy": 3.55,
+        "recent_wickets_per_match": 3.0,
+        "total_wickets": 553,
+        "balls": 27140,
+        "matches": 105
+      },
+      {
+        "player": "MA Starc",
+        "wickets_last5": [
+          9,
+          3,
+          3,
+          10,
+          2
+        ],
+        "recent_economy": 3.03,
+        "recent_wickets_per_match": 5.4,
+        "total_wickets": 476,
+        "balls": 21050,
+        "matches": 110
+      },
+      {
+        "player": "DW Steyn",
+        "wickets_last5": [
+          0,
+          6,
+          2,
+          7,
+          3
+        ],
+        "recent_economy": 3.6,
+        "recent_wickets_per_match": 3.6,
+        "total_wickets": 439,
+        "balls": 18172,
+        "matches": 90
+      },
+      {
+        "player": "HMRKB Herath",
+        "wickets_last5": [
+          3,
+          7,
+          5,
+          3,
+          4
+        ],
+        "recent_economy": 2.68,
+        "recent_wickets_per_match": 4.4,
+        "total_wickets": 416,
+        "balls": 23563,
+        "matches": 82
+      },
+      {
+        "player": "TG Southee",
+        "wickets_last5": [
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "recent_economy": 4.31,
+        "recent_wickets_per_match": 1.8,
+        "total_wickets": 400,
+        "balls": 23557,
+        "matches": 107
+      },
+      {
+        "player": "K Rabada",
+        "wickets_last5": [
+          4,
+          8,
+          4,
+          6,
+          3
+        ],
+        "recent_economy": 3.22,
+        "recent_wickets_per_match": 5.0,
+        "total_wickets": 373,
+        "balls": 14469,
+        "matches": 76
+      },
+      {
+        "player": "RA Jadeja",
+        "wickets_last5": [
+          4,
+          4,
+          6,
+          4,
+          4
+        ],
+        "recent_economy": 2.54,
+        "recent_wickets_per_match": 4.4,
+        "total_wickets": 358,
+        "balls": 20887,
+        "matches": 89
+      },
+      {
+        "player": "PJ Cummins",
+        "wickets_last5": [
+          2,
+          0,
+          4,
+          6,
+          1
+        ],
+        "recent_economy": 2.95,
+        "recent_wickets_per_match": 2.6,
+        "total_wickets": 334,
+        "balls": 15385,
+        "matches": 77
+      },
+      {
+        "player": "TA Boult",
+        "wickets_last5": [
+          5,
+          8,
+          4,
+          5,
+          4
+        ],
+        "recent_economy": 3.31,
+        "recent_wickets_per_match": 5.2,
+        "total_wickets": 323,
+        "balls": 17491,
+        "matches": 78
+      },
+      {
+        "player": "MG Johnson",
+        "wickets_last5": [
+          3,
+          4,
+          4,
+          1,
+          2
+        ],
+        "recent_economy": 4.12,
+        "recent_wickets_per_match": 2.8,
+        "total_wickets": 320,
+        "balls": 16179,
+        "matches": 73
+      },
+      {
+        "player": "JR Hazlewood",
+        "wickets_last5": [
+          2,
+          0,
+          8,
+          1,
+          7
+        ],
+        "recent_economy": 2.98,
+        "recent_wickets_per_match": 3.6,
+        "total_wickets": 319,
+        "balls": 16272,
+        "matches": 81
+      },
+      {
+        "player": "M Morkel",
+        "wickets_last5": [
+          4,
+          9,
+          3,
+          5,
+          5
+        ],
+        "recent_economy": 2.79,
+        "recent_wickets_per_match": 5.2,
+        "total_wickets": 317,
+        "balls": 16836,
+        "matches": 86
+      },
+      {
+        "player": "I Sharma",
+        "wickets_last5": [
+          0,
+          0,
+          5,
+          3,
+          0
+        ],
+        "recent_economy": 2.57,
+        "recent_wickets_per_match": 1.6,
+        "total_wickets": 312,
+        "balls": 19461,
+        "matches": 104
+      },
+      {
+        "player": "KAJ Roach",
+        "wickets_last5": [
+          0,
+          4,
+          6,
+          1,
+          2
+        ],
+        "recent_economy": 3.19,
+        "recent_wickets_per_match": 2.6,
+        "total_wickets": 309,
+        "balls": 15965,
+        "matches": 89
+      },
+      {
+        "player": "Taijul Islam",
+        "wickets_last5": [
+          2,
+          2,
+          1,
+          1,
+          8
+        ],
+        "recent_economy": 3.37,
+        "recent_wickets_per_match": 2.8,
+        "total_wickets": 276,
+        "balls": 16238,
+        "matches": 62
+      },
+      {
+        "player": "N Wagner",
+        "wickets_last5": [
+          2,
+          0,
+          5,
+          6,
+          1
+        ],
+        "recent_economy": 4.51,
+        "recent_wickets_per_match": 2.8,
+        "total_wickets": 265,
+        "balls": 13860,
+        "matches": 64
+      },
+      {
+        "player": "GP Swann",
+        "wickets_last5": [
+          3,
+          2,
+          2,
+          3,
+          4
+        ],
+        "recent_economy": 3.65,
+        "recent_wickets_per_match": 2.8,
+        "total_wickets": 264,
+        "balls": 15350,
+        "matches": 60
+      }
+    ],
+    "most_sixes": [
+      {
+        "player": "Karanbir Singh",
+        "recent_scores": [
+          7,
+          27,
+          15,
+          16,
+          18,
+          85,
+          164,
+          11,
+          47,
+          0
+        ],
+        "recent_avg": 39.0,
+        "recent_sr": 176.5,
+        "total_runs": 2537,
+        "total_sixes": 211,
+        "total_fours": 207,
+        "matches": 56
+      },
+      {
+        "player": "P Simran Singh",
+        "recent_scores": [
+          138,
+          4,
+          114,
+          36,
+          6,
+          30,
+          118,
+          152,
+          0,
+          160
+        ],
+        "recent_avg": 75.8,
+        "recent_sr": 165.5,
+        "total_runs": 3730,
+        "total_sixes": 188,
+        "total_fours": 392,
+        "matches": 65
+      },
+      {
+        "player": "N Pooran",
+        "recent_scores": [
+          212,
+          172,
+          12,
+          38,
+          40,
+          32,
+          38,
+          140,
+          6,
+          136
+        ],
+        "recent_avg": 82.6,
+        "recent_sr": 140.5,
+        "total_runs": 2704,
+        "total_sixes": 178,
+        "total_fours": 188,
+        "matches": 39
+      },
+      {
+        "player": "WIA Fernando",
+        "recent_scores": [
+          40,
+          38,
+          72,
+          4,
+          132,
+          12,
+          68,
+          30,
+          68,
+          22
+        ],
+        "recent_avg": 48.6,
+        "recent_sr": 142.9,
+        "total_runs": 3552,
+        "total_sixes": 176,
+        "total_fours": 316,
+        "matches": 57
+      },
+      {
+        "player": "FH Allen",
+        "recent_scores": [
+          28,
+          0,
+          130,
+          2,
+          40,
+          10,
+          24,
+          90,
+          0,
+          6
+        ],
+        "recent_avg": 33.0,
+        "recent_sr": 151.4,
+        "total_runs": 1808,
+        "total_sixes": 142,
+        "total_fours": 144,
+        "matches": 35
+      },
+      {
+        "player": "BA Stokes",
+        "recent_scores": [
+          45,
+          12,
+          1,
+          18,
+          88,
+          69,
+          8,
+          141,
+          77,
+          33
+        ],
+        "recent_avg": 49.2,
+        "recent_sr": 46.3,
+        "total_runs": 7273,
+        "total_sixes": 138,
+        "total_fours": 833,
+        "matches": 121
+      },
+      {
+        "player": "Abhishek Sharma",
+        "recent_scores": [
+          1,
+          27,
+          113,
+          27,
+          29,
+          6,
+          29,
+          69,
+          20,
+          21
+        ],
+        "recent_avg": 34.2,
+        "recent_sr": 189.0,
+        "total_runs": 2039,
+        "total_sixes": 137,
+        "total_fours": 198,
+        "matches": 68
+      },
+      {
+        "player": "Rahmanullah Gurbaz",
+        "recent_scores": [
+          60,
+          0,
+          46,
+          114,
+          54,
+          72,
+          40,
+          58,
+          34,
+          38
+        ],
+        "recent_avg": 51.6,
+        "recent_sr": 141.0,
+        "total_runs": 2052,
+        "total_sixes": 132,
+        "total_fours": 186,
+        "matches": 43
+      },
+      {
+        "player": "MW Short",
+        "recent_scores": [
+          242,
+          188,
+          86,
+          86,
+          38,
+          42,
+          78,
+          68,
+          20,
+          56
+        ],
+        "recent_avg": 90.4,
+        "recent_sr": 137.8,
+        "total_runs": 2390,
+        "total_sixes": 126,
+        "total_fours": 198,
+        "matches": 31
+      },
+      {
+        "player": "Priyansh Arya",
+        "recent_scores": [
+          0,
+          0,
+          44,
+          112,
+          2,
+          4,
+          58,
+          86,
+          186,
+          30
+        ],
+        "recent_avg": 52.2,
+        "recent_sr": 186.4,
+        "total_runs": 1818,
+        "total_sixes": 126,
+        "total_fours": 174,
+        "matches": 31
+      },
+      {
+        "player": "R Tewatia",
+        "recent_scores": [
+          14,
+          34,
+          136,
+          0,
+          4,
+          8,
+          28,
+          4,
+          54,
+          16
+        ],
+        "recent_avg": 29.8,
+        "recent_sr": 136.7,
+        "total_runs": 2604,
+        "total_sixes": 124,
+        "total_fours": 220,
+        "matches": 91
+      },
+      {
+        "player": "KA Pollard",
+        "recent_scores": [
+          128,
+          6,
+          108,
+          32,
+          4,
+          126,
+          24,
+          0,
+          0,
+          14
+        ],
+        "recent_avg": 44.2,
+        "recent_sr": 142.6,
+        "total_runs": 1618,
+        "total_sixes": 110,
+        "total_fours": 108,
+        "matches": 35
+      },
+      {
+        "player": "MJ Owen",
+        "recent_scores": [
+          18,
+          84,
+          2,
+          14,
+          14,
+          34,
+          2,
+          12,
+          78,
+          154
+        ],
+        "recent_avg": 41.2,
+        "recent_sr": 170.2,
+        "total_runs": 1480,
+        "total_sixes": 110,
+        "total_fours": 126,
+        "matches": 24
+      },
+      {
+        "player": "AGS Gous",
+        "recent_scores": [
+          80,
+          146,
+          264,
+          192,
+          18,
+          74,
+          18,
+          12,
+          166,
+          12
+        ],
+        "recent_avg": 98.2,
+        "recent_sr": 159.9,
+        "total_runs": 2116,
+        "total_sixes": 108,
+        "total_fours": 194,
+        "matches": 37
+      },
+      {
+        "player": "RR Pant",
+        "recent_scores": [
+          23,
+          128,
+          63,
+          105,
+          20,
+          29,
+          54,
+          83,
+          90,
+          252
+        ],
+        "recent_avg": 84.7,
+        "recent_sr": 77.2,
+        "total_runs": 3795,
+        "total_sixes": 107,
+        "total_fours": 402,
+        "matches": 53
+      },
+      {
+        "player": "M Shahrukh Khan",
+        "recent_scores": [
+          16,
+          34,
+          6,
+          22,
+          8,
+          26,
+          38,
+          114,
+          12,
+          12
+        ],
+        "recent_avg": 28.8,
+        "recent_sr": 154.8,
+        "total_runs": 1550,
+        "total_sixes": 104,
+        "total_fours": 98,
+        "matches": 53
+      },
+      {
+        "player": "Shashank Singh",
+        "recent_scores": [
+          112,
+          4,
+          0,
+          8,
+          38,
+          34,
+          32,
+          28,
+          8,
+          122
+        ],
+        "recent_avg": 38.6,
+        "recent_sr": 178.7,
+        "total_runs": 1810,
+        "total_sixes": 102,
+        "total_fours": 134,
+        "matches": 42
+      },
+      {
+        "player": "BB McCullum",
+        "recent_scores": [
+          170,
+          10,
+          36,
+          92,
+          24,
+          27,
+          86,
+          96,
+          42,
+          22
+        ],
+        "recent_avg": 60.5,
+        "recent_sr": 89.0,
+        "total_runs": 5778,
+        "total_sixes": 101,
+        "total_fours": 698,
+        "matches": 89
+      },
+      {
+        "player": "TG Southee",
+        "recent_scores": [
+          25,
+          8,
+          27,
+          5,
+          65,
+          12,
+          5,
+          26,
+          8,
+          5
+        ],
+        "recent_avg": 18.6,
+        "recent_sr": 78.8,
+        "total_runs": 2245,
+        "total_sixes": 98,
+        "total_fours": 216,
+        "matches": 98
+      },
+      {
+        "player": "JJ Peirson",
+        "recent_scores": [
+          2,
+          16,
+          20,
+          28,
+          26,
+          26,
+          22,
+          100,
+          48,
+          2
+        ],
+        "recent_avg": 29.0,
+        "recent_sr": 123.9,
+        "total_runs": 3828,
+        "total_sixes": 96,
+        "total_fours": 324,
+        "matches": 111
+      }
+    ],
     "best_economy": [
       {
-        "player": "AC Gilchrist",
-        "wickets_last5": [
-          2
-        ],
-        "recent_economy": 0.0,
-        "recent_wickets_per_match": 2.0
-      },
-      {
-        "player": "M Terblanche",
-        "wickets_last5": [
-          0
-        ],
-        "recent_economy": 0.0,
-        "recent_wickets_per_match": 0.0
-      },
-      {
-        "player": "AJ Blackwell",
-        "wickets_last5": [
-          0
-        ],
-        "recent_economy": 0.0,
-        "recent_wickets_per_match": 0.0
-      },
-      {
-        "player": "DR Flynn",
-        "wickets_last5": [
-          0
-        ],
-        "recent_economy": 0.0,
-        "recent_wickets_per_match": 0.0
-      },
-      {
-        "player": "A Lyth",
-        "wickets_last5": [
-          0
-        ],
-        "recent_economy": 0.0,
-        "recent_wickets_per_match": 0.0
-      },
-      {
-        "player": "Sohail Akhtar",
-        "wickets_last5": [
-          0
-        ],
-        "recent_economy": 0.0,
-        "recent_wickets_per_match": 0.0
-      },
-      {
-        "player": "MLG Silva",
-        "wickets_last5": [
-          2
-        ],
-        "recent_economy": 0.0,
-        "recent_wickets_per_match": 2.0
-      },
-      {
-        "player": "Apsari Begam",
-        "wickets_last5": [
-          0
-        ],
-        "recent_economy": 0.0,
-        "recent_wickets_per_match": 0.0
-      },
-      {
-        "player": "XM Marshall",
-        "wickets_last5": [
-          0
-        ],
-        "recent_economy": 0.0,
-        "recent_wickets_per_match": 0.0
-      },
-      {
-        "player": "C Kauripeke",
+        "player": "SV Collyer",
         "wickets_last5": [
           1
         ],
-        "recent_economy": 0.0,
-        "recent_wickets_per_match": 1.0
+        "recent_economy": 0.58,
+        "recent_wickets_per_match": 1.0,
+        "total_wickets": 1,
+        "balls": 229,
+        "matches": 1
       },
       {
-        "player": "TG Gordon",
+        "player": "NKD Murtiari",
         "wickets_last5": [
-          0
+          2,
+          1,
+          1,
+          1,
+          2
         ],
-        "recent_economy": 0.0,
-        "recent_wickets_per_match": 0.0
+        "recent_economy": 0.65,
+        "recent_wickets_per_match": 1.4,
+        "total_wickets": 7,
+        "balls": 101,
+        "matches": 5
       },
       {
-        "player": "JNK Shannon",
+        "player": "Hilva Noor",
         "wickets_last5": [
+          1,
+          3,
+          0,
+          2,
           1
         ],
-        "recent_economy": 0.0,
-        "recent_wickets_per_match": 1.0
+        "recent_economy": 0.66,
+        "recent_wickets_per_match": 1.4,
+        "total_wickets": 7,
+        "balls": 64,
+        "matches": 5
       },
       {
-        "player": "Sajid Patel",
+        "player": "TA McGregor",
         "wickets_last5": [
           0
         ],
-        "recent_economy": 0.0,
-        "recent_wickets_per_match": 0.0
+        "recent_economy": 0.75,
+        "recent_wickets_per_match": 0.0,
+        "total_wickets": 0,
+        "balls": 72,
+        "matches": 1
       },
       {
-        "player": "Ummer Abbas",
+        "player": "YP Molina",
+        "wickets_last5": [
+          4,
+          2,
+          5,
+          1,
+          2
+        ],
+        "recent_economy": 0.93,
+        "recent_wickets_per_match": 2.8,
+        "total_wickets": 18,
+        "balls": 190,
+        "matches": 7
+      },
+      {
+        "player": "NKDP Putri",
+        "wickets_last5": [
+          2,
+          0,
+          1,
+          1
+        ],
+        "recent_economy": 0.95,
+        "recent_wickets_per_match": 1.0,
+        "total_wickets": 4,
+        "balls": 82,
+        "matches": 4
+      },
+      {
+        "player": "SRE Lara",
+        "wickets_last5": [
+          0,
+          1
+        ],
+        "recent_economy": 0.98,
+        "recent_wickets_per_match": 0.5,
+        "total_wickets": 1,
+        "balls": 61,
+        "matches": 2
+      },
+      {
+        "player": "KM Beams",
         "wickets_last5": [
           0
         ],
-        "recent_economy": 0.0,
-        "recent_wickets_per_match": 0.0
+        "recent_economy": 1.09,
+        "recent_wickets_per_match": 0.0,
+        "total_wickets": 0,
+        "balls": 66,
+        "matches": 1
       },
       {
-        "player": "K Subramanian",
+        "player": "SI Bara",
+        "wickets_last5": [
+          1,
+          0,
+          4,
+          1,
+          3
+        ],
+        "recent_economy": 1.09,
+        "recent_wickets_per_match": 1.8,
+        "total_wickets": 11,
+        "balls": 149,
+        "matches": 6
+      },
+      {
+        "player": "RJ Quiney",
+        "wickets_last5": [
+          0,
+          0
+        ],
+        "recent_economy": 1.11,
+        "recent_wickets_per_match": 0.0,
+        "total_wickets": 0,
+        "balls": 151,
+        "matches": 2
+      },
+      {
+        "player": "CJ Connor",
+        "wickets_last5": [
+          2,
+          0
+        ],
+        "recent_economy": 1.14,
+        "recent_wickets_per_match": 1.0,
+        "total_wickets": 2,
+        "balls": 342,
+        "matches": 2
+      },
+      {
+        "player": "E Bisht",
+        "wickets_last5": [
+          3
+        ],
+        "recent_economy": 1.16,
+        "recent_wickets_per_match": 3.0,
+        "total_wickets": 3,
+        "balls": 228,
+        "matches": 1
+      },
+      {
+        "player": "RM Farrell",
+        "wickets_last5": [
+          7,
+          3
+        ],
+        "recent_economy": 1.26,
+        "recent_wickets_per_match": 5.0,
+        "total_wickets": 10,
+        "balls": 427,
+        "matches": 2
+      },
+      {
+        "player": "D Koralalage",
+        "wickets_last5": [
+          0,
+          1,
+          2,
+          4,
+          1
+        ],
+        "recent_economy": 1.3,
+        "recent_wickets_per_match": 1.6,
+        "total_wickets": 33,
+        "balls": 468,
+        "matches": 19
+      },
+      {
+        "player": "APC Kilowan",
+        "wickets_last5": [
+          1,
+          4,
+          2,
+          1
+        ],
+        "recent_economy": 1.35,
+        "recent_wickets_per_match": 2.0,
+        "total_wickets": 8,
+        "balls": 209,
+        "matches": 4
+      },
+      {
+        "player": "SA Fritz",
+        "wickets_last5": [
+          4,
+          1,
+          0
+        ],
+        "recent_economy": 1.39,
+        "recent_wickets_per_match": 1.67,
+        "total_wickets": 5,
+        "balls": 125,
+        "matches": 3
+      },
+      {
+        "player": "N David",
+        "wickets_last5": [
+          3,
+          2
+        ],
+        "recent_economy": 1.41,
+        "recent_wickets_per_match": 2.5,
+        "total_wickets": 5,
+        "balls": 98,
+        "matches": 2
+      },
+      {
+        "player": "EFB Estrada",
+        "wickets_last5": [
+          0,
+          1,
+          3,
+          1,
+          0
+        ],
+        "recent_economy": 1.42,
+        "recent_wickets_per_match": 1.0,
+        "total_wickets": 5,
+        "balls": 127,
+        "matches": 5
+      },
+      {
+        "player": "SJ Coyte",
+        "wickets_last5": [
+          4,
+          1,
+          1
+        ],
+        "recent_economy": 1.49,
+        "recent_wickets_per_match": 2.0,
+        "total_wickets": 6,
+        "balls": 523,
+        "matches": 3
+      },
+      {
+        "player": "KM Leng",
         "wickets_last5": [
           2
         ],
-        "recent_economy": 0.0,
-        "recent_wickets_per_match": 2.0
-      },
-      {
-        "player": "O Batisani",
-        "wickets_last5": [
-          1
-        ],
-        "recent_economy": 0.0,
-        "recent_wickets_per_match": 1.0
-      },
-      {
-        "player": "IL Parks",
-        "wickets_last5": [
-          2
-        ],
-        "recent_economy": 0.0,
-        "recent_wickets_per_match": 2.0
-      },
-      {
-        "player": "Lyu Yihan",
-        "wickets_last5": [
-          0
-        ],
-        "recent_economy": 0.0,
-        "recent_wickets_per_match": 0.0
-      },
-      {
-        "player": "KOA Powell",
-        "wickets_last5": [
-          0
-        ],
-        "recent_economy": 0.0,
-        "recent_wickets_per_match": 0.0
-      },
-      {
-        "player": "A Hewage",
-        "wickets_last5": [
-          1
-        ],
-        "recent_economy": 0.0,
-        "recent_wickets_per_match": 1.0
+        "recent_economy": 1.51,
+        "recent_wickets_per_match": 2.0,
+        "total_wickets": 2,
+        "balls": 123,
+        "matches": 1
       }
     ]
   }
