@@ -4,7 +4,7 @@
 
 ## What This App Does
 
-IPL T20 cricket betting analytics app. A nightly pipeline fetches live data, runs XGBoost and LightGBM models, and writes results to `cache/*.json`. The Streamlit app reads those cached files and renders seven pages. The app always works — if cache is missing, it falls back to mock data.
+IPL T20 cricket betting analytics. A nightly GitHub Actions pipeline fetches live data, runs XGBoost and LightGBM models, and writes results to `cache/*.json`. `pipeline/export_site_data.py` materialises those caches into `web/public/data/*.json`, and a **pure static React site** (hosted on Cloudflare Pages) renders 16 research pages from that JSON. In production the site never shows mock data — missing caches render explicit empty states.
 
 ## Quick Start
 
@@ -14,37 +14,44 @@ IPL T20 cricket betting analytics app. A nightly pipeline fetches live data, run
 source .venv/bin/activate           # macOS/Linux
 
 # 2. Run the data pipeline (populates cache/)
-python fetch_data.py
+python -m pipeline.run_pipeline --skip-cricsheet
 
-# 3. Run the app
-streamlit run predictions.py
+# 3. Export the static site's data bundle
+python pipeline/export_site_data.py
+
+# 4. Run the site
+cd web
+npm install
+npm run dev
 ```
 
 ## Tech Stack
 
 | Layer | Technology |
 |---|---|
-| UI | Streamlit (multi-page, 7 pages) |
+| UI | React 18 + Vite + TypeScript (static SPA, Streamlit-look design system) |
+| Charts | plotly.js (identical figures to the old Streamlit pages) |
+| Hosting | Cloudflare Pages (static) |
 | ML | XGBoost + LightGBM predictions |
 | Simulation | Monte Carlo (10,000 iterations) for playoff probabilities |
-| Data storage | JSON cache files (`cache/*.json`) |
+| Data storage | JSON cache files (`cache/*.json`) → site bundle (`web/public/data/*.json`) |
 | Scheduling | GitHub Actions (nightly at 06:00 UTC) |
 
 ## Key Files
 
 | File | Purpose |
 |---|---|
-| `predictions.py` | Streamlit entry point — sidebar + tab layout |
-| `pages_app/*.py` | One `render()` function per page — no arguments |
+| `web/src/pages/*.tsx` | One component per page — mirrors the old `pages_app/*.py` |
+| `web/src/data/*.ts` | Static JSON fetch layer + TS ports of request-time Python logic |
 | `pipeline/run_pipeline.py` | Step orchestrator for nightly data fetch |
+| `pipeline/export_site_data.py` | Cache → static site JSON bundle (runs in the nightly workflow) |
 | `pipeline/fetch_cricsheet.py` | Historical ball-by-ball data → team form, player stats, venue stats |
 | `pipeline/fetch_fixtures.py` | CricketData.org → today's fixtures + schedule |
 | `pipeline/fetch_odds.py` | The Odds API → DraftKings implied probabilities |
 | `pipeline/run_models.py` | XGBoost + LightGBM predictions |
 | `pipeline/monte_carlo.py` | 10,000-trial playoff simulator |
 | `utils/cache.py` | `load_cache()` / `save_cache()` — **all** data access goes through here |
-| `utils/data.py` | IPL team/venue constants + mock fallback functions |
-| `fetch_data.py` | CLI wrapper to run the pipeline manually |
+| `utils/data.py` | IPL team/venue constants + roster data |
 
 ## Cache File Registry
 
@@ -67,7 +74,8 @@ All cache keys are declared in `CACHE_FILES` in `utils/cache.py`. Never add a ne
 4. **Weather**: Open-Meteo API (no key required) → venue weather
 5. **Predictions**: `run_models.py` → XGBoost + LightGBM → `value_bets.json`
 6. **Simulation**: `monte_carlo.py` → 10,000 playoff simulations → `playoff_probabilities.json`
-7. **UI**: Each page calls `load_cache("key")` → renders; returns early with `st.info()` if `None`
+7. **Export**: `export_site_data.py` → `web/public/data/*.json` (committed by the nightly workflow)
+8. **UI**: Each page fetches `/data/<key>.json` → renders; shows its empty state when `data` is `null`
 
 ## Environment Variables
 

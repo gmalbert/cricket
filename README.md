@@ -50,19 +50,23 @@ Deep-dive profiles for every venue, batter, bowler, and umpire based on historic
 
 ## Getting started
 
-### 1. Install dependencies
+The front-end is a **pure static React site** (no Python server, no Streamlit). The Python pipeline remains, but it runs only inside GitHub Actions as the nightly data pull; the site consumes its exported JSON at build/serve time.
+
+### 1. Site development
+
+```bash
+cd web
+npm install
+npm run dev        # local dev server at http://localhost:5173
+npm run build      # type-check + production build into web/dist
+npm run preview    # serve the production build locally
+```
+
+### 2. Data pipeline (Python, nightly)
+
 ```bash
 pip install -r requirements.txt
 ```
-
-### 2. Run the app
-```bash
-streamlit run predictions.py
-```
-
-The app works straight away in **development mode** with simulated data so you can explore every page immediately.
-
-### 3. Connect live data (production mode)
 
 To see real predictions, you need two free API keys:
 
@@ -78,14 +82,15 @@ ODDS_API_KEY=your_key_here
 CRICKET_DATA_API_KEY=your_key_here
 ```
 
-Then run the data pipeline:
+Then run the data pipeline and refresh the site's data bundle:
 ```bash
-python fetch_data.py
+python -m pipeline.run_pipeline --skip-cricsheet
+python pipeline/export_site_data.py
 ```
 
-After that, the pipeline runs automatically every morning at 06:00 UTC via GitHub Actions, so the app always has fresh data.
+After that, the pipeline runs automatically every morning at 06:00 UTC via GitHub Actions, exports `web/public/data/*.json`, commits the result, and triggers a Cloudflare Pages redeploy — so the site always has fresh data.
 
-**Important:** In production mode (`APP_ENV=production`), the app will never show mock data. If the pipeline hasn't run or cache is missing, pages will display "No data available" instead of fake predictions.
+**Important:** In production mode (`APP_ENV=production`), the pipeline never writes mock data. If the pipeline hasn't run or a cache is missing, the site displays its "No data available" state instead of fake predictions.
 
 ---
 
@@ -101,19 +106,21 @@ After that, the pipeline runs automatically every morning at 06:00 UTC via GitHu
 6. **Run Models** — XGBoost + LightGBM predictions (with validation)
 7. **Monte Carlo** — 10,000-trial playoff probability simulator
 8. **Reconcile Predictions** — Match predictions to actual results for performance tracking
+9. **Export Site Data** — `pipeline/export_site_data.py` materialises the static bundle into `web/public/data/`
 
 ### Data Flow
 
 ```
-[APIs] → [Pipeline] → [Atomic Cache] → [Streamlit App]
-                          ↓
-                    [Run Manifests]
+[APIs] → [Nightly GH Workflow] → [Atomic Cache] → [Site Data Export] → [Cloudflare Pages]
+                                      ↓
+                                [Run Manifests]
 ```
 
 - Pipeline writes to `cache/runs/{run_id}/` during execution
 - On success, atomically promotes to production cache with backup
 - On failure, preserves last known good cache
 - Every run tracked with full manifest (errors, warnings, counts, hashes)
+- The site itself is fully static: it fetches `/data/*.json` and renders client-side
 
 ### Production States
 
@@ -135,22 +142,28 @@ Each competition tracked with granular status:
 
 ### Local Development
 ```bash
-# Development mode (shows mock data with warnings)
-APP_ENV=development streamlit run predictions.py
+cd web
+npm install
+npm run dev
 ```
 
-### Production Deployment
+### Production Deployment (Cloudflare Pages)
 
-See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) for full deployment guide covering:
-- Streamlit Cloud deployment
-- Self-hosted deployment (VPS, EC2)
-- Environment configuration
-- Monitoring setup
-- Rollback procedures
+The site is a static build hosted on **Cloudflare Pages**. Two supported paths:
+
+**A. GitHub Actions deploy (recommended, already wired):**
+- Set repository secrets `CLOUDFLARE_API_TOKEN` (Pages: Edit permission) and `CLOUDFLARE_ACCOUNT_ID`
+- Push to `main` touching `web/**` — `.github/workflows/deploy-site.yml` builds and deploys
+- Nightly data commits under `web/public/data/` trigger the same deploy
+
+**B. Cloudflare Pages Git integration:**
+- In the Cloudflare dashboard: connect the repo, root directory `web`, build command `npm run build`, output directory `dist`
+
+See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) and [web/README.md](web/README.md) for details.
 
 ### Health Monitoring
 ```bash
-# Run health check
+# Run health check (pipeline data freshness)
 python scripts/health_check.py
 
 # Expected output:
@@ -167,22 +180,22 @@ python scripts/health_check.py
 
 Run the full test suite:
 ```bash
-# Unit tests
+# Python: pipeline + export contract tests
 pytest tests/ -v
 
 # With coverage
 pytest tests/ -v --cov=pipeline --cov=utils --cov-report=term
 
-# Integration test (pipeline dry run)
-python fetch_data.py --dry-run
+# Web: type-check and build
+cd web && npm run build
 ```
 
 CI/CD runs automatically on every push:
 - Code quality (ruff, mypy)
-- Unit tests
+- Unit tests + site-data export smoke test
 - Integration tests
 - Security scanning
-- Build verification
+- Build verification (Python imports + web build)
 
 ---
 

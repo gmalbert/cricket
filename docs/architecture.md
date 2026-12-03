@@ -1,7 +1,7 @@
 # Wicket Oracle — Architecture
 
 ## Overview
-IPL T20 cricket betting analytics app. A nightly pipeline fetches live data, runs ML models, and writes results to `cache/*.json`. The Streamlit app reads those files and renders seven pages. The app always works — if cache is missing it falls back to mock data.
+IPL T20 cricket betting analytics. A nightly GitHub Actions pipeline fetches live data, runs ML models, and writes results to `cache/*.json`. `pipeline/export_site_data.py` materialises the caches into `web/public/data/*.json`, and a **pure static React site** (Cloudflare Pages) renders 16 pages client-side. In production nothing is ever mocked: missing caches render explicit empty states.
 
 ## Data Flow
 ```
@@ -21,14 +21,21 @@ pipeline/fetch_fixtures.py   pipeline/fetch_cricsheet.py  fetch_odds.py  fetch_w
                                     ↓
                               cache/*.json
                                     ↓
-                          predictions.py (Streamlit entry)
-                          pages_app/*.py (7 pages)
+                      pipeline/export_site_data.py
+                                    ↓
+                      web/public/data/*.json (committed)
+                                    ↓
+                web/ static React build (Cloudflare Pages)
+                  src/pages/*.tsx (16 pages, client-side)
 ```
 
 ## Architecture Rule: Cache-First
-- Every page reads from `cache/*.json` via `utils/cache.py`
-- Pipeline writes cache; app ONLY reads it
-- Mock fallbacks in `utils/data.py` for development only (never saved to cache)
+- Every page fetches `/data/<key>.json` produced by the nightly export
+- Pipeline writes cache; the export reads cache; the site ONLY reads the export
+- Mock fallbacks never run in production (the export preserves production nulls)
+- Request-time Python logic a browser cannot run (profile shaping, health
+  fallbacks, market-policy manifest, seeded research tables) lives in
+  `pipeline/export_site_data.py`, so the numbers stay Python-identical
 
 ## ML Models
 - **XGBoost + LightGBM** predictions (win probability per match)
@@ -58,12 +65,13 @@ pipeline/fetch_fixtures.py   pipeline/fetch_cricsheet.py  fetch_odds.py  fetch_w
 | Cricsheet | Historical ball-by-ball data | None (public) |
 
 ## Key Components
-- `predictions.py` — Streamlit entry, sidebar + tab layout
-- `pages_app/` — one `render()` function per page (no args)
+- `web/src/pages/*.tsx` — one component per page (mirrors the old `pages_app/`)
+- `web/src/data/*.ts` — static JSON fetch layer + TS ports of request-time logic
+- `web/src/styles.css` — Streamlit-look design system (light theme)
 - `pipeline/run_pipeline.py` — step orchestrator
+- `pipeline/export_site_data.py` — cache → static site JSON bundle (nightly)
 - `pipeline/reconcile_predictions.py` — nightly match vs actuals
 - `utils/cache.py` — `load_cache()`, `save_cache()`, `cache_exists()`, `cache_status()`
-- `fetch_data.py` — CLI wrapper to run pipeline manually
 
 ## Nightly Automation
-GitHub Actions (`.github/workflows/nightly.yml`) runs at 06:00 UTC daily: `python fetch_data.py --skip-cricsheet`
+GitHub Actions (`.github/workflows/nightly.yml`) runs at 06:00 UTC daily: `python -m pipeline.run_pipeline --skip-cricsheet`, then `python scripts/export_best_bets.py` and `python pipeline/export_site_data.py`, commits `cache/*.json` + `web/public/data/` to `main`; `.github/workflows/deploy-site.yml` then builds and deploys the static site to Cloudflare Pages.

@@ -1,0 +1,55 @@
+name: Deploy site to Cloudflare Pages
+
+# The Wicket Oracle front-end is a pure static React build (web/) deployed to
+# Cloudflare Pages. Nightly data refreshes land in web/public/data via the
+# nightly pipeline workflow, which triggers this deploy. The site itself has
+# no server: all data is fetched from /data/*.json at runtime.
+#
+# Required repository secrets (Settings → Secrets and variables → Actions):
+#   CLOUDFLARE_API_TOKEN   — Cloudflare token with "Cloudflare Pages: Edit"
+#   CLOUDFLARE_ACCOUNT_ID  — Cloudflare account ID
+#
+# Alternative: connect the repo in the Cloudflare Pages dashboard
+# (Git integration) with root directory `web`, build command `npm run build`,
+# output directory `dist`; this workflow can then be removed.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "web/**"
+      - ".github/workflows/deploy-site.yml"
+  workflow_dispatch:
+
+jobs:
+  build-and-deploy:
+    name: Build and deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+          cache: "npm"
+          cache-dependency-path: web/package-lock.json
+
+      - name: Install dependencies
+        working-directory: web
+        run: npm ci
+
+      - name: Build site
+        working-directory: web
+        run: npm run build
+
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: web
+          command: pages deploy dist --project-name=wicket-oracle --branch=main --commit-dirty=true

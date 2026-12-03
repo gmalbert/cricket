@@ -39,7 +39,7 @@ jobs:
         continue-on-error: true
        
       - name: Type check with mypy
-        run: mypy pipeline/ utils/ pages_app/ --ignore-missing-imports
+        run: mypy pipeline/ utils/ --ignore-missing-imports
         continue-on-error: true
 
   unit-tests:
@@ -96,9 +96,9 @@ jobs:
           pip install -r requirements.txt
           pip install pytest
       
-      - name: Run pipeline dry-run (smoke test)
+      - name: Run pipeline export (smoke test)
         run: |
-          python fetch_data.py --dry-run --skip-cricsheet
+          python pipeline/export_site_data.py --out-dir "$RUNNER_TEMP/site-data"
         env:
           APP_ENV: test
       
@@ -188,10 +188,40 @@ jobs:
           test -f pipeline/performance.py
           echo "✅ All required files present"
 
+  web-build:
+    name: Web Build Verification
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+          cache: "npm"
+          cache-dependency-path: web/package-lock.json
+
+      - name: Install dependencies
+        working-directory: web
+        run: npm ci
+
+      - name: Type-check and build site
+        working-directory: web
+        run: npm run build
+
+      - name: Verify static data bundle
+        run: |
+          test -f web/dist/index.html
+          test -f web/dist/_redirects
+          test -f web/dist/data/site_meta.json
+          echo "✅ Site build artifacts and data bundle present"
+
   notify:
     name: Notify on Failure
     runs-on: ubuntu-latest
-    needs: [lint-and-format, unit-tests, integration-tests, security-scan, build-check]
+    needs: [lint-and-format, unit-tests, integration-tests, security-scan, build-check, web-build]
     if: failure() && github.event_name == 'push'
     
     steps:

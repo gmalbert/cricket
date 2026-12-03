@@ -38,11 +38,12 @@ This runbook provides operational procedures for running Wicket Oracle in produc
 - [ ] Verify cache directory is writable (`cache/`)
 - [ ] Verify backup directory exists (`cache/backup/`)
 - [ ] Verify runs directory exists (`cache/runs/`)
-- [ ] Test pipeline dry-run: `python fetch_data.py --dry-run --skip-cricsheet`
-- [ ] Verify Streamlit starts: `streamlit run predictions.py`
+- [ ] Test the export: `python pipeline/export_site_data.py`
+- [ ] Verify the site builds: `cd web && npm ci && npm run build`
+- [ ] Configure Cloudflare Pages deploy (see docs/DEPLOYMENT.md)
 - [ ] Check logs for warnings/errors
 - [ ] Verify competition status shows correct states
-- [ ] Test with no cache (should show "No data available" in production)
+- [ ] Test with no cache (site shows "No data available" states in production)
 
 ---
 
@@ -54,13 +55,16 @@ The pipeline runs automatically via GitHub Actions at 06:00 UTC daily. To run ma
 
 ```bash
 # Full run (downloads latest Cricsheet data)
-python fetch_data.py
+python -m pipeline.run_pipeline
 
 # Skip Cricsheet download if < 23 hours old
-python fetch_data.py --skip-cricsheet
+python -m pipeline.run_pipeline --skip-cricsheet
 
 # Dry run (no cache writes)
-python fetch_data.py --dry-run
+python -m pipeline.run_pipeline --dry-run
+
+# Refresh the static site's data bundle afterwards
+python pipeline/export_site_data.py
 ```
 
 ### Pipeline Success Criteria
@@ -314,13 +318,16 @@ git push --force origin main
 - Feature values: Check `cache/runs/{run_id}/features.json`
 - Historical data: Verify `team_form.json`, `venue_stats.json` are recent
 
-### App Won't Start
+### Site Won't Load / Blank Page
 
 **Check:**
-- Python version: `python --version` (should be 3.11+)
-- Dependencies: `pip install -r requirements.txt`
-- Import errors: `python -c "import streamlit; import pipeline.run_pipeline"`
-- Port conflict: `lsof -i :8501`
+- Node version: `node --version` (should be 24+)
+- Dependencies: `cd web && npm ci`
+- Build: `cd web && npm run build` (type-check + bundle)
+- Browser console for fetch errors — the site reads `/data/*.json`; verify
+  `web/public/data/site_meta.json` exists and was committed
+- Deep links 404: confirm `web/public/_redirects` is present in the deployed
+  output (Cloudflare Pages serves it as the SPA fallback)
 
 ### API Rate Limits
 
@@ -389,7 +396,7 @@ During off-season (no matches):
 | Pipeline failures | Check GitHub Actions logs |
 | API issues | The Odds API support, CricketData.org support |
 | Model bugs | Review `tests/` and raise issue |
-| UI bugs | Check Streamlit logs, raise issue |
+| UI bugs | Check the browser console and `/data/*.json` fetches, raise issue |
 
 ---
 

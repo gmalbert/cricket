@@ -97,12 +97,16 @@ jobs:
         if: ${{ github.event.inputs.dry_run != 'true' }}
         run: python scripts/export_best_bets.py
 
-      - name: Commit and push cache and best bets
+      - name: Export static site data (web/public/data)
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: python pipeline/export_site_data.py
+
+      - name: Commit and push cache, best bets, and site data
         if: ${{ github.event.inputs.dry_run != 'true' }}
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -- cache/*.json data_files/best_bets_today.json
+          git add -- cache/*.json data_files/best_bets_today.json web/public/data
           if ! git diff --staged --quiet; then
             git commit -m "chore: nightly cache and best bets update $(date -u +'%Y-%m-%d %H:%M UTC')"
             git push
