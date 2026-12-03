@@ -149,17 +149,21 @@ npm run dev
 
 ### Production Deployment (Cloudflare Pages)
 
-The site is a static build hosted on **Cloudflare Pages**. Two supported paths:
+The site is a static build hosted on **Cloudflare Pages** via **Git integration**: Cloudflare pulls the repo from GitHub and builds it on every push — no API tokens, no repo secrets, nothing pushed from CI.
 
-**A. GitHub Actions deploy (recommended, already wired):**
-- Set repository secrets `CLOUDFLARE_API_TOKEN` (Pages: Edit permission) and `CLOUDFLARE_ACCOUNT_ID`
-- Push to `main` touching `web/**` — `.github/workflows/deploy-site.yml` builds and deploys
-- Nightly data commits under `web/public/data/` trigger the same deploy
+One-time setup in the Cloudflare dashboard (Workers & Pages → Create → Pages → **Connect to Git** → select `gmalbert/cricket`):
 
-**B. Cloudflare Pages Git integration:**
-- In the Cloudflare dashboard: connect the repo, root directory `web`, build command `npm run build`, output directory `dist`
+| Setting | Value |
+|---|---|
+| Project name | `wicket-oracle` |
+| Production branch | `main` |
+| Root directory | `web` |
+| Build command | `npm run build` |
+| Build output directory | `dist` |
 
-See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) and [web/README.md](web/README.md) for details.
+After that, every push to `main` — including the nightly pipeline's data commits under `web/public/data/` — is pulled by Cloudflare and republished automatically. Branch pushes get preview URLs.
+
+See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) and [web/README.md](web/README.md) for the full guide.
 
 ### Health Monitoring
 ```bash

@@ -74,4 +74,4 @@ pipeline/fetch_fixtures.py   pipeline/fetch_cricsheet.py  fetch_odds.py  fetch_w
 - `utils/cache.py` — `load_cache()`, `save_cache()`, `cache_exists()`, `cache_status()`
 
 ## Nightly Automation
-GitHub Actions (`.github/workflows/nightly.yml`) runs at 06:00 UTC daily: `python -m pipeline.run_pipeline --skip-cricsheet`, then `python scripts/export_best_bets.py` and `python pipeline/export_site_data.py`, commits `cache/*.json` + `web/public/data/` to `main`; `.github/workflows/deploy-site.yml` then builds and deploys the static site to Cloudflare Pages.
+GitHub Actions (`.github/workflows/nightly.yml`) runs at 06:00 UTC daily: `python -m pipeline.run_pipeline --skip-cricsheet`, then `python scripts/export_best_bets.py` and `python pipeline/export_site_data.py`, and commits `cache/*.json` + `web/public/data/` to `main`. Cloudflare Pages (Git integration) pulls that push, builds `web/`, and republishes the static site — no tokens, no CI uploads.

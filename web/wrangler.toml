@@ -1,11 +1,12 @@
 #:schema node_modules/wrangler/config-schema.json
-# Cloudflare Pages project for the Wicket Oracle static site.
+# Optional config-as-code for the Cloudflare Pages project "wicket-oracle".
 #
-# Deploy from the repo root's CI (see .github/workflows/deploy-site.yml) with:
-#   npx wrangler pages deploy
-# …or wire the repository in the Cloudflare Pages dashboard (Git integration):
-#   Build command: npm run build      (root directory: web)
-#   Build output:   web/dist
+# The production deploy path is Cloudflare Pages Git integration (the dashboard
+# pulls from GitHub and runs `npm run build` in this directory on every push to
+# main; nightly data commits under web/public/data/ trigger the same rebuild).
+# This file is not required for that flow — it simply pins the project name and
+# output directory for anyone inspecting the repo, and is honored by
+# `npx wrangler pages deploy` if you ever want a local debug deploy.
 name = "wicket-oracle"
 compatibility_date = "2026-12-01"
 pages_build_output_dir = "dist"

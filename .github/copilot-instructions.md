@@ -37,7 +37,6 @@ utils/
 cache/                  # Runtime JSON outputs (committed for the static site)
 .github/workflows/
   nightly.yml           # Pipeline + export + commit at 06:00 UTC daily
-  deploy-site.yml       # Builds web/ and deploys to Cloudflare Pages
   ci.yml                # Python tests + web build verification
 ```
 
@@ -81,11 +80,11 @@ All known cache keys are declared in `CACHE_FILES` in `utils/cache.py`. Add new 
 |---|---|
 | `ODDS_API_KEY` | The Odds API — DraftKings lines |
 | `CRICKET_DATA_API_KEY` | CricketData.org — live fixtures |
-| `CLOUDFLARE_API_TOKEN` | Cloudflare Pages deploys (CI) |
-| `CLOUDFLARE_ACCOUNT_ID` | Cloudflare account (CI) |
+
+Deployment needs no tokens or secrets: Cloudflare Pages is connected to the repo via Git integration and pulls/builds on every push to `main`.
 
 Weather (Open-Meteo) needs no key. Missing keys produce warnings, not errors — the pipeline continues with empty data for that step.
 
 ## GitHub Actions
 
-The nightly workflow (`.github/workflows/nightly.yml`) runs `python -m pipeline.run_pipeline --skip-cricsheet`, then the best-bets and site-data exports, and commits updated `cache/*.json` + `web/public/data/` back to `main`. The push triggers `deploy-site.yml`, which builds the site and deploys to Cloudflare Pages. Do not add steps that push to other branches or modify source files.
+The nightly workflow (`.github/workflows/nightly.yml`) runs `python -m pipeline.run_pipeline --skip-cricsheet`, then the best-bets and site-data exports, and commits updated `cache/*.json` + `web/public/data/` back to `main`. The Cloudflare Pages Git integration sees that push, pulls the repo, builds `web/`, and republishes the site. Do not add steps that push to other branches or modify source files.

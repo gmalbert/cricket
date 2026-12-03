@@ -42,15 +42,23 @@ python pipeline/export_site_data.py            # writes public/data/
 python pipeline/export_site_data.py --out-dir some/dir
 ```
 
-## Deployment (Cloudflare Pages)
+## Deployment (Cloudflare Pages — Git integration)
 
-`wrangler.toml` configures the Pages project (`wicket-oracle`, output `dist`). Two supported paths:
+Cloudflare pulls the repo from GitHub and builds it; nothing is uploaded from CI and no repo secrets are involved.
 
-**A. CI deploy (repo default):** `.github/workflows/deploy-site.yml` runs `npm ci && npm run build` and `wrangler pages deploy dist` on pushes to `main` that touch `web/**` (including nightly data commits under `web/public/data/`). Requires the repository secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
+**One-time dashboard setup:** Workers & Pages → Create → Pages → **Connect to Git** → `gmalbert/cricket`, with:
 
-**B. Cloudflare Git integration:** connect the repo in the Cloudflare Pages dashboard with root directory `web`, build command `npm run build`, output directory `dist`.
+| Setting | Value |
+|---|---|
+| Project name | `wicket-oracle` |
+| Production branch | `main` |
+| Root directory | `web` |
+| Build command | `npm run build` |
+| Build output directory | `dist` |
 
-`public/_redirects` (`/* /index.html 200`) enables deep links to any route; static assets (including `data/*.json`) are always served first.
+Optional: set build watch paths to `web/**` so Python-only pushes skip site rebuilds (nightly data commits always touch `web/public/data/**` and therefore always rebuild). Every push to `main` — including the nightly data commits — is pulled and republished automatically; other branches get preview URLs.
+
+`public/_redirects` (`/* /index.html 200`) enables deep links to any route; static assets (including `data/*.json`) are always served first. `web/.nvmrc` pins the Node version for the Cloudflare build.
 
 ## Page parity map
 

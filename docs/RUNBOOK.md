@@ -273,18 +273,19 @@ If the latest pipeline run produced bad data, restore from backup:
 ls -lt cache/backup/
 
 # Restore from backup (manual process)
-# 1. Stop the app
-# 2. Move current cache to a safe location
+# 1. Move current cache to a safe location
 mkdir cache/quarantine/{timestamp}
 mv cache/*.json cache/quarantine/{timestamp}/
 
-# 3. Copy backup to production
+# 2. Copy backup to production
 cp cache/backup/{timestamp}/*.json cache/
 
-# 4. Verify restored data
+# 3. Verify restored data
 cat cache/last_updated.json
 
-# 5. Restart the app
+# 4. Re-export the site bundle and let Cloudflare republish
+python pipeline/export_site_data.py
+git add web/public/data && git commit -m "chore: restore last good site data" && git push
 ```
 
 ### Rollback Code Deployment
@@ -295,9 +296,9 @@ git log --oneline -10
 git revert {commit_hash}
 git push origin main
 
-# Or reset to known good commit (use with caution)
-git reset --hard {commit_hash}
-git push --force origin main
+# Cloudflare Pages pulls the revert and rebuilds automatically.
+# For an instant switch without a rebuild, pin the previous deployment in
+# the Cloudflare Pages dashboard (Deployments -> Rollback to this deployment).
 ```
 
 ---
