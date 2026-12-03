@@ -1,17 +1,19 @@
 {
-  "generated_at": "2026-12-03T06:42:28.004154+00:00",
-  "source_run_id": "e7735750-6d8e-4f21-aefc-ddfb6058dc00",
+  "generated_at": "2026-12-03T22:07:08.801248+00:00",
+  "source_run_id": "e1693881-b6fd-4dda-a982-36f9069c032b",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
   "data": {
-    "schema_version": 1,
+    "schema_version": 2,
+    "source": "settled_prediction_ledger",
     "matchups": [],
     "venues": [],
     "edge_buckets": [],
-    "rolling_roi": [],
+    "rolling_profit": [],
     "seasons": [],
     "total_bets_analysed": 0,
-    "error": "Production matchup history requires settled prediction data."
+    "status": "insufficient_real_price_history",
+    "message": "No settled forecasts with timestamped real prices are available."
   }
 }

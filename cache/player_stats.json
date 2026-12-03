@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T06:42:27.815538+00:00",
-  "source_run_id": "e7735750-6d8e-4f21-aefc-ddfb6058dc00",
+  "generated_at": "2026-12-03T22:07:08.582392+00:00",
+  "source_run_id": "e1693881-b6fd-4dda-a982-36f9069c032b",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
@@ -1955,15 +1955,19 @@
       },
       "DA Payne": {
         "recent_scores": [
-          2,
-          0,
-          26,
-          28,
           16,
-          10
+          2,
+          4,
+          0,
+          2,
+          2,
+          4,
+          2,
+          56,
+          0
         ],
-        "recent_avg": 13.7,
-        "recent_sr": 170.8
+        "recent_avg": 8.8,
+        "recent_sr": 97.8
       },
       "DA Warner": {
         "recent_scores": [
@@ -2744,19 +2748,19 @@
       },
       "GHS Garton": {
         "recent_scores": [
+          8,
           0,
-          4,
-          10,
+          56,
+          8,
           2,
           16,
-          2,
-          38,
-          22,
-          38,
-          10
+          50,
+          0,
+          8,
+          46
         ],
-        "recent_avg": 14.2,
-        "recent_sr": 120.3
+        "recent_avg": 19.4,
+        "recent_sr": 124.4
       },
       "GJ Bailey": {
         "recent_scores": [
@@ -13372,17 +13376,19 @@
       },
       "AHT Donald": {
         "recent_scores": [
-          0,
-          7,
-          32,
-          85,
-          10,
-          13,
-          21,
-          12
+          76,
+          38,
+          46,
+          34,
+          80,
+          4,
+          12,
+          14,
+          14,
+          2
         ],
-        "recent_avg": 22.5,
-        "recent_sr": 214.3
+        "recent_avg": 32.0,
+        "recent_sr": 188.2
       },
       "AI Chudasama": {
         "recent_scores": [
@@ -26636,19 +26642,10 @@
       },
       "DMW Rawlins": {
         "recent_scores": [
-          10,
-          52,
-          3,
-          67,
-          121,
-          52,
-          17,
-          6,
-          68,
-          42
+          14
         ],
-        "recent_avg": 43.8,
-        "recent_sr": 178.0
+        "recent_avg": 14.0,
+        "recent_sr": 77.8
       },
       "DN Wellalage": {
         "recent_scores": [
@@ -40117,11 +40114,19 @@
       },
       "JM Coles": {
         "recent_scores": [
-          16,
-          33
+          58,
+          18,
+          60,
+          0,
+          4,
+          4,
+          2,
+          14,
+          36,
+          28
         ],
-        "recent_avg": 24.5,
-        "recent_sr": 106.5
+        "recent_avg": 22.4,
+        "recent_sr": 119.1
       },
       "JM Cox": {
         "recent_scores": [
@@ -79029,10 +79034,10 @@
       },
       "THS Rew": {
         "recent_scores": [
-          1
+          82
         ],
-        "recent_avg": 1.0,
-        "recent_sr": 11.1
+        "recent_avg": 82.0,
+        "recent_sr": 132.3
       },
       "TI Gajanayake": {
         "recent_scores": [
@@ -92092,32 +92097,21 @@
       },
       "DP Hughes": {
         "recent_scores": [
-          14,
-          26,
-          30,
-          60,
-          120,
-          50,
-          22,
-          0,
-          2,
-          84
+          90
         ],
-        "recent_avg": 40.8,
-        "recent_sr": 119.3
+        "recent_avg": 90.0,
+        "recent_sr": 145.2
       },
       "DR Briggs": {
         "recent_scores": [
           4,
-          4,
-          8,
-          4,
-          20,
-          0,
-          70
+          2,
+          58,
+          6,
+          10
         ],
-        "recent_avg": 15.7,
-        "recent_sr": 141.0
+        "recent_avg": 16.0,
+        "recent_sr": 153.8
       },
       "DR Drew": {
         "recent_scores": [
@@ -93027,14 +93021,19 @@
       },
       "MF Hurst": {
         "recent_scores": [
-          46,
+          10,
           6,
-          56,
-          12,
-          8
+          0,
+          4,
+          0,
+          34,
+          4,
+          100,
+          156,
+          4
         ],
-        "recent_avg": 25.6,
-        "recent_sr": 88.9
+        "recent_avg": 31.8,
+        "recent_sr": 137.1
       },
       "MG Gale": {
         "recent_scores": [
@@ -93046,13 +93045,11 @@
       },
       "MG Hogan": {
         "recent_scores": [
-          6,
-          10,
-          6,
-          4
+          4,
+          0
         ],
-        "recent_avg": 6.5,
-        "recent_sr": 72.2
+        "recent_avg": 2.0,
+        "recent_sr": 50.0
       },
       "MH Wessels": {
         "recent_scores": [
@@ -93089,15 +93086,19 @@
       },
       "MJJ Critchley": {
         "recent_scores": [
-          46,
-          70,
+          6,
+          12,
           4,
-          24,
-          46,
-          66
+          74,
+          0,
+          12,
+          42,
+          16,
+          64,
+          0
         ],
-        "recent_avg": 42.7,
-        "recent_sr": 113.3
+        "recent_avg": 23.0,
+        "recent_sr": 106.5
       },
       "MR Day": {
         "recent_scores": [
@@ -93572,19 +93573,19 @@
       },
       "SS Eskinazi": {
         "recent_scores": [
-          14,
-          24,
+          0,
+          106,
+          84,
+          0,
+          56,
+          60,
+          116,
+          18,
           50,
-          0,
-          42,
-          8,
-          108,
-          34,
-          0,
-          132
+          76
         ],
-        "recent_avg": 41.2,
-        "recent_sr": 113.2
+        "recent_avg": 56.6,
+        "recent_sr": 133.5
       },
       "Syed Faridoun": {
         "recent_scores": [
@@ -93745,14 +93746,15 @@
       "TP Alsop": {
         "recent_scores": [
           20,
-          10,
-          84,
-          78,
-          20,
-          18
+          42,
+          62,
+          0,
+          30,
+          82,
+          102
         ],
-        "recent_avg": 38.3,
-        "recent_sr": 125.0
+        "recent_avg": 48.3,
+        "recent_sr": 156.5
       },
       "TP Doropoulos": {
         "recent_scores": [
@@ -93796,10 +93798,19 @@
       },
       "TS Muyeye": {
         "recent_scores": [
-          6
+          30,
+          0,
+          48,
+          40,
+          18,
+          66,
+          10,
+          118,
+          36,
+          28
         ],
-        "recent_avg": 6.0,
-        "recent_sr": 42.9
+        "recent_avg": 39.4,
+        "recent_sr": 139.7
       },
       "TS Rogers": {
         "recent_scores": [
@@ -93933,6 +93944,31 @@
         "recent_avg": 3.6,
         "recent_sr": 69.2
       },
+      "AJ Blake": {
+        "recent_scores": [
+          88,
+          2,
+          18
+        ],
+        "recent_avg": 36.0,
+        "recent_sr": 138.5
+      },
+      "AL Davies": {
+        "recent_scores": [
+          70,
+          0,
+          0,
+          56,
+          10,
+          32,
+          60,
+          48,
+          56,
+          2
+        ],
+        "recent_avg": 33.4,
+        "recent_sr": 121.9
+      },
       "AM Rossington": {
         "recent_scores": [
           138,
@@ -93941,6 +93977,701 @@
         ],
         "recent_avg": 69.3,
         "recent_sr": 150.7
+      },
+      "AS Dale": {
+        "recent_scores": [
+          0
+        ],
+        "recent_avg": 0.0,
+        "recent_sr": 0.0
+      },
+      "BA Raine": {
+        "recent_scores": [
+          14,
+          12,
+          2,
+          6,
+          36
+        ],
+        "recent_avg": 14.0,
+        "recent_sr": 120.7
+      },
+      "BC Cullen": {
+        "recent_scores": [
+          4,
+          0,
+          2,
+          30
+        ],
+        "recent_avg": 9.0,
+        "recent_sr": 120.0
+      },
+      "BGF Green": {
+        "recent_scores": [
+          20,
+          50,
+          32
+        ],
+        "recent_avg": 34.0,
+        "recent_sr": 118.6
+      },
+      "BI Kellaway": {
+        "recent_scores": [
+          2,
+          66,
+          2
+        ],
+        "recent_avg": 23.3,
+        "recent_sr": 125.0
+      },
+      "BL D'Oliveira": {
+        "recent_scores": [
+          16,
+          4
+        ],
+        "recent_avg": 10.0,
+        "recent_sr": 45.5
+      },
+      "BS McKinney": {
+        "recent_scores": [
+          0,
+          0,
+          36,
+          0,
+          88,
+          8,
+          12,
+          4,
+          0,
+          22
+        ],
+        "recent_avg": 17.0,
+        "recent_sr": 111.8
+      },
+      "CB Cooke": {
+        "recent_scores": [
+          8,
+          22,
+          10
+        ],
+        "recent_avg": 13.3,
+        "recent_sr": 95.2
+      },
+      "CF Parkinson": {
+        "recent_scores": [
+          2,
+          4,
+          0,
+          2
+        ],
+        "recent_avg": 2.0,
+        "recent_sr": 57.1
+      },
+      "CG Benjamin": {
+        "recent_scores": [
+          16,
+          28,
+          14,
+          2,
+          0,
+          26,
+          4,
+          24,
+          36,
+          34
+        ],
+        "recent_avg": 18.4,
+        "recent_sr": 109.5
+      },
+      "CG Harrison": {
+        "recent_scores": [
+          0,
+          24,
+          4,
+          2,
+          26,
+          2,
+          46
+        ],
+        "recent_avg": 14.9,
+        "recent_sr": 123.8
+      },
+      "CN Miles": {
+        "recent_scores": [
+          2
+        ],
+        "recent_avg": 2.0,
+        "recent_sr": 50.0
+      },
+      "CP Wood": {
+        "recent_scores": [
+          0,
+          10,
+          0,
+          10,
+          2,
+          0
+        ],
+        "recent_avg": 3.7,
+        "recent_sr": 84.6
+      },
+      "D Moriarty": {
+        "recent_scores": [
+          2
+        ],
+        "recent_avg": 2.0,
+        "recent_sr": 33.3
+      },
+      "DA Douthwaite": {
+        "recent_scores": [
+          8
+        ],
+        "recent_avg": 8.0,
+        "recent_sr": 40.0
+      },
+      "DG Bedingham": {
+        "recent_scores": [
+          61,
+          0,
+          95,
+          82,
+          35,
+          66,
+          49,
+          44,
+          41,
+          25
+        ],
+        "recent_avg": 49.8,
+        "recent_sr": 68.0
+      },
+      "DJ Bell-Drummond": {
+        "recent_scores": [
+          140,
+          28,
+          24,
+          88,
+          22,
+          0
+        ],
+        "recent_avg": 50.3,
+        "recent_sr": 115.3
+      },
+      "DJ Vilas": {
+        "recent_scores": [
+          34,
+          24,
+          13,
+          15,
+          8
+        ],
+        "recent_avg": 18.8,
+        "recent_sr": 44.5
+      },
+      "DL Lloyd": {
+        "recent_scores": [
+          0,
+          12
+        ],
+        "recent_avg": 6.0,
+        "recent_sr": 85.7
+      },
+      "G Clark": {
+        "recent_scores": [
+          2,
+          76,
+          72,
+          52,
+          2,
+          66,
+          0,
+          54,
+          34
+        ],
+        "recent_avg": 39.8,
+        "recent_sr": 140.9
+      },
+      "GG White": {
+        "recent_scores": [
+          28,
+          6
+        ],
+        "recent_avg": 17.0,
+        "recent_sr": 141.7
+      },
+      "GL van Buuren": {
+        "recent_scores": [
+          2
+        ],
+        "recent_avg": 2.0,
+        "recent_sr": 50.0
+      },
+      "GLS Scrimshaw": {
+        "recent_scores": [
+          10
+        ],
+        "recent_avg": 10.0,
+        "recent_sr": 166.7
+      },
+      "HJH Brookes": {
+        "recent_scores": [
+          4,
+          0,
+          4
+        ],
+        "recent_avg": 2.7,
+        "recent_sr": 57.1
+      },
+      "J Clark": {
+        "recent_scores": [
+          10,
+          14,
+          0,
+          0
+        ],
+        "recent_avg": 6.0,
+        "recent_sr": 85.7
+      },
+      "J Hull": {
+        "recent_scores": [
+          9
+        ],
+        "recent_avg": 9.0,
+        "recent_sr": 56.2
+      },
+      "J Moores": {
+        "recent_scores": [
+          22
+        ],
+        "recent_avg": 22.0,
+        "recent_sr": 137.5
+      },
+      "JA Haynes": {
+        "recent_scores": [
+          4
+        ],
+        "recent_avg": 4.0,
+        "recent_sr": 100.0
+      },
+      "JB Cracknell": {
+        "recent_scores": [
+          70,
+          10,
+          30
+        ],
+        "recent_avg": 36.7,
+        "recent_sr": 134.1
+      },
+      "JB Lintott": {
+        "recent_scores": [
+          2,
+          4,
+          4,
+          4
+        ],
+        "recent_avg": 3.5,
+        "recent_sr": 43.8
+      },
+      "JEK Rew": {
+        "recent_scores": [
+          39
+        ],
+        "recent_avg": 39.0,
+        "recent_sr": 43.3
+      },
+      "JJ Cobb": {
+        "recent_scores": [
+          34,
+          6,
+          0,
+          0,
+          18,
+          22,
+          10,
+          56,
+          24,
+          4
+        ],
+        "recent_avg": 17.4,
+        "recent_sr": 110.1
+      },
+      "JJ Weatherley": {
+        "recent_scores": [
+          84,
+          12,
+          0,
+          16
+        ],
+        "recent_avg": 28.0,
+        "recent_sr": 105.7
+      },
+      "JK Fuller": {
+        "recent_scores": [
+          4,
+          32,
+          8,
+          2
+        ],
+        "recent_avg": 11.5,
+        "recent_sr": 109.5
+      },
+      "JL du Plooy": {
+        "recent_scores": [
+          24,
+          48
+        ],
+        "recent_avg": 36.0,
+        "recent_sr": 138.5
+      },
+      "KS Carlson": {
+        "recent_scores": [
+          38
+        ],
+        "recent_avg": 38.0,
+        "recent_sr": 100.0
+      },
+      "LA Patterson-White": {
+        "recent_scores": [
+          34,
+          20,
+          2
+        ],
+        "recent_avg": 18.7,
+        "recent_sr": 155.6
+      },
+      "LJ Fletcher": {
+        "recent_scores": [
+          4,
+          8
+        ],
+        "recent_avg": 6.0,
+        "recent_sr": 120.0
+      },
+      "LM Reece": {
+        "recent_scores": [
+          0,
+          48
+        ],
+        "recent_avg": 24.0,
+        "recent_sr": 96.0
+      },
+      "LPJ Kimber": {
+        "recent_scores": [
+          12,
+          28,
+          0,
+          4,
+          24
+        ],
+        "recent_avg": 13.6,
+        "recent_sr": 106.2
+      },
+      "LWP Wells": {
+        "recent_scores": [
+          18,
+          58,
+          26,
+          24,
+          0,
+          106,
+          28,
+          4,
+          16,
+          0
+        ],
+        "recent_avg": 28.0,
+        "recent_sr": 133.3
+      },
+      "M Carter": {
+        "recent_scores": [
+          2,
+          0,
+          0,
+          0,
+          28,
+          2,
+          16,
+          26
+        ],
+        "recent_avg": 9.2,
+        "recent_sr": 132.1
+      },
+      "MD Fisher": {
+        "recent_scores": [
+          50,
+          0
+        ],
+        "recent_avg": 25.0,
+        "recent_sr": 55.6
+      },
+      "MDE Holden": {
+        "recent_scores": [
+          2,
+          28,
+          14,
+          12,
+          14,
+          16,
+          44,
+          30,
+          26,
+          76
+        ],
+        "recent_avg": 26.2,
+        "recent_sr": 115.9
+      },
+      "ME Milnes": {
+        "recent_scores": [
+          0,
+          8,
+          0,
+          2
+        ],
+        "recent_avg": 2.5,
+        "recent_sr": 83.3
+      },
+      "ML Revis": {
+        "recent_scores": [
+          8,
+          12,
+          30,
+          12
+        ],
+        "recent_avg": 15.5,
+        "recent_sr": 147.6
+      },
+      "MS Crane": {
+        "recent_scores": [
+          6
+        ],
+        "recent_avg": 6.0,
+        "recent_sr": 54.5
+      },
+      "MS Pepper": {
+        "recent_scores": [
+          0,
+          16,
+          12,
+          0,
+          56,
+          20,
+          12,
+          8,
+          6,
+          54
+        ],
+        "recent_avg": 18.4,
+        "recent_sr": 88.5
+      },
+      "Miles Hammond": {
+        "recent_scores": [
+          8,
+          34,
+          62,
+          40,
+          34,
+          2,
+          56,
+          6,
+          76,
+          14
+        ],
+        "recent_avg": 33.2,
+        "recent_sr": 128.7
+      },
+      "NA Sowter": {
+        "recent_scores": [
+          2,
+          4,
+          0,
+          0,
+          8,
+          12,
+          14,
+          8
+        ],
+        "recent_avg": 6.0,
+        "recent_sr": 120.0
+      },
+      "OB Cox": {
+        "recent_scores": [
+          34
+        ],
+        "recent_avg": 34.0,
+        "recent_sr": 141.7
+      },
+      "OFM Sykes": {
+        "recent_scores": [
+          46
+        ],
+        "recent_avg": 46.0,
+        "recent_sr": 153.3
+      },
+      "OG Robinson": {
+        "recent_scores": [
+          26,
+          24,
+          16,
+          22,
+          0,
+          40,
+          50
+        ],
+        "recent_avg": 25.4,
+        "recent_sr": 118.7
+      },
+      "RF Higgins": {
+        "recent_scores": [
+          56,
+          24,
+          0,
+          12,
+          22,
+          16,
+          6,
+          2
+        ],
+        "recent_avg": 17.2,
+        "recent_sr": 101.5
+      },
+      "RK Patel": {
+        "recent_scores": [
+          6,
+          50
+        ],
+        "recent_avg": 28.0,
+        "recent_sr": 93.3
+      },
+      "SA Zaib": {
+        "recent_scores": [
+          6,
+          12,
+          2,
+          42,
+          10,
+          30,
+          4,
+          26,
+          2,
+          42
+        ],
+        "recent_avg": 17.6,
+        "recent_sr": 110.0
+      },
+      "SG Budinger": {
+        "recent_scores": [
+          0
+        ],
+        "recent_avg": 0.0,
+        "recent_sr": 0.0
+      },
+      "SJ Cook": {
+        "recent_scores": [
+          0,
+          8,
+          2
+        ],
+        "recent_avg": 3.3,
+        "recent_sr": 166.7
+      },
+      "SJ Mullaney": {
+        "recent_scores": [
+          10,
+          34,
+          98,
+          20,
+          22
+        ],
+        "recent_avg": 36.8,
+        "recent_sr": 141.5
+      },
+      "SR Dickson": {
+        "recent_scores": [
+          46,
+          102,
+          68,
+          18,
+          22,
+          40,
+          4,
+          16,
+          36,
+          32
+        ],
+        "recent_avg": 38.4,
+        "recent_sr": 131.5
+      },
+      "TE Albert": {
+        "recent_scores": [
+          8
+        ],
+        "recent_avg": 8.0,
+        "recent_sr": 80.0
+      },
+      "TE Lawes": {
+        "recent_scores": [
+          22,
+          2,
+          4,
+          8,
+          0,
+          8
+        ],
+        "recent_avg": 7.3,
+        "recent_sr": 64.7
+      },
+      "TG Helm": {
+        "recent_scores": [
+          0,
+          2,
+          4,
+          22,
+          16,
+          4,
+          34,
+          26,
+          0
+        ],
+        "recent_avg": 12.0,
+        "recent_sr": 91.5
+      },
+      "TH Aspinwall": {
+        "recent_scores": [
+          36
+        ],
+        "recent_avg": 36.0,
+        "recent_sr": 150.0
+      },
+      "TJ Moores": {
+        "recent_scores": [
+          2,
+          12,
+          56,
+          46,
+          22,
+          8,
+          10,
+          36
+        ],
+        "recent_avg": 24.0,
+        "recent_sr": 111.6
+      },
+      "WCF Smeed": {
+        "recent_scores": [
+          26,
+          4,
+          126,
+          4
+        ],
+        "recent_avg": 40.0,
+        "recent_sr": 133.3
+      },
+      "ZJ Chappell": {
+        "recent_scores": [
+          0
+        ],
+        "recent_avg": 0.0,
+        "recent_sr": 0.0
       },
       "Aamer Azmat": {
         "recent_scores": [
@@ -94112,17 +94843,6 @@
         "recent_avg": 36.7,
         "recent_sr": 148.6
       },
-      "DJ Vilas": {
-        "recent_scores": [
-          34,
-          24,
-          13,
-          15,
-          8
-        ],
-        "recent_avg": 18.8,
-        "recent_sr": 44.5
-      },
       "Faisal Akram": {
         "recent_scores": [
           8,
@@ -94256,24 +94976,6 @@
         ],
         "recent_avg": 38.0,
         "recent_sr": 95.0
-      },
-      "JK Fuller": {
-        "recent_scores": [
-          4,
-          32,
-          8,
-          2
-        ],
-        "recent_avg": 11.5,
-        "recent_sr": 109.5
-      },
-      "JL du Plooy": {
-        "recent_scores": [
-          24,
-          48
-        ],
-        "recent_avg": 36.0,
-        "recent_sr": 138.5
       },
       "Jahanzaib Sultan": {
         "recent_scores": [
@@ -94758,20 +95460,6 @@
         "recent_avg": 33.8,
         "recent_sr": 111.9
       },
-      "TJ Moores": {
-        "recent_scores": [
-          2,
-          12,
-          56,
-          46,
-          22,
-          8,
-          10,
-          36
-        ],
-        "recent_avg": 24.0,
-        "recent_sr": 111.6
-      },
       "Ubaid Shah": {
         "recent_scores": [
           0
@@ -94824,16 +95512,6 @@
         ],
         "recent_avg": 1.5,
         "recent_sr": 33.3
-      },
-      "WCF Smeed": {
-        "recent_scores": [
-          26,
-          4,
-          126,
-          4
-        ],
-        "recent_avg": 40.0,
-        "recent_sr": 133.3
       },
       "Waqas Maqsood": {
         "recent_scores": [
@@ -95158,16 +95836,6 @@
         ],
         "recent_avg": 14.9,
         "recent_sr": 60.8
-      },
-      "JB Lintott": {
-        "recent_scores": [
-          2,
-          4,
-          4,
-          4
-        ],
-        "recent_avg": 3.5,
-        "recent_sr": 43.8
       },
       "JC Carmichael": {
         "recent_scores": [
@@ -100773,18 +101441,6 @@
         "recent_avg": 31.3,
         "recent_sr": 195.8
       },
-      "DJ Bell-Drummond": {
-        "recent_scores": [
-          140,
-          28,
-          24,
-          88,
-          22,
-          0
-        ],
-        "recent_avg": 50.3,
-        "recent_sr": 115.3
-      },
       "DN Phillips": {
         "recent_scores": [
           8,
@@ -101389,22 +102045,6 @@
         "recent_avg": 0.0,
         "recent_sr": 0.0
       },
-      "DG Bedingham": {
-        "recent_scores": [
-          61,
-          0,
-          95,
-          82,
-          35,
-          66,
-          49,
-          44,
-          41,
-          25
-        ],
-        "recent_avg": 49.8,
-        "recent_sr": 68.0
-      },
       "DJ Terbrugge": {
         "recent_scores": [
           2
@@ -101599,13 +102239,6 @@
         "recent_avg": 5.0,
         "recent_sr": 10.9
       },
-      "J Hull": {
-        "recent_scores": [
-          9
-        ],
-        "recent_avg": 9.0,
-        "recent_sr": 56.2
-      },
       "J Smit": {
         "recent_scores": [
           12,
@@ -101637,13 +102270,6 @@
         ],
         "recent_avg": 5.0,
         "recent_sr": 35.7
-      },
-      "JEK Rew": {
-        "recent_scores": [
-          39
-        ],
-        "recent_avg": 39.0,
-        "recent_sr": 43.3
       },
       "JK Silva": {
         "recent_scores": [
@@ -101906,14 +102532,6 @@
         "recent_avg": 35.5,
         "recent_sr": 62.0
       },
-      "MD Fisher": {
-        "recent_scores": [
-          50,
-          0
-        ],
-        "recent_avg": 25.0,
-        "recent_sr": 55.6
-      },
       "MD Rae": {
         "recent_scores": [
           13
@@ -102034,13 +102652,6 @@
         ],
         "recent_avg": 58.0,
         "recent_sr": 43.6
-      },
-      "MS Crane": {
-        "recent_scores": [
-          6
-        ],
-        "recent_avg": 6.0,
-        "recent_sr": 54.5
       },
       "Mahfijul Islam": {
         "recent_scores": [
@@ -104441,14 +105052,14 @@
       },
       "GHS Garton": {
         "wickets_last5": [
-          2,
           0,
-          4,
           0,
-          2
+          0,
+          0,
+          0
         ],
-        "recent_economy": 10.15,
-        "recent_wickets_per_match": 1.6
+        "recent_economy": 9.65,
+        "recent_wickets_per_match": 0.0
       },
       "GJ Maxwell": {
         "wickets_last5": [
@@ -121172,11 +121783,11 @@
       },
       "Farhan Ahmed": {
         "wickets_last5": [
-          1,
+          0,
           0
         ],
-        "recent_economy": 7.6,
-        "recent_wickets_per_match": 0.5
+        "recent_economy": 12.0,
+        "recent_wickets_per_match": 0.0
       },
       "Farial Zia Safdar": {
         "wickets_last5": [
@@ -127278,13 +127889,14 @@
       },
       "JM Coles": {
         "wickets_last5": [
+          2,
+          2,
           0,
           0,
-          0,
-          0
+          4
         ],
-        "recent_economy": 9.11,
-        "recent_wickets_per_match": 0.0
+        "recent_economy": 6.92,
+        "recent_wickets_per_match": 1.6
       },
       "JM Davison": {
         "wickets_last5": [
@@ -160128,13 +160740,11 @@
       "JA Chohan": {
         "wickets_last5": [
           0,
-          2,
-          2,
-          4,
-          0
+          0,
+          2
         ],
-        "recent_economy": 6.92,
-        "recent_wickets_per_match": 1.6
+        "recent_economy": 10.71,
+        "recent_wickets_per_match": 0.67
       },
       "JA Freeman": {
         "wickets_last5": [
@@ -160469,14 +161079,14 @@
       },
       "MG Hogan": {
         "wickets_last5": [
-          2,
-          2,
-          2,
+          0,
           4,
+          2,
+          2,
           0
         ],
-        "recent_economy": 8.59,
-        "recent_wickets_per_match": 2.0
+        "recent_economy": 9.95,
+        "recent_wickets_per_match": 1.6
       },
       "MJ Johnston": {
         "wickets_last5": [
@@ -160491,13 +161101,13 @@
       },
       "MJJ Critchley": {
         "wickets_last5": [
+          2,
           0,
           0,
-          4,
-          0,
+          2,
           0
         ],
-        "recent_economy": 9.38,
+        "recent_economy": 7.76,
         "recent_wickets_per_match": 0.8
       },
       "MR Day": {
@@ -160858,10 +161468,10 @@
       },
       "TA Lammonby": {
         "wickets_last5": [
-          0
+          2
         ],
-        "recent_economy": 10.0,
-        "recent_wickets_per_match": 0.0
+        "recent_economy": 9.6,
+        "recent_wickets_per_match": 2.0
       },
       "TD Andrews": {
         "wickets_last5": [
@@ -161036,6 +161646,423 @@
         ],
         "recent_economy": 0.0,
         "recent_wickets_per_match": 0.0
+      },
+      "AS Dale": {
+        "wickets_last5": [
+          2,
+          2,
+          0
+        ],
+        "recent_economy": 12.0,
+        "recent_wickets_per_match": 1.33
+      },
+      "BA Raine": {
+        "wickets_last5": [
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        "recent_economy": 10.36,
+        "recent_wickets_per_match": 1.6
+      },
+      "BC Cullen": {
+        "wickets_last5": [
+          6,
+          4,
+          2,
+          2,
+          4
+        ],
+        "recent_economy": 8.97,
+        "recent_wickets_per_match": 3.6
+      },
+      "BGF Green": {
+        "wickets_last5": [
+          0,
+          0,
+          4
+        ],
+        "recent_economy": 7.02,
+        "recent_wickets_per_match": 1.33
+      },
+      "BI Kellaway": {
+        "wickets_last5": [
+          0,
+          2,
+          2,
+          4
+        ],
+        "recent_economy": 7.07,
+        "recent_wickets_per_match": 2.0
+      },
+      "BL D'Oliveira": {
+        "wickets_last5": [
+          0,
+          0
+        ],
+        "recent_economy": 6.0,
+        "recent_wickets_per_match": 0.0
+      },
+      "BW Sanderson": {
+        "wickets_last5": [
+          0,
+          2,
+          0,
+          2,
+          4
+        ],
+        "recent_economy": 9.36,
+        "recent_wickets_per_match": 1.6
+      },
+      "CF Parkinson": {
+        "wickets_last5": [
+          2,
+          4,
+          0,
+          0,
+          2
+        ],
+        "recent_economy": 8.94,
+        "recent_wickets_per_match": 1.6
+      },
+      "CG Harrison": {
+        "wickets_last5": [
+          4,
+          4,
+          2,
+          2,
+          0
+        ],
+        "recent_economy": 9.28,
+        "recent_wickets_per_match": 2.4
+      },
+      "CN Miles": {
+        "wickets_last5": [
+          0,
+          4,
+          0,
+          2,
+          0
+        ],
+        "recent_economy": 10.0,
+        "recent_wickets_per_match": 1.2
+      },
+      "CP Wood": {
+        "wickets_last5": [
+          4,
+          4,
+          0,
+          2,
+          0
+        ],
+        "recent_economy": 7.64,
+        "recent_wickets_per_match": 2.0
+      },
+      "D Moriarty": {
+        "wickets_last5": [
+          0
+        ],
+        "recent_economy": 7.71,
+        "recent_wickets_per_match": 0.0
+      },
+      "DY Pennington": {
+        "wickets_last5": [
+          2,
+          0,
+          0,
+          0,
+          4
+        ],
+        "recent_economy": 8.55,
+        "recent_wickets_per_match": 1.2
+      },
+      "GG White": {
+        "wickets_last5": [
+          0,
+          0,
+          0
+        ],
+        "recent_economy": 9.76,
+        "recent_wickets_per_match": 0.0
+      },
+      "GL van Buuren": {
+        "wickets_last5": [
+          0
+        ],
+        "recent_economy": 16.8,
+        "recent_wickets_per_match": 0.0
+      },
+      "HJH Brookes": {
+        "wickets_last5": [
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "recent_economy": 10.29,
+        "recent_wickets_per_match": 0.4
+      },
+      "J Clark": {
+        "wickets_last5": [
+          2,
+          0,
+          0,
+          4,
+          0
+        ],
+        "recent_economy": 9.49,
+        "recent_wickets_per_match": 1.2
+      },
+      "J Hull": {
+        "wickets_last5": [
+          3
+        ],
+        "recent_economy": 4.9,
+        "recent_wickets_per_match": 3.0
+      },
+      "JB Lintott": {
+        "wickets_last5": [
+          0,
+          0,
+          4,
+          0,
+          4
+        ],
+        "recent_economy": 7.2,
+        "recent_wickets_per_match": 1.6
+      },
+      "JJ Cobb": {
+        "wickets_last5": [
+          0,
+          2,
+          0,
+          2,
+          0
+        ],
+        "recent_economy": 8.29,
+        "recent_wickets_per_match": 0.8
+      },
+      "JK Fuller": {
+        "wickets_last5": [
+          6,
+          4,
+          4,
+          2,
+          4
+        ],
+        "recent_economy": 7.97,
+        "recent_wickets_per_match": 4.0
+      },
+      "JL du Plooy": {
+        "wickets_last5": [
+          0
+        ],
+        "recent_economy": 2.0,
+        "recent_wickets_per_match": 0.0
+      },
+      "LA Patterson-White": {
+        "wickets_last5": [
+          0,
+          0,
+          0,
+          4,
+          2
+        ],
+        "recent_economy": 7.89,
+        "recent_wickets_per_match": 1.2
+      },
+      "LJ Fletcher": {
+        "wickets_last5": [
+          0,
+          4,
+          2,
+          2,
+          0
+        ],
+        "recent_economy": 8.64,
+        "recent_wickets_per_match": 1.6
+      },
+      "LM Reece": {
+        "wickets_last5": [
+          0
+        ],
+        "recent_economy": 13.2,
+        "recent_wickets_per_match": 0.0
+      },
+      "LWP Wells": {
+        "wickets_last5": [
+          0,
+          0,
+          2,
+          4,
+          0
+        ],
+        "recent_economy": 7.7,
+        "recent_wickets_per_match": 1.2
+      },
+      "M Carter": {
+        "wickets_last5": [
+          2,
+          4,
+          0,
+          0,
+          0
+        ],
+        "recent_economy": 7.88,
+        "recent_wickets_per_match": 1.2
+      },
+      "M Lumsden": {
+        "wickets_last5": [
+          0
+        ],
+        "recent_economy": 22.8,
+        "recent_wickets_per_match": 0.0
+      },
+      "MD Fisher": {
+        "wickets_last5": [
+          5,
+          1
+        ],
+        "recent_economy": 2.84,
+        "recent_wickets_per_match": 3.0
+      },
+      "ME Milnes": {
+        "wickets_last5": [
+          0,
+          2,
+          6,
+          0,
+          2
+        ],
+        "recent_economy": 10.36,
+        "recent_wickets_per_match": 2.0
+      },
+      "ML Revis": {
+        "wickets_last5": [
+          0,
+          0,
+          2,
+          0,
+          2
+        ],
+        "recent_economy": 10.52,
+        "recent_wickets_per_match": 0.8
+      },
+      "MT Stanley": {
+        "wickets_last5": [
+          0,
+          0,
+          2
+        ],
+        "recent_economy": 11.07,
+        "recent_wickets_per_match": 0.67
+      },
+      "NA Sowter": {
+        "wickets_last5": [
+          4
+        ],
+        "recent_economy": 9.25,
+        "recent_wickets_per_match": 4.0
+      },
+      "OE Robinson": {
+        "wickets_last5": [
+          5,
+          8,
+          8,
+          7,
+          0
+        ],
+        "recent_economy": 2.35,
+        "recent_wickets_per_match": 5.6
+      },
+      "RF Higgins": {
+        "wickets_last5": [
+          0,
+          0,
+          4,
+          0,
+          6
+        ],
+        "recent_economy": 7.68,
+        "recent_wickets_per_match": 2.0
+      },
+      "SA Zaib": {
+        "wickets_last5": [
+          0,
+          2,
+          0,
+          2,
+          0
+        ],
+        "recent_economy": 9.33,
+        "recent_wickets_per_match": 0.8
+      },
+      "SJ Cook": {
+        "wickets_last5": [
+          1
+        ],
+        "recent_economy": 3.79,
+        "recent_wickets_per_match": 1.0
+      },
+      "SJ Mullaney": {
+        "wickets_last5": [
+          2,
+          2
+        ],
+        "recent_economy": 7.44,
+        "recent_wickets_per_match": 2.0
+      },
+      "TE Lawes": {
+        "wickets_last5": [
+          0,
+          0,
+          0,
+          2,
+          4
+        ],
+        "recent_economy": 9.22,
+        "recent_wickets_per_match": 1.2
+      },
+      "TG Helm": {
+        "wickets_last5": [
+          2,
+          2,
+          4,
+          0,
+          2
+        ],
+        "recent_economy": 9.03,
+        "recent_wickets_per_match": 2.0
+      },
+      "TH Aspinwall": {
+        "wickets_last5": [
+          6,
+          0,
+          2,
+          2
+        ],
+        "recent_economy": 6.96,
+        "recent_wickets_per_match": 2.5
+      },
+      "WL Madsen": {
+        "wickets_last5": [
+          0
+        ],
+        "recent_economy": 13.2,
+        "recent_wickets_per_match": 0.0
+      },
+      "ZJ Chappell": {
+        "wickets_last5": [
+          2,
+          10,
+          2,
+          0
+        ],
+        "recent_economy": 9.62,
+        "recent_wickets_per_match": 3.5
       },
       "Aamer Azmat": {
         "wickets_last5": [
@@ -161328,24 +162355,6 @@
         ],
         "recent_economy": 3.25,
         "recent_wickets_per_match": 3.0
-      },
-      "JK Fuller": {
-        "wickets_last5": [
-          6,
-          4,
-          4,
-          2,
-          4
-        ],
-        "recent_economy": 7.97,
-        "recent_wickets_per_match": 4.0
-      },
-      "JL du Plooy": {
-        "wickets_last5": [
-          0
-        ],
-        "recent_economy": 2.0,
-        "recent_wickets_per_match": 0.0
       },
       "Jalat Khan": {
         "wickets_last5": [
@@ -162005,17 +163014,6 @@
         "recent_economy": 2.66,
         "recent_wickets_per_match": 5.4
       },
-      "JB Lintott": {
-        "wickets_last5": [
-          0,
-          0,
-          4,
-          0,
-          4
-        ],
-        "recent_economy": 7.2,
-        "recent_wickets_per_match": 1.6
-      },
       "JC Carmichael": {
         "wickets_last5": [
           2,
@@ -162274,13 +163272,6 @@
         ],
         "recent_economy": 9.19,
         "recent_wickets_per_match": 1.2
-      },
-      "NA Sowter": {
-        "wickets_last5": [
-          4
-        ],
-        "recent_economy": 9.25,
-        "recent_wickets_per_match": 4.0
       },
       "ND Stewart": {
         "wickets_last5": [
@@ -166578,13 +167569,6 @@
         "recent_economy": 1.74,
         "recent_wickets_per_match": 3.0
       },
-      "J Hull": {
-        "wickets_last5": [
-          3
-        ],
-        "recent_economy": 4.9,
-        "recent_wickets_per_match": 3.0
-      },
       "JA Raval": {
         "wickets_last5": [
           1,
@@ -166795,14 +167779,6 @@
         "recent_economy": 4.36,
         "recent_wickets_per_match": 2.4
       },
-      "MD Fisher": {
-        "wickets_last5": [
-          5,
-          1
-        ],
-        "recent_economy": 2.84,
-        "recent_wickets_per_match": 3.0
-      },
       "MD Rae": {
         "wickets_last5": [
           2,
@@ -166962,17 +167938,6 @@
         "recent_economy": 3.64,
         "recent_wickets_per_match": 2.5
       },
-      "OE Robinson": {
-        "wickets_last5": [
-          5,
-          8,
-          8,
-          7,
-          0
-        ],
-        "recent_economy": 2.35,
-        "recent_wickets_per_match": 5.6
-      },
       "P Dimri": {
         "wickets_last5": [
           5
@@ -167117,13 +168082,6 @@
         ],
         "recent_economy": 6.37,
         "recent_wickets_per_match": 0.0
-      },
-      "SJ Cook": {
-        "wickets_last5": [
-          1
-        ],
-        "recent_economy": 3.79,
-        "recent_wickets_per_match": 1.0
       },
       "SJ Elliott": {
         "wickets_last5": [

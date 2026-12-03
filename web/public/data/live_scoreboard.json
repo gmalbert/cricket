@@ -1,1 +1,1 @@
-{"generated_at":null,"source_run_id":null,"source_status":null,"is_mock":false,"app_env":null,"exported_at":"2026-12-03T21:49:28.223345+00:00","data":null}
+{"generated_at":"2026-12-03T22:07:09.761861+00:00","source_run_id":"e1693881-b6fd-4dda-a982-36f9069c032b","source_status":"ready","is_mock":false,"app_env":null,"exported_at":"2026-12-03T22:07:10.505822+00:00","data":{"events":[],"error":"404 Client Error: Not Found for url: https://site.api.espn.com/apis/site/v2/sports/cricket/ipl/scoreboard"}}

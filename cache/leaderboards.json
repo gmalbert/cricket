@@ -1,0 +1,174 @@
+{
+  "generated_at": "2026-12-03T22:07:09.761562+00:00",
+  "source_run_id": "e1693881-b6fd-4dda-a982-36f9069c032b",
+  "source_status": "ready",
+  "schema_version": 1,
+  "is_mock": false,
+  "data": {
+    "orange_cap": [],
+    "purple_cap": [],
+    "most_sixes": [],
+    "best_economy": [
+      {
+        "player": "AC Gilchrist",
+        "wickets_last5": [
+          2
+        ],
+        "recent_economy": 0.0,
+        "recent_wickets_per_match": 2.0
+      },
+      {
+        "player": "M Terblanche",
+        "wickets_last5": [
+          0
+        ],
+        "recent_economy": 0.0,
+        "recent_wickets_per_match": 0.0
+      },
+      {
+        "player": "AJ Blackwell",
+        "wickets_last5": [
+          0
+        ],
+        "recent_economy": 0.0,
+        "recent_wickets_per_match": 0.0
+      },
+      {
+        "player": "DR Flynn",
+        "wickets_last5": [
+          0
+        ],
+        "recent_economy": 0.0,
+        "recent_wickets_per_match": 0.0
+      },
+      {
+        "player": "A Lyth",
+        "wickets_last5": [
+          0
+        ],
+        "recent_economy": 0.0,
+        "recent_wickets_per_match": 0.0
+      },
+      {
+        "player": "Sohail Akhtar",
+        "wickets_last5": [
+          0
+        ],
+        "recent_economy": 0.0,
+        "recent_wickets_per_match": 0.0
+      },
+      {
+        "player": "MLG Silva",
+        "wickets_last5": [
+          2
+        ],
+        "recent_economy": 0.0,
+        "recent_wickets_per_match": 2.0
+      },
+      {
+        "player": "Apsari Begam",
+        "wickets_last5": [
+          0
+        ],
+        "recent_economy": 0.0,
+        "recent_wickets_per_match": 0.0
+      },
+      {
+        "player": "XM Marshall",
+        "wickets_last5": [
+          0
+        ],
+        "recent_economy": 0.0,
+        "recent_wickets_per_match": 0.0
+      },
+      {
+        "player": "C Kauripeke",
+        "wickets_last5": [
+          1
+        ],
+        "recent_economy": 0.0,
+        "recent_wickets_per_match": 1.0
+      },
+      {
+        "player": "TG Gordon",
+        "wickets_last5": [
+          0
+        ],
+        "recent_economy": 0.0,
+        "recent_wickets_per_match": 0.0
+      },
+      {
+        "player": "JNK Shannon",
+        "wickets_last5": [
+          1
+        ],
+        "recent_economy": 0.0,
+        "recent_wickets_per_match": 1.0
+      },
+      {
+        "player": "Sajid Patel",
+        "wickets_last5": [
+          0
+        ],
+        "recent_economy": 0.0,
+        "recent_wickets_per_match": 0.0
+      },
+      {
+        "player": "Ummer Abbas",
+        "wickets_last5": [
+          0
+        ],
+        "recent_economy": 0.0,
+        "recent_wickets_per_match": 0.0
+      },
+      {
+        "player": "K Subramanian",
+        "wickets_last5": [
+          2
+        ],
+        "recent_economy": 0.0,
+        "recent_wickets_per_match": 2.0
+      },
+      {
+        "player": "O Batisani",
+        "wickets_last5": [
+          1
+        ],
+        "recent_economy": 0.0,
+        "recent_wickets_per_match": 1.0
+      },
+      {
+        "player": "IL Parks",
+        "wickets_last5": [
+          2
+        ],
+        "recent_economy": 0.0,
+        "recent_wickets_per_match": 2.0
+      },
+      {
+        "player": "Lyu Yihan",
+        "wickets_last5": [
+          0
+        ],
+        "recent_economy": 0.0,
+        "recent_wickets_per_match": 0.0
+      },
+      {
+        "player": "KOA Powell",
+        "wickets_last5": [
+          0
+        ],
+        "recent_economy": 0.0,
+        "recent_wickets_per_match": 0.0
+      },
+      {
+        "player": "A Hewage",
+        "wickets_last5": [
+          1
+        ],
+        "recent_economy": 0.0,
+        "recent_wickets_per_match": 1.0
+      }
+    ]
+  }
+}
