@@ -34,4 +34,4 @@ def test_navigation_entrypoint_renders_without_exception():
     app_path = Path(__file__).resolve().parents[1] / "predictions.py"
     app = AppTest.from_file(str(app_path), default_timeout=20).run()
     assert not app.exception
-    assert "Wicket Oracle" in [item.value for item in app.title]
+    assert "Today's Matches" in [item.value for item in app.title]

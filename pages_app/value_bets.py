@@ -6,6 +6,7 @@ import pandas as pd
 import streamlit as st
 
 from pipeline.market_policy import policy_manifest
+from utils.browser_time import format_eastern_timestamp
 from utils.cache import get_cache_metadata, load_cache_data_only
 
 
@@ -46,4 +47,4 @@ def render() -> None:
         st.dataframe(pd.DataFrame(gate_rows), hide_index=True, width="stretch")
     metadata = get_cache_metadata("market_policy")
     if metadata:
-        st.caption(f"Policy artifact updated {metadata.get('generated_at', 'unknown')}.")
+        st.caption(f"Policy artifact updated {format_eastern_timestamp(metadata.get('generated_at'))}.")

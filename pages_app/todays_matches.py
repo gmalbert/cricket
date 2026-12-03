@@ -6,7 +6,7 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-from utils.browser_time import browser_time
+from utils.browser_time import browser_time, format_eastern_timestamp
 from utils.cache import APP_ENV, get_cache_metadata, is_mock_data, load_cache_data_only
 from utils.data import get_competition_options, get_todays_matches
 
@@ -20,7 +20,10 @@ def render() -> None:
     if simulated and APP_ENV == "development":
         st.warning("Simulated development data is being shown.")
     elif metadata:
-        st.caption(f"Updated {metadata.get('generated_at', 'unknown')} · run {str(metadata.get('source_run_id', 'N/A'))[:8]}")
+        st.caption(
+            f"Updated {format_eastern_timestamp(metadata.get('generated_at'))} · "
+            f"run {str(metadata.get('source_run_id', 'N/A'))[:8]}"
+        )
 
     matches = get_todays_matches()
     if matches is None:
@@ -79,6 +82,10 @@ def render() -> None:
                 st.caption("Totals status: research-only")
                 st.metric("Pitch", str(match.get("pitch_type", "neutral")).replace("_", " ").title())
                 st.metric("Dew factor", f"{float(match.get('dew_factor', 1.0)):.3f}×")
+                if match.get("temperature") is not None:
+                    st.metric("Temperature", f"{match.get('temperature')}°C")
+                if match.get("humidity") is not None:
+                    st.metric("Humidity", f"{match.get('humidity')}%")
 
             scenarios = match.get("toss_scenarios", [])
             if scenarios and not match.get("toss_winner"):

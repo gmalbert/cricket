@@ -1,10 +1,34 @@
 {
   "meta": {
     "sport": "Cricket",
-    "generated_at": "2026-07-28T07:02:38.065464+00:00",
+    "generated_at": "2026-12-02T01:45:33.397158+00:00",
     "model_version": "1.0.0",
-    "season": "2026",
-    "notes": "Export failed: string indices must be integers, not 'str'"
+    "season": "2026"
   },
-  "bets": []
+  "bets": [
+    {
+      "game_date": "2026-12-02",
+      "game": "Australia vs England",
+      "game_time": "",
+      "bet_type": "Match Winner",
+      "pick": "England ML",
+      "confidence": 0.9761,
+      "edge": 0.5169,
+      "odds": 105,
+      "tier": "Elite",
+      "notes": "Kelly stake: 11.0%"
+    },
+    {
+      "game_date": "2026-12-02",
+      "game": "South Africa vs Bangladesh",
+      "game_time": "",
+      "bet_type": "Match Winner",
+      "pick": "South Africa ML",
+      "confidence": 0.9993,
+      "edge": 0.1556,
+      "odds": -900,
+      "tier": "Elite",
+      "notes": "Kelly stake: 21.0%"
+    }
+  ]
 }
