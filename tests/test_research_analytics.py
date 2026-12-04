@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import pandas as pd
 
-from pipeline.advanced_analytics import build_leaderboards
+from pipeline.advanced_analytics import _records, build_leaderboards
 from pipeline.death_overs import classify_death_over_bowlers
 from pipeline.fetch_cricsheet import _match_csv_files, compute_player_stats
 
@@ -26,6 +26,13 @@ def _ball_frame(rows: list[tuple[str, str, str, int, str | None]]) -> pd.DataFra
         rows,
         columns=["ball", "bowler", "striker", "runs_off_bat", "wicket_type"],
     )
+
+
+def test_records_float_nan_becomes_null_not_bare_nan():
+    """_records must not let float64 NaN leak into JSON as a bare NaN token."""
+    frame = pd.DataFrame({"player": ["A", "B"], "rate": [1.5, float("nan")]})
+    records = _records(frame)
+    assert records[1]["rate"] is None
 
 
 def test_death_overs_derives_one_based_over_from_delivery_label():

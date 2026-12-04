@@ -71,3 +71,18 @@ def test_player_profiles_cover_rosters(tmp_path: Path):
     assert len(bowlers) >= 40
     sample = next(iter(batters.values()))
     assert {"career_avg", "career_sr", "recent_scores"} <= set(sample)
+
+
+def test_export_bundle_is_browser_parseable(tmp_path: Path):
+    """Every exported file must strict-parse: JavaScript's JSON.parse rejects
+    bare NaN/Infinity tokens that Python's json module happily writes."""
+    import json as jsonlib
+
+    def reject(value):
+        raise ValueError(f"bare {value} literal")
+
+    out_dir = export_site_data(tmp_path)
+    files = sorted(out_dir.glob("*.json"))
+    assert len(files) >= 25
+    for path in files:
+        jsonlib.loads(path.read_text(encoding="utf-8"), parse_constant=reject)

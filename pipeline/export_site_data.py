@@ -29,11 +29,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-
 from utils.browser_time import format_eastern_timestamp  # noqa: E402,F401  (kept for parity docs)
 from utils.cache import (  # noqa: E402
     get_cache_metadata,
     is_cache_stale,
+    json_safe,
     load_backup_cache_data_only,
     load_cache,
     load_cache_data_only,
@@ -89,8 +89,10 @@ def _envelope(key: str, data) -> dict:
 def _write(out_dir: Path, name: str, payload: dict) -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
     path = out_dir / f"{name}.json"
+    # json_safe: browsers reject bare NaN/Infinity tokens, so a stray pandas
+    # NaN in any cache must never reach the static site's data bundle.
     with open(path, "w", encoding="utf-8") as handle:
-        json.dump(payload, handle, separators=(",", ":"), default=str)
+        json.dump(json_safe(payload), handle, separators=(",", ":"), default=str)
 
 
 def export_verbatim(out_dir: Path) -> None:

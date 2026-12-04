@@ -22,7 +22,10 @@ def _records(frame: pd.DataFrame) -> list[dict[str, Any]]:
     for column in safe.columns:
         if pd.api.types.is_datetime64_any_dtype(safe[column]):
             safe[column] = safe[column].astype(str)
-    return safe.where(pd.notna(safe), None).to_dict(orient="records")
+    # astype(object) first: assigning None into a float64 column via where()
+    # otherwise coerces None straight back to NaN, and the NaN then leaks into
+    # the JSON artifact (browsers reject bare NaN tokens).
+    return safe.astype(object).where(pd.notna(safe), None).to_dict(orient="records")
 
 
 def build_leaderboards(player_stats: dict[str, Any]) -> dict[str, list[dict[str, Any]]]:

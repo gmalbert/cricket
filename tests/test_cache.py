@@ -134,3 +134,39 @@ def test_is_mock_data_no_metadata(temp_cache_dir):
     save_cache("no_metadata", {"test": 1})
 
     assert is_mock_data("no_metadata") is False
+
+def _reject_json_constants(value):
+    raise ValueError(f"bare {value} literal is not valid browser JSON")
+
+
+def test_json_safe_replaces_nan_and_infinity():
+    """NaN/Infinity must become None: browsers reject the bare tokens."""
+    from utils.cache import json_safe
+
+    payload = {
+        "ok": 1.5,
+        "nan": float("nan"),
+        "inf": float("inf"),
+        "negative_inf": float("-inf"),
+        "nested": [{"value": float("nan")}, {"kept": [2.5, float("inf")]}],
+    }
+    safe = json_safe(payload)
+    assert safe["ok"] == 1.5
+    assert safe["nan"] is None
+    assert safe["inf"] is None
+    assert safe["negative_inf"] is None
+    assert safe["nested"][0]["value"] is None
+    assert safe["nested"][1]["kept"] == [2.5, None]
+
+
+def test_save_cache_writes_browser_parseable_json(temp_cache_dir):
+    """A stray pandas NaN in cached data must not poison the JSON file."""
+    import json as jsonlib
+
+    from utils.cache import cache_path
+
+    save_cache("nan_safety", {"edge": float("nan"), "rows": [{"clv": float("inf")}]})
+    text = cache_path("nan_safety").read_text(encoding="utf-8")
+    parsed = jsonlib.loads(text, parse_constant=_reject_json_constants)
+    assert parsed["edge"] is None
+    assert parsed["rows"][0]["clv"] is None

@@ -16,6 +16,8 @@ import shutil
 import subprocess
 from datetime import UTC, datetime
 from pathlib import Path
+
+from utils.cache import json_safe
 from typing import Any
 from uuid import uuid4
 
@@ -85,12 +87,12 @@ class PipelineRun:
 
         path = self.run_dir / f"{key}.json"
         with open(path, "w") as f:
-            json.dump(data, f, indent=2, default=str)
+            json.dump(json_safe(data), f, indent=2, default=str)
 
         # Track output hash for integrity verification
         import hashlib
 
-        content = json.dumps(data, sort_keys=True, default=str)
+        content = json.dumps(json_safe(data), sort_keys=True, default=str)
         self.output_hashes[key] = hashlib.sha256(content.encode()).hexdigest()[:16]
 
         logger.debug("Wrote %s to run directory", key)

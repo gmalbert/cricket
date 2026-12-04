@@ -12,11 +12,18 @@ export function fetchEnvelope<T>(name: string): Promise<Envelope<T>> {
     const pending = fetch(`/data/${name}.json`)
       .then((response) => {
         if (!response.ok) {
+          console.error(`site data fetch failed: /data/${name}.json -> HTTP ${response.status}`);
           return { data: null } as Envelope<T>;
         }
         return response.json() as Promise<Envelope<T>>;
       })
-      .catch(() => ({ data: null }) as Envelope<T>);
+      .catch((error) => {
+        // Surface fetch/parse failures loudly: a silently swallowed error
+        // renders as "no data cached" and is indistinguishable from a real
+        // empty state.
+        console.error(`site data fetch/parse failed: /data/${name}.json`, error);
+        return { data: null } as Envelope<T>;
+      });
     cache.set(name, pending as Promise<Envelope<unknown>>);
     return pending;
   }

@@ -1,4 +1,5 @@
 import json
+import math
 import os
 from datetime import UTC, datetime
 from pathlib import Path
@@ -10,6 +11,23 @@ load_dotenv()
 
 CACHE_DIR = Path(__file__).parent.parent / "cache"
 CACHE_DIR.mkdir(exist_ok=True)
+
+
+def json_safe(value: Any) -> Any:
+    """Recursively replace NaN/Infinity floats with None for browser-safe JSON.
+
+    Python's json module serializes float("nan")/float("inf") as bare NaN /
+    Infinity tokens, which JavaScript's JSON.parse rejects — a single stray
+    pandas NaN makes the whole artifact unparseable in the browser. Every
+    payload that can reach the static site must pass through this.
+    """
+    if isinstance(value, float):
+        return None if math.isnan(value) or math.isinf(value) else value
+    if isinstance(value, dict):
+        return {key: json_safe(item) for key, item in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [json_safe(item) for item in value]
+    return value
 
 # Environment mode: development allows mock data, production does not
 APP_ENV = os.getenv("APP_ENV", "development")
@@ -183,7 +201,7 @@ def save_cache(key: str, data, metadata: dict[str, Any] | None = None) -> None:
         output = data
 
     with open(path, "w") as f:
-        json.dump(output, f, indent=2, default=str)
+        json.dump(json_safe(output), f, indent=2, default=str)
 
 
 def save_cache_with_metadata(
