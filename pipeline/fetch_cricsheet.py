@@ -5,6 +5,7 @@ player-level aggregates needed for feature engineering.
 """
 
 import io
+import json
 import logging
 import re
 import time
@@ -47,8 +48,14 @@ logger = logging.getLogger(__name__)
 
 DEFAULT_COMPETITION = get_competition()
 CRICSHEET_IPL_URL = DEFAULT_COMPETITION.cricsheet_url
+CRICSHEET_IPL_JSON_URL = "https://cricsheet.org/downloads/ipl_male_json.zip"
 RAW_DIR = Path(__file__).parent.parent / "cache" / "raw"
 RAW_DIR.mkdir(parents=True, exist_ok=True)
+MATCH_INFO_PATH = RAW_DIR / "ipl_match_info.parquet"
+MATCH_INFO_COLUMNS = [
+    "match_id", "match_date", "season", "venue", "team1", "team2",
+    "toss_winner", "toss_decision", "winner", "stage",
+]
 _REQUEST_TIMEOUT = (10, 60)
 _MAX_RETRIES = 3
 _RETRY_BACKOFF = 2
@@ -209,6 +216,91 @@ def download_ipl_data() -> pd.DataFrame:
     combined.to_parquet(out_path, index=False)
     logger.info("Saved raw data to %s", out_path)
     return combined
+
+
+def parse_match_info(match_id: str, payload: dict) -> dict:
+    """Extract the match-level facts that only the JSON archive carries.
+
+    The ball-by-ball CSVs have no toss, result, or stage fields; the per-match
+    JSONs do. ``team1`` is the side that batted first and ``team2`` the chaser,
+    which is what the stadium-finals analysis expects.
+    """
+    info = payload.get("info") or {}
+    teams = list(info.get("teams") or [])
+    innings = payload.get("innings") or []
+    first_batting = None
+    if innings and isinstance(innings[0], dict):
+        first_batting = innings[0].get("team")
+    if first_batting in teams and len(teams) == 2:
+        team1 = first_batting
+        team2 = next(team for team in teams if team != first_batting)
+    elif len(teams) == 2:
+        team1, team2 = teams[0], teams[1]
+    else:
+        team1, team2 = None, None
+    toss = info.get("toss") or {}
+    outcome = info.get("outcome") or {}
+    dates = info.get("dates") or [None]
+    season = info.get("season")
+    return {
+        "match_id": str(match_id),
+        "match_date": dates[0],
+        # Stringify: Cricsheet seasons are mixed int (2017) and str ("2020/21").
+        "season": str(season) if season is not None else (str(dates[0])[:4] if dates[0] else None),
+        "venue": info.get("venue"),
+        "team1": team1,
+        "team2": team2,
+        "toss_winner": toss.get("winner"),
+        "toss_decision": toss.get("decision"),
+        "winner": outcome.get("winner"),
+        "stage": (info.get("event") or {}).get("stage"),
+    }
+
+
+def download_ipl_match_info(max_age_hours: float = 23.0) -> pd.DataFrame:
+    """Per-match toss/result/stage table from the Cricsheet JSON archive.
+
+    Feeds compute_toss_advantage and build_stadium_finals. The archive is
+    small (~5 MB) and its numeric match ids align exactly with the
+    ball-by-ball CSV archive.
+    """
+    if MATCH_INFO_PATH.exists():
+        age_hours = (time.time() - MATCH_INFO_PATH.stat().st_mtime) / 3600
+        if age_hours < max_age_hours:
+            logger.info("Match info archive is fresh (%.1fh) — reusing", age_hours)
+            return pd.read_parquet(MATCH_INFO_PATH)
+
+    logger.info("Downloading Cricsheet IPL match info from %s", CRICSHEET_IPL_JSON_URL)
+    rows: list[dict] = []
+    try:
+        response = requests.get(
+            CRICSHEET_IPL_JSON_URL,
+            headers=_REQUEST_HEADERS,
+            timeout=_REQUEST_TIMEOUT,
+            allow_redirects=True,
+        )
+        response.raise_for_status()
+        with zipfile.ZipFile(io.BytesIO(response.content)) as archive:
+            for name in archive.namelist():
+                if not name.endswith(".json"):
+                    continue
+                try:
+                    rows.append(parse_match_info(Path(name).stem, json.loads(archive.read(name))))
+                except Exception as exc:
+                    logger.warning("Could not parse match info %s: %s", name, exc)
+    except Exception as exc:
+        logger.warning("Cricsheet match info download failed: %s", exc)
+        if MATCH_INFO_PATH.exists():
+            logger.warning("Falling back to cached match info at %s", MATCH_INFO_PATH)
+            return pd.read_parquet(MATCH_INFO_PATH)
+        return pd.DataFrame(columns=MATCH_INFO_COLUMNS)
+
+    frame = pd.DataFrame(rows, columns=MATCH_INFO_COLUMNS)
+    if not frame.empty:
+        MATCH_INFO_PATH.parent.mkdir(parents=True, exist_ok=True)
+        frame.to_parquet(MATCH_INFO_PATH, index=False)
+        logger.info("Saved %d match info rows to %s", len(frame), MATCH_INFO_PATH)
+    return frame
 
 
 def compute_team_form(bbb: pd.DataFrame, last_n: int = 10) -> dict:

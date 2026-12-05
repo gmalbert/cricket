@@ -5,9 +5,9 @@ from __future__ import annotations
 
 import pandas as pd
 
-from pipeline.advanced_analytics import _records, build_leaderboards
+from pipeline.advanced_analytics import _records, build_advanced_analytics, build_leaderboards
 from pipeline.death_overs import classify_death_over_bowlers
-from pipeline.fetch_cricsheet import _match_csv_files, compute_player_stats
+from pipeline.fetch_cricsheet import _match_csv_files, compute_player_stats, parse_match_info
 
 
 def test_match_csv_files_excludes_aggregate():
@@ -110,3 +110,50 @@ def test_build_leaderboards_populates_all_four_categories():
     # so Bowler B leads and the small-sample Bowler C is excluded.
     assert leaderboards["best_economy"][0]["player"] == "Bowler B"
     assert all(row["player"] != "Bowler C" for row in leaderboards["best_economy"])
+
+
+def test_parse_match_info_extracts_toss_result_and_stage():
+    payload = {
+        "info": {
+            "teams": ["Gujarat Titans", "Royal Challengers Bengaluru"],
+            "dates": ["2026-05-31"],
+            "season": 2026,
+            "venue": "Narendra Modi Stadium, Ahmedabad",
+            "event": {"name": "Indian Premier League", "stage": "Final"},
+            "toss": {"winner": "Royal Challengers Bengaluru", "decision": "field"},
+            "outcome": {"winner": "Royal Challengers Bengaluru", "by": {"wickets": 5}},
+        },
+        "innings": [{"team": "Gujarat Titans"}],
+    }
+    row = parse_match_info("1535465", payload)
+    assert row["team1"] == "Gujarat Titans"  # batted first
+    assert row["team2"] == "Royal Challengers Bengaluru"  # chased
+    assert row["toss_winner"] == "Royal Challengers Bengaluru"
+    assert row["toss_decision"] == "field"
+    assert row["winner"] == "Royal Challengers Bengaluru"
+    assert row["stage"] == "Final"
+    # Cricsheet seasons mix int (2017) and str ("2020/21"); always stringify.
+    assert row["season"] == "2026"
+
+
+def test_build_advanced_analytics_feeds_toss_and_finals_from_match_info(tmp_path):
+    match_info = pd.DataFrame([
+        {"venue": "V", "toss_winner": "A", "toss_decision": "bat", "winner": "A", "team2": "B", "stage": "Final"},
+        {"venue": "V", "toss_winner": "B", "toss_decision": "field", "winner": "B", "team2": "B", "stage": "Final"},
+        {"venue": "V", "toss_winner": "A", "toss_decision": "field", "winner": "A", "team2": "A", "stage": None},
+    ])
+    adv = build_advanced_analytics(tmp_path / "missing.parquet", {}, match_info=match_info)
+    assert len(adv["toss_advantage"]) == 1
+    assert adv["toss_advantage"][0]["sample_size"] == 3
+    assert len(adv["stadium_finals"]) == 1
+    assert adv["stadium_finals"][0]["finals"] == 2
+    assert adv["stadium_finals"][0]["chasing_wins"] == 1  # B chased and won once
+    # Result analytics ran even though the ball-by-ball archive is missing.
+    assert any("Raw ball-by-ball archive" in note for note in adv["errors"])
+
+
+def test_build_advanced_analytics_notes_missing_match_info(tmp_path):
+    adv = build_advanced_analytics(tmp_path / "missing.parquet", {})
+    assert adv["toss_advantage"] == []
+    assert adv["stadium_finals"] == []
+    assert any("match info archive is unavailable" in note for note in adv["errors"])

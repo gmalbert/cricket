@@ -593,15 +593,18 @@ def run(skip_cricsheet: bool = False, dry_run: bool = False) -> dict:
         logger.info("[6c/8] Building advanced research analytics and previews...")
         from pipeline.advanced_analytics import build_advanced_analytics
         from pipeline.ai_preview import generate_match_previews
+        from pipeline.fetch_cricsheet import download_ipl_match_info
         from pipeline.frontier_models import chase_trajectory
         from pipeline.fetch_live_cricket import fetch_live_cricket
         from pipeline.market_policy import policy_manifest
         from pipeline.model_health import evaluate_health
 
+        match_info = download_ipl_match_info()
         advanced_analytics = build_advanced_analytics(
             CACHE_DIR / "raw" / "ipl_ball_by_ball.parquet",
             player_stats,
             format_overs=20,
+            match_info=match_info,
         )
         match_previews = generate_match_previews(matches_out)
         live_probability = {}

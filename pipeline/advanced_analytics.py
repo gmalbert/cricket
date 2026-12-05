@@ -58,12 +58,26 @@ def build_leaderboards(player_stats: dict[str, Any]) -> dict[str, list[dict[str,
 
 def build_advanced_analytics(
     raw_path: Path, player_stats: dict[str, Any], *, format_overs: int = 20,
+    match_info: pd.DataFrame | None = None,
 ) -> dict[str, Any]:
     output: dict[str, Any] = {
         "matchups": [], "death_overs": [], "venue_batting_positions": [],
         "toss_advantage": [], "stadium_finals": [], "auction_values": [],
         "leaderboards": build_leaderboards(player_stats), "errors": [],
     }
+    # Toss and finals analyses read the match-info table (from the Cricsheet
+    # JSON archive), not the ball-by-ball CSVs, which carry no toss/result
+    # fields at all.
+    try:
+        if match_info is not None and not match_info.empty:
+            output["toss_advantage"] = _records(compute_toss_advantage(match_info))
+            output["stadium_finals"] = build_stadium_finals(match_info)
+        else:
+            output["errors"].append(
+                "result analytics: skipped — the match info archive is unavailable"
+            )
+    except Exception as exc:
+        output["errors"].append(f"result analytics: {exc}")
     if not raw_path.exists():
         output["errors"].append("Raw ball-by-ball archive is unavailable")
         return output
@@ -82,19 +96,6 @@ def build_advanced_analytics(
             output[name] = _records(builder())
         except Exception as exc:
             output["errors"].append(f"{name}: {exc}")
-    try:
-        result_columns = {"venue", "toss_decision"}
-        if result_columns.issubset(balls.columns):
-            match_results = balls.drop_duplicates("match_id").copy()
-            output["toss_advantage"] = _records(compute_toss_advantage(match_results))
-            output["stadium_finals"] = build_stadium_finals(match_results)
-        else:
-            missing = ", ".join(sorted(result_columns - set(balls.columns)))
-            output["errors"].append(
-                f"result analytics: skipped — the ball-by-ball archive has no {missing} data"
-            )
-    except Exception as exc:
-        output["errors"].append(f"result analytics: {exc}")
     # Auction values are estimates only when the source has compatible fields.
     combined = []
     for role_key, role in (("batters", "BAT"), ("bowlers", "BOWL")):
