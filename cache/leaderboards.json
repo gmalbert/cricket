@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T14:33:35.718716+00:00",
-  "source_run_id": "eeb638cb-f079-4857-95e1-17846b1d32ba",
+  "generated_at": "2026-12-05T01:01:53.977085+00:00",
+  "source_run_id": "c075e20c-0141-4156-99ef-3e5300997d09",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
@@ -752,27 +752,6 @@
         "matches": 56
       },
       {
-        "player": "P Simran Singh",
-        "recent_scores": [
-          138,
-          4,
-          114,
-          36,
-          6,
-          30,
-          118,
-          152,
-          0,
-          160
-        ],
-        "recent_avg": 75.8,
-        "recent_sr": 165.5,
-        "total_runs": 3730,
-        "total_sixes": 188,
-        "total_fours": 392,
-        "matches": 65
-      },
-      {
         "player": "N Pooran",
         "recent_scores": [
           212,
@@ -920,48 +899,6 @@
         "matches": 31
       },
       {
-        "player": "Priyansh Arya",
-        "recent_scores": [
-          0,
-          0,
-          44,
-          112,
-          2,
-          4,
-          58,
-          86,
-          186,
-          30
-        ],
-        "recent_avg": 52.2,
-        "recent_sr": 186.4,
-        "total_runs": 1818,
-        "total_sixes": 126,
-        "total_fours": 174,
-        "matches": 31
-      },
-      {
-        "player": "R Tewatia",
-        "recent_scores": [
-          14,
-          34,
-          136,
-          0,
-          4,
-          8,
-          28,
-          4,
-          54,
-          16
-        ],
-        "recent_avg": 29.8,
-        "recent_sr": 136.7,
-        "total_runs": 2604,
-        "total_sixes": 124,
-        "total_fours": 220,
-        "matches": 91
-      },
-      {
         "player": "KA Pollard",
         "recent_scores": [
           128,
@@ -1046,48 +983,6 @@
         "matches": 53
       },
       {
-        "player": "M Shahrukh Khan",
-        "recent_scores": [
-          16,
-          34,
-          6,
-          22,
-          8,
-          26,
-          38,
-          114,
-          12,
-          12
-        ],
-        "recent_avg": 28.8,
-        "recent_sr": 154.8,
-        "total_runs": 1550,
-        "total_sixes": 104,
-        "total_fours": 98,
-        "matches": 53
-      },
-      {
-        "player": "Shashank Singh",
-        "recent_scores": [
-          112,
-          4,
-          0,
-          8,
-          38,
-          34,
-          32,
-          28,
-          8,
-          122
-        ],
-        "recent_avg": 38.6,
-        "recent_sr": 178.7,
-        "total_runs": 1810,
-        "total_sixes": 102,
-        "total_fours": 134,
-        "matches": 42
-      },
-      {
         "player": "BB McCullum",
         "recent_scores": [
           170,
@@ -1149,6 +1044,111 @@
         "total_sixes": 96,
         "total_fours": 324,
         "matches": 111
+      },
+      {
+        "player": "P Simran Singh",
+        "recent_scores": [
+          69,
+          2,
+          57,
+          18,
+          3,
+          15,
+          59,
+          76,
+          0,
+          80
+        ],
+        "recent_avg": 37.9,
+        "recent_sr": 165.5,
+        "total_runs": 1865,
+        "total_sixes": 94,
+        "total_fours": 196,
+        "matches": 65
+      },
+      {
+        "player": "K Kadowaki-Fleming",
+        "recent_scores": [
+          12,
+          8,
+          45,
+          37,
+          6,
+          12,
+          11,
+          6,
+          34,
+          1
+        ],
+        "recent_avg": 17.2,
+        "recent_sr": 93.5,
+        "total_runs": 1799,
+        "total_sixes": 90,
+        "total_fours": 136,
+        "matches": 52
+      },
+      {
+        "player": "PBB Rajapaksa",
+        "recent_scores": [
+          6,
+          14,
+          2,
+          2,
+          16,
+          0,
+          122,
+          4,
+          164,
+          16
+        ],
+        "recent_avg": 34.6,
+        "recent_sr": 154.5,
+        "total_runs": 1782,
+        "total_sixes": 90,
+        "total_fours": 158,
+        "matches": 50
+      },
+      {
+        "player": "AD Mathews",
+        "recent_scores": [
+          47,
+          77,
+          48,
+          76,
+          26,
+          88,
+          86,
+          35,
+          58,
+          65
+        ],
+        "recent_avg": 60.6,
+        "recent_sr": 45.4,
+        "total_runs": 8073,
+        "total_sixes": 88,
+        "total_fours": 821,
+        "matches": 116
+      },
+      {
+        "player": "RG Sharma",
+        "recent_scores": [
+          12,
+          10,
+          9,
+          29,
+          8,
+          54,
+          31,
+          11,
+          103,
+          57
+        ],
+        "recent_avg": 32.4,
+        "recent_sr": 60.1,
+        "total_runs": 4301,
+        "total_sixes": 88,
+        "total_fours": 473,
+        "matches": 66
       }
     ],
     "best_economy": [
@@ -1184,8 +1184,8 @@
           1,
           3,
           0,
-          2,
-          1
+          1,
+          2
         ],
         "recent_economy": 0.66,
         "recent_wickets_per_match": 1.4,
@@ -1259,10 +1259,10 @@
       {
         "player": "SI Bara",
         "wickets_last5": [
-          1,
           0,
-          4,
           1,
+          1,
+          4,
           3
         ],
         "recent_economy": 1.09,
@@ -1323,8 +1323,8 @@
         "wickets_last5": [
           0,
           1,
-          2,
           4,
+          2,
           1
         ],
         "recent_economy": 1.3,

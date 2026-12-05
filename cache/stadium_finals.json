@@ -1,8 +1,157 @@
 {
-  "generated_at": "2026-12-04T14:33:35.720643+00:00",
-  "source_run_id": "eeb638cb-f079-4857-95e1-17846b1d32ba",
+  "generated_at": "2026-12-05T01:01:53.979072+00:00",
+  "source_run_id": "c075e20c-0141-4156-99ef-3e5300997d09",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
-  "data": []
+  "data": [
+    {
+      "venue": "Dr DY Patil Sports Academy, Navi Mumbai",
+      "finals": 4,
+      "chasing_wins": 1,
+      "chasing_win_rate": 0.25,
+      "batting_first_wins": 3,
+      "champions": [
+        "Rajasthan Royals",
+        "Mumbai Indians",
+        "Chennai Super Kings",
+        "Chennai Super Kings"
+      ],
+      "key_players": []
+    },
+    {
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "finals": 4,
+      "chasing_wins": 3,
+      "chasing_win_rate": 0.75,
+      "batting_first_wins": 1,
+      "champions": [
+        "Gujarat Titans",
+        "Chennai Super Kings",
+        "Royal Challengers Bengaluru",
+        "Royal Challengers Bengaluru"
+      ],
+      "key_players": []
+    },
+    {
+      "venue": "Wankhede Stadium, Mumbai",
+      "finals": 4,
+      "chasing_wins": 3,
+      "chasing_win_rate": 0.75,
+      "batting_first_wins": 1,
+      "champions": [
+        "Chennai Super Kings",
+        "Rajasthan Royals",
+        "Chennai Super Kings",
+        "Mumbai Indians"
+      ],
+      "key_players": []
+    },
+    {
+      "venue": "MA Chidambaram Stadium",
+      "finals": 3,
+      "chasing_wins": 2,
+      "chasing_win_rate": 0.6667,
+      "batting_first_wins": 1,
+      "champions": [
+        "Kolkata Knight Riders",
+        "Chennai Super Kings",
+        "Kolkata Knight Riders"
+      ],
+      "key_players": []
+    },
+    {
+      "venue": "Dubai International Cricket Stadium",
+      "finals": 2,
+      "chasing_wins": 1,
+      "chasing_win_rate": 0.5,
+      "batting_first_wins": 1,
+      "champions": [
+        "Mumbai Indians",
+        "Chennai Super Kings"
+      ],
+      "key_players": []
+    },
+    {
+      "venue": "Eden Gardens, Kolkata",
+      "finals": 2,
+      "chasing_wins": 0,
+      "chasing_win_rate": 0.0,
+      "batting_first_wins": 2,
+      "champions": [
+        "Mumbai Indians",
+        "Mumbai Indians"
+      ],
+      "key_players": []
+    },
+    {
+      "venue": "M Chinnaswamy Stadium, Bangalore",
+      "finals": 2,
+      "chasing_wins": 1,
+      "chasing_win_rate": 0.5,
+      "batting_first_wins": 1,
+      "champions": [
+        "Chennai Super Kings",
+        "Kolkata Knight Riders"
+      ],
+      "key_players": []
+    },
+    {
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "finals": 2,
+      "chasing_wins": 0,
+      "chasing_win_rate": 0.0,
+      "batting_first_wins": 2,
+      "champions": [
+        "Mumbai Indians",
+        "Mumbai Indians"
+      ],
+      "key_players": []
+    },
+    {
+      "venue": "Wanderers Stadium, Johannesburg",
+      "finals": 2,
+      "chasing_wins": 1,
+      "chasing_win_rate": 0.5,
+      "batting_first_wins": 1,
+      "champions": [
+        "Royal Challengers Bangalore",
+        "Deccan Chargers"
+      ],
+      "key_players": []
+    },
+    {
+      "venue": "Feroz Shah Kotla, Delhi",
+      "finals": 1,
+      "chasing_wins": 0,
+      "chasing_win_rate": 0.0,
+      "batting_first_wins": 1,
+      "champions": [
+        "Sunrisers Hyderabad"
+      ],
+      "key_players": []
+    },
+    {
+      "venue": "M Chinnaswamy Stadium, Bengaluru",
+      "finals": 1,
+      "chasing_wins": 0,
+      "chasing_win_rate": 0.0,
+      "batting_first_wins": 1,
+      "champions": [
+        "Sunrisers Hyderabad"
+      ],
+      "key_players": []
+    },
+    {
+      "venue": "SuperSport Park, Centurion",
+      "finals": 1,
+      "chasing_wins": 1,
+      "chasing_win_rate": 1.0,
+      "batting_first_wins": 0,
+      "champions": [
+        "Deccan Chargers"
+      ],
+      "key_players": []
+    }
+  ]
 }
