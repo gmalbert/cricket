@@ -5,7 +5,12 @@ from __future__ import annotations
 
 import pandas as pd
 
-from pipeline.advanced_analytics import _records, build_advanced_analytics, build_leaderboards
+from pipeline.advanced_analytics import (
+    _records,
+    build_advanced_analytics,
+    build_ipl_leaderboards,
+    build_leaderboards,
+)
 from pipeline.death_overs import classify_death_over_bowlers
 from pipeline.fetch_cricsheet import _match_csv_files, compute_player_stats, parse_match_info
 
@@ -157,3 +162,59 @@ def test_build_advanced_analytics_notes_missing_match_info(tmp_path):
     assert adv["toss_advantage"] == []
     assert adv["stadium_finals"] == []
     assert any("match info archive is unavailable" in note for note in adv["errors"])
+
+
+def _ipl_balls_frame() -> pd.DataFrame:
+    """A six, a four, a bowler-credited wicket, a run-out, and filler dots.
+
+    The filler exists so the bowler clears the 60-delivery qualification the
+    bowling leaderboards require (same threshold the merged-pool version used).
+    """
+    rows = [
+        {"match_id": "m1", "striker": "IPL Batter", "bowler": "IPL Bowler", "runs_off_bat": 6, "wicket_type": None},
+        {"match_id": "m1", "striker": "IPL Batter", "bowler": "IPL Bowler", "runs_off_bat": 4, "wicket_type": None},
+        {"match_id": "m1", "striker": "Other Batter", "bowler": "IPL Bowler", "runs_off_bat": 0, "wicket_type": "bowled"},
+        {"match_id": "m1", "striker": "Other Batter", "bowler": "IPL Bowler", "runs_off_bat": 0, "wicket_type": "run out"},
+    ]
+    rows.extend(
+        {"match_id": "m1", "striker": "Other Batter", "bowler": "IPL Bowler", "runs_off_bat": 0, "wicket_type": None}
+        for _ in range(57)
+    )
+    return pd.DataFrame(rows)
+
+
+def test_build_ipl_leaderboards_scope_and_credit():
+    lb = build_ipl_leaderboards(_ipl_balls_frame())
+    orange = lb["orange_cap"][0]
+    assert orange["player"] == "IPL Batter"
+    assert orange["total_runs"] == 10
+    assert orange["total_sixes"] == 1
+    assert orange["total_fours"] == 1
+    assert orange["matches"] == 1
+    purple = lb["purple_cap"][0]
+    # Run-outs are not credited to the bowler: only the "bowled" counts.
+    assert purple["player"] == "IPL Bowler"
+    assert purple["total_wickets"] == 1
+    assert purple["matches"] == 1
+
+
+def test_build_ipl_leaderboards_requires_core_columns():
+    empty = build_ipl_leaderboards(pd.DataFrame(columns=["match_id"]))
+    assert empty == {"orange_cap": [], "purple_cap": [], "most_sixes": [], "best_economy": []}
+
+
+def test_build_advanced_analytics_scopes_leaderboards_to_archive(tmp_path):
+    raw = tmp_path / "balls.parquet"
+    _ipl_balls_frame().to_parquet(raw)
+    # A Test-only player in the merged pool must NOT appear in the
+    # archive-scoped leaderboards.
+    merged_stats = {
+        "batters": {"Test Legend": {"total_runs": 99999, "total_sixes": 999, "matches": 10}},
+        "bowlers": {},
+    }
+    adv = build_advanced_analytics(raw, merged_stats)
+    assert adv["leaderboards"]["orange_cap"][0]["player"] == "IPL Batter"
+    assert all(row["player"] != "Test Legend" for row in adv["leaderboards"]["orange_cap"])
+    # Without the archive, the merged-pool fallback keeps working.
+    fallback = build_advanced_analytics(tmp_path / "missing.parquet", merged_stats)
+    assert fallback["leaderboards"]["orange_cap"][0]["player"] == "Test Legend"
