@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T01:01:52.900374+00:00",
-  "source_run_id": "c075e20c-0141-4156-99ef-3e5300997d09",
+  "generated_at": "2026-12-05T15:25:30.615218+00:00",
+  "source_run_id": "e3987a47-c7f0-4ba1-b33f-dedc80c73857",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
@@ -470619,62 +470619,38 @@
     ],
     "death_overs": [
       {
-        "bowler": "Y Gnaneswara Rao",
+        "bowler": "AA Kazi",
         "death_balls": 0,
         "death_runs": 0.0,
         "death_wickets": 0,
-        "non_death_balls": 6,
+        "non_death_balls": 12,
         "death_economy": 0.0,
-        "non_death_economy": 7.0,
-        "death_delta": -7.0,
+        "non_death_economy": 10.0,
+        "death_delta": -10.0,
         "death_specialist": false,
         "death_liability": false
       },
       {
-        "bowler": "Y Nagar",
-        "death_balls": 0,
+        "bowler": "AC Gilchrist",
+        "death_balls": 1,
         "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 70,
+        "death_wickets": 1,
+        "non_death_balls": 0,
         "death_economy": 0.0,
-        "non_death_economy": 10.029,
-        "death_delta": -10.029,
+        "non_death_economy": 0.0,
+        "death_delta": 0.0,
         "death_specialist": false,
         "death_liability": false
       },
       {
-        "bowler": "Y Prithvi Raj",
+        "bowler": "V Viyaskanth",
         "death_balls": 0,
         "death_runs": 0.0,
         "death_wickets": 0,
-        "non_death_balls": 30,
+        "non_death_balls": 60,
         "death_economy": 0.0,
-        "non_death_economy": 10.8,
-        "death_delta": -10.8,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "AM Rahane",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 6,
-        "death_economy": 0.0,
-        "non_death_economy": 5.0,
-        "death_delta": -5.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "Sunny Gupta",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 18,
-        "death_economy": 0.0,
-        "non_death_economy": 15.0,
-        "death_delta": -15.0,
+        "non_death_economy": 8.6,
+        "death_delta": -8.6,
         "death_specialist": false,
         "death_liability": false
       },
@@ -470691,14 +470667,122 @@
         "death_liability": false
       },
       {
-        "bowler": "Abdur Razzak",
+        "bowler": "V Kaverappa",
         "death_balls": 0,
         "death_runs": 0.0,
         "death_wickets": 0,
-        "non_death_balls": 13,
+        "non_death_balls": 24,
         "death_economy": 0.0,
-        "non_death_economy": 10.615,
-        "death_delta": -10.615,
+        "non_death_economy": 9.0,
+        "death_delta": -9.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "T Vijay",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 12,
+        "death_economy": 0.0,
+        "non_death_economy": 14.5,
+        "death_delta": -14.5,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Sunny Gupta",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 18,
+        "death_economy": 0.0,
+        "non_death_economy": 15.0,
+        "death_delta": -15.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "AM Rahane",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 6,
+        "death_economy": 0.0,
+        "non_death_economy": 5.0,
+        "death_delta": -5.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Shoaib Akhtar",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 42,
+        "death_economy": 0.0,
+        "non_death_economy": 7.143,
+        "death_delta": -7.143,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Swapnil Singh",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 163,
+        "death_economy": 0.0,
+        "non_death_economy": 8.761,
+        "death_delta": -8.761,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "TH David",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 6,
+        "death_economy": 0.0,
+        "non_death_economy": 18.0,
+        "death_delta": -18.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Sikandar Raza",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 85,
+        "death_economy": 0.0,
+        "non_death_economy": 9.388,
+        "death_delta": -9.388,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "SS Mundhe",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 6,
+        "death_economy": 0.0,
+        "non_death_economy": 5.0,
+        "death_delta": -5.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "SS Agarwal",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 24,
+        "death_economy": 0.0,
+        "non_death_economy": 10.5,
+        "death_delta": -10.5,
         "death_specialist": false,
         "death_liability": false
       },
@@ -470715,50 +470799,50 @@
         "death_liability": false
       },
       {
-        "bowler": "C Ganapathy",
+        "bowler": "Abdur Razzak",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 13,
+        "death_economy": 0.0,
+        "non_death_economy": 10.615,
+        "death_delta": -10.615,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Auqib Nabi",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 81,
+        "death_economy": 0.0,
+        "non_death_economy": 10.593,
+        "death_delta": -10.593,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "B Chipli",
         "death_balls": 0,
         "death_runs": 0.0,
         "death_wickets": 0,
         "non_death_balls": 6,
         "death_economy": 0.0,
-        "non_death_economy": 13.0,
-        "death_delta": -13.0,
+        "non_death_economy": 20.0,
+        "death_delta": -20.0,
         "death_specialist": false,
         "death_liability": false
       },
       {
-        "bowler": "C Munro",
+        "bowler": "Arshad Khan (2)",
         "death_balls": 0,
         "death_runs": 0.0,
         "death_wickets": 0,
         "non_death_balls": 12,
         "death_economy": 0.0,
-        "non_death_economy": 7.5,
-        "death_delta": -7.5,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "S Vidyut",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 12,
-        "death_economy": 0.0,
-        "non_death_economy": 10.5,
-        "death_delta": -10.5,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "SA Yadav",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 6,
-        "death_economy": 0.0,
-        "non_death_economy": 8.0,
-        "death_delta": -8.0,
+        "non_death_economy": 11.0,
+        "death_delta": -11.0,
         "death_specialist": false,
         "death_liability": false
       },
@@ -470787,38 +470871,26 @@
         "death_liability": false
       },
       {
-        "bowler": "BMAJ Mendis",
+        "bowler": "S Vidyut",
         "death_balls": 0,
         "death_runs": 0.0,
         "death_wickets": 0,
-        "non_death_balls": 30,
+        "non_death_balls": 12,
         "death_economy": 0.0,
-        "non_death_economy": 7.2,
-        "death_delta": -7.2,
+        "non_death_economy": 10.5,
+        "death_delta": -10.5,
         "death_specialist": false,
         "death_liability": false
       },
       {
-        "bowler": "BJ Rohrer",
+        "bowler": "SA Yadav",
         "death_balls": 0,
         "death_runs": 0.0,
         "death_wickets": 0,
         "non_death_balls": 6,
         "death_economy": 0.0,
-        "non_death_economy": 11.0,
-        "death_delta": -11.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "Karim Janat",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 6,
-        "death_economy": 0.0,
-        "non_death_economy": 30.0,
-        "death_delta": -30.0,
+        "non_death_economy": 8.0,
+        "death_delta": -8.0,
         "death_specialist": false,
         "death_liability": false
       },
@@ -470835,50 +470907,26 @@
         "death_liability": false
       },
       {
-        "bowler": "D Madushanka",
+        "bowler": "BJ Rohrer",
         "death_balls": 0,
         "death_runs": 0.0,
         "death_wickets": 0,
-        "non_death_balls": 24,
+        "non_death_balls": 6,
         "death_economy": 0.0,
-        "non_death_economy": 8.0,
-        "death_delta": -8.0,
+        "non_death_economy": 11.0,
+        "death_delta": -11.0,
         "death_specialist": false,
         "death_liability": false
       },
       {
-        "bowler": "CL White",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 42,
-        "death_economy": 0.0,
-        "non_death_economy": 11.571,
-        "death_delta": -11.571,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "DA Payne",
+        "bowler": "BMAJ Mendis",
         "death_balls": 0,
         "death_runs": 0.0,
         "death_wickets": 0,
         "non_death_balls": 30,
         "death_economy": 0.0,
-        "non_death_economy": 13.8,
-        "death_delta": -13.8,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "RR Bose",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 12,
-        "death_economy": 0.0,
-        "non_death_economy": 12.0,
-        "death_delta": -12.0,
+        "non_death_economy": 7.2,
+        "death_delta": -7.2,
         "death_specialist": false,
         "death_liability": false
       },
@@ -470895,122 +470943,14 @@
         "death_liability": false
       },
       {
-        "bowler": "MK Lomror",
+        "bowler": "RR Bose",
         "death_balls": 0,
         "death_runs": 0.0,
         "death_wickets": 0,
-        "non_death_balls": 90,
+        "non_death_balls": 12,
         "death_economy": 0.0,
-        "non_death_economy": 8.2,
-        "death_delta": -8.2,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "KS Williamson",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 18,
-        "death_economy": 0.0,
-        "non_death_economy": 10.333,
-        "death_delta": -10.333,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "M Vijay",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 36,
-        "death_economy": 0.0,
-        "non_death_economy": 8.0,
-        "death_delta": -8.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "MB Parmar",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 18,
-        "death_economy": 0.0,
-        "non_death_economy": 10.667,
-        "death_delta": -10.667,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "MG Bracewell",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 66,
-        "death_economy": 0.0,
-        "non_death_economy": 8.636,
-        "death_delta": -8.636,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "KA Maharaj",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 36,
-        "death_economy": 0.0,
-        "non_death_economy": 6.5,
-        "death_delta": -6.5,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "KR Mayers",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 44,
-        "death_economy": 0.0,
-        "non_death_economy": 7.5,
-        "death_delta": -7.5,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "K Goel",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 66,
-        "death_economy": 0.0,
-        "non_death_economy": 8.364,
-        "death_delta": -8.364,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "K Upadhyay",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 54,
-        "death_economy": 0.0,
-        "non_death_economy": 8.778,
-        "death_delta": -8.778,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "RW Price",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 18,
-        "death_economy": 0.0,
-        "non_death_economy": 11.0,
-        "death_delta": -11.0,
+        "non_death_economy": 12.0,
+        "death_delta": -12.0,
         "death_specialist": false,
         "death_liability": false
       },
@@ -471023,330 +470963,6 @@
         "death_economy": 0.0,
         "non_death_economy": 8.0,
         "death_delta": -8.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "DA Warner",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 1,
-        "death_economy": 0.0,
-        "non_death_economy": 6.0,
-        "death_delta": -6.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "Parvez Rasool",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 198,
-        "death_economy": 0.0,
-        "non_death_economy": 8.121,
-        "death_delta": -8.121,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "RA Tripathi",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 6,
-        "death_economy": 0.0,
-        "non_death_economy": 12.0,
-        "death_delta": -12.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "RA Shaikh",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 6,
-        "death_economy": 0.0,
-        "non_death_economy": 11.0,
-        "death_delta": -11.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "R Sanjay Yadav",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 12,
-        "death_economy": 0.0,
-        "non_death_economy": 10.5,
-        "death_delta": -10.5,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "R Ravindra",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 12,
-        "death_economy": 0.0,
-        "non_death_economy": 3.5,
-        "death_delta": -3.5,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "GD Phillips",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 30,
-        "death_economy": 0.0,
-        "non_death_economy": 7.8,
-        "death_delta": -7.8,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "I Malhotra",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 6,
-        "death_economy": 0.0,
-        "non_death_economy": 23.0,
-        "death_delta": -23.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "Gurnoor Brar",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 20,
-        "death_economy": 0.0,
-        "non_death_economy": 11.7,
-        "death_delta": -11.7,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "H Sharma",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 30,
-        "death_economy": 0.0,
-        "non_death_economy": 11.4,
-        "death_delta": -11.4,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "Gurkeerat Singh",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 78,
-        "death_economy": 0.0,
-        "non_death_economy": 7.154,
-        "death_delta": -7.154,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "Gulbadin Naib",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 6,
-        "death_economy": 0.0,
-        "non_death_economy": 12.0,
-        "death_delta": -12.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "GR Napier",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 24,
-        "death_economy": 0.0,
-        "non_death_economy": 6.75,
-        "death_delta": -6.75,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "GH Vihari",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 42,
-        "death_economy": 0.0,
-        "non_death_economy": 6.571,
-        "death_delta": -6.571,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "Mohammad Hafeez",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 61,
-        "death_economy": 0.0,
-        "non_death_economy": 6.0,
-        "death_delta": -6.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "Mohit Rathee",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 12,
-        "death_economy": 0.0,
-        "non_death_economy": 14.5,
-        "death_delta": -14.5,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "Musheer Khan",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 12,
-        "death_economy": 0.0,
-        "non_death_economy": 13.5,
-        "death_delta": -13.5,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "NB Singh",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 24,
-        "death_economy": 0.0,
-        "non_death_economy": 3.5,
-        "death_delta": -3.5,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "Jalaj S Saxena",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 18,
-        "death_economy": 0.0,
-        "non_death_economy": 9.0,
-        "death_delta": -9.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "DJ Thornely",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 42,
-        "death_economy": 0.0,
-        "non_death_economy": 5.429,
-        "death_delta": -5.429,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "NL McCullum",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 30,
-        "death_economy": 0.0,
-        "non_death_economy": 6.8,
-        "death_delta": -6.8,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "NJ Rimmington",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 18,
-        "death_economy": 0.0,
-        "non_death_economy": 6.333,
-        "death_delta": -6.333,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "JE Root",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 12,
-        "death_economy": 0.0,
-        "non_death_economy": 7.0,
-        "death_delta": -7.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "Mandeep Singh",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 12,
-        "death_economy": 0.0,
-        "non_death_economy": 13.0,
-        "death_delta": -13.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "MW Short",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 43,
-        "death_economy": 0.0,
-        "non_death_economy": 8.651,
-        "death_delta": -8.651,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "DJ Mitchell",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 48,
-        "death_economy": 0.0,
-        "non_death_economy": 11.75,
-        "death_delta": -11.75,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "DB Ravi Teja",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 18,
-        "death_economy": 0.0,
-        "non_death_economy": 9.333,
-        "death_delta": -9.333,
         "death_specialist": false,
         "death_liability": false
       },
@@ -471387,62 +471003,50 @@
         "death_liability": false
       },
       {
-        "bowler": "IC Porel",
+        "bowler": "D Madushanka",
         "death_balls": 0,
         "death_runs": 0.0,
         "death_wickets": 0,
         "non_death_balls": 24,
         "death_economy": 0.0,
-        "non_death_economy": 9.25,
-        "death_delta": -9.25,
+        "non_death_economy": 8.0,
+        "death_delta": -8.0,
         "death_specialist": false,
         "death_liability": false
       },
       {
-        "bowler": "P Prasanth",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 6,
-        "death_economy": 0.0,
-        "non_death_economy": 18.0,
-        "death_delta": -18.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "Harmeet Singh (2)",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 24,
-        "death_economy": 0.0,
-        "non_death_economy": 8.25,
-        "death_delta": -8.25,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "DJM Short",
+        "bowler": "RW Price",
         "death_balls": 0,
         "death_runs": 0.0,
         "death_wickets": 0,
         "non_death_balls": 18,
         "death_economy": 0.0,
-        "non_death_economy": 6.333,
-        "death_delta": -6.333,
+        "non_death_economy": 11.0,
+        "death_delta": -11.0,
         "death_specialist": false,
         "death_liability": false
       },
       {
-        "bowler": "FA Allen",
+        "bowler": "C Munro",
         "death_balls": 0,
         "death_runs": 0.0,
         "death_wickets": 0,
-        "non_death_balls": 90,
+        "non_death_balls": 12,
         "death_economy": 0.0,
-        "non_death_economy": 9.0,
-        "death_delta": -9.0,
+        "non_death_economy": 7.5,
+        "death_delta": -7.5,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Parvez Rasool",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 198,
+        "death_economy": 0.0,
+        "non_death_economy": 8.121,
+        "death_delta": -8.121,
         "death_specialist": false,
         "death_liability": false
       },
@@ -471459,194 +471063,50 @@
         "death_liability": false
       },
       {
-        "bowler": "Auqib Nabi",
+        "bowler": "DA Payne",
         "death_balls": 0,
         "death_runs": 0.0,
         "death_wickets": 0,
-        "non_death_balls": 81,
+        "non_death_balls": 30,
         "death_economy": 0.0,
-        "non_death_economy": 10.593,
-        "death_delta": -10.593,
+        "non_death_economy": 13.8,
+        "death_delta": -13.8,
         "death_specialist": false,
         "death_liability": false
       },
       {
-        "bowler": "Arshad Khan (2)",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 12,
-        "death_economy": 0.0,
-        "non_death_economy": 11.0,
-        "death_delta": -11.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "T Vijay",
+        "bowler": "R Ravindra",
         "death_balls": 0,
         "death_runs": 0.0,
         "death_wickets": 0,
         "non_death_balls": 12,
         "death_economy": 0.0,
-        "non_death_economy": 14.5,
-        "death_delta": -14.5,
+        "non_death_economy": 3.5,
+        "death_delta": -3.5,
         "death_specialist": false,
         "death_liability": false
       },
       {
-        "bowler": "TH David",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 6,
-        "death_economy": 0.0,
-        "non_death_economy": 18.0,
-        "death_delta": -18.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "V Kaverappa",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 24,
-        "death_economy": 0.0,
-        "non_death_economy": 9.0,
-        "death_delta": -9.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "AA Kazi",
+        "bowler": "R Sanjay Yadav",
         "death_balls": 0,
         "death_runs": 0.0,
         "death_wickets": 0,
         "non_death_balls": 12,
         "death_economy": 0.0,
-        "non_death_economy": 10.0,
-        "death_delta": -10.0,
+        "non_death_economy": 10.5,
+        "death_delta": -10.5,
         "death_specialist": false,
         "death_liability": false
       },
       {
-        "bowler": "A Dananjaya",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 24,
-        "death_economy": 0.0,
-        "non_death_economy": 11.5,
-        "death_delta": -11.5,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "V Viyaskanth",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 60,
-        "death_economy": 0.0,
-        "non_death_economy": 8.6,
-        "death_delta": -8.6,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "AC Gilchrist",
-        "death_balls": 1,
-        "death_runs": 0.0,
-        "death_wickets": 1,
-        "non_death_balls": 0,
-        "death_economy": 0.0,
-        "non_death_economy": 0.0,
-        "death_delta": 0.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "LI Meriwala",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 19,
-        "death_economy": 0.0,
-        "non_death_economy": 9.789,
-        "death_delta": -9.789,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "SS Mundhe",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 6,
-        "death_economy": 0.0,
-        "non_death_economy": 5.0,
-        "death_delta": -5.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "Sikandar Raza",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 85,
-        "death_economy": 0.0,
-        "non_death_economy": 9.388,
-        "death_delta": -9.388,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "Shoaib Akhtar",
+        "bowler": "DJ Thornely",
         "death_balls": 0,
         "death_runs": 0.0,
         "death_wickets": 0,
         "non_death_balls": 42,
         "death_economy": 0.0,
-        "non_death_economy": 7.143,
-        "death_delta": -7.143,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "LRPL Taylor",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 12,
-        "death_economy": 0.0,
-        "non_death_economy": 11.5,
-        "death_delta": -11.5,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "LA Carseldine",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 6,
-        "death_economy": 0.0,
-        "non_death_economy": 5.0,
-        "death_delta": -5.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "B Chipli",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 6,
-        "death_economy": 0.0,
-        "non_death_economy": 20.0,
-        "death_delta": -20.0,
+        "non_death_economy": 5.429,
+        "death_delta": -5.429,
         "death_specialist": false,
         "death_liability": false
       },
@@ -471663,18 +471123,6 @@
         "death_liability": false
       },
       {
-        "bowler": "PM Sarvesh Kumar",
-        "death_balls": 0,
-        "death_runs": 0.0,
-        "death_wickets": 0,
-        "non_death_balls": 30,
-        "death_economy": 0.0,
-        "non_death_economy": 8.2,
-        "death_delta": -8.2,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
         "bowler": "PR Veer",
         "death_balls": 0,
         "death_runs": 0.0,
@@ -471687,26 +471135,578 @@
         "death_liability": false
       },
       {
-        "bowler": "Swapnil Singh",
+        "bowler": "PM Sarvesh Kumar",
         "death_balls": 0,
         "death_runs": 0.0,
         "death_wickets": 0,
-        "non_death_balls": 163,
+        "non_death_balls": 30,
         "death_economy": 0.0,
-        "non_death_economy": 8.761,
-        "death_delta": -8.761,
+        "non_death_economy": 8.2,
+        "death_delta": -8.2,
         "death_specialist": false,
         "death_liability": false
       },
       {
-        "bowler": "SS Agarwal",
+        "bowler": "DJ Mitchell",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 48,
+        "death_economy": 0.0,
+        "non_death_economy": 11.75,
+        "death_delta": -11.75,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "DJM Short",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 18,
+        "death_economy": 0.0,
+        "non_death_economy": 6.333,
+        "death_delta": -6.333,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "DA Warner",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 1,
+        "death_economy": 0.0,
+        "non_death_economy": 6.0,
+        "death_delta": -6.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "DB Ravi Teja",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 18,
+        "death_economy": 0.0,
+        "non_death_economy": 9.333,
+        "death_delta": -9.333,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "RA Tripathi",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 6,
+        "death_economy": 0.0,
+        "non_death_economy": 12.0,
+        "death_delta": -12.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "RA Shaikh",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 6,
+        "death_economy": 0.0,
+        "non_death_economy": 11.0,
+        "death_delta": -11.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "CL White",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 42,
+        "death_economy": 0.0,
+        "non_death_economy": 11.571,
+        "death_delta": -11.571,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "C Ganapathy",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 6,
+        "death_economy": 0.0,
+        "non_death_economy": 13.0,
+        "death_delta": -13.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Gurkeerat Singh",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 78,
+        "death_economy": 0.0,
+        "non_death_economy": 7.154,
+        "death_delta": -7.154,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "MW Short",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 43,
+        "death_economy": 0.0,
+        "non_death_economy": 8.651,
+        "death_delta": -8.651,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "H Sharma",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 30,
+        "death_economy": 0.0,
+        "non_death_economy": 11.4,
+        "death_delta": -11.4,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Gurnoor Brar",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 20,
+        "death_economy": 0.0,
+        "non_death_economy": 11.7,
+        "death_delta": -11.7,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Mohammad Hafeez",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 61,
+        "death_economy": 0.0,
+        "non_death_economy": 6.0,
+        "death_delta": -6.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Mohit Rathee",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 12,
+        "death_economy": 0.0,
+        "non_death_economy": 14.5,
+        "death_delta": -14.5,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "NB Singh",
         "death_balls": 0,
         "death_runs": 0.0,
         "death_wickets": 0,
         "non_death_balls": 24,
         "death_economy": 0.0,
-        "non_death_economy": 10.5,
-        "death_delta": -10.5,
+        "non_death_economy": 3.5,
+        "death_delta": -3.5,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "NL McCullum",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 30,
+        "death_economy": 0.0,
+        "non_death_economy": 6.8,
+        "death_delta": -6.8,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "NJ Rimmington",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 18,
+        "death_economy": 0.0,
+        "non_death_economy": 6.333,
+        "death_delta": -6.333,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Musheer Khan",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 12,
+        "death_economy": 0.0,
+        "non_death_economy": 13.5,
+        "death_delta": -13.5,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "FA Allen",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 90,
+        "death_economy": 0.0,
+        "non_death_economy": 9.0,
+        "death_delta": -9.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "P Prasanth",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 6,
+        "death_economy": 0.0,
+        "non_death_economy": 18.0,
+        "death_delta": -18.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "JE Root",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 12,
+        "death_economy": 0.0,
+        "non_death_economy": 7.0,
+        "death_delta": -7.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Karim Janat",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 6,
+        "death_economy": 0.0,
+        "non_death_economy": 30.0,
+        "death_delta": -30.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "LA Carseldine",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 6,
+        "death_economy": 0.0,
+        "non_death_economy": 5.0,
+        "death_delta": -5.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "K Upadhyay",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 54,
+        "death_economy": 0.0,
+        "non_death_economy": 8.778,
+        "death_delta": -8.778,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Jalaj S Saxena",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 18,
+        "death_economy": 0.0,
+        "non_death_economy": 9.0,
+        "death_delta": -9.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "K Goel",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 66,
+        "death_economy": 0.0,
+        "non_death_economy": 8.364,
+        "death_delta": -8.364,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "MK Lomror",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 90,
+        "death_economy": 0.0,
+        "non_death_economy": 8.2,
+        "death_delta": -8.2,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "MG Bracewell",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 66,
+        "death_economy": 0.0,
+        "non_death_economy": 8.636,
+        "death_delta": -8.636,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "LRPL Taylor",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 12,
+        "death_economy": 0.0,
+        "non_death_economy": 11.5,
+        "death_delta": -11.5,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Harmeet Singh (2)",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 24,
+        "death_economy": 0.0,
+        "non_death_economy": 8.25,
+        "death_delta": -8.25,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "I Malhotra",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 6,
+        "death_economy": 0.0,
+        "non_death_economy": 23.0,
+        "death_delta": -23.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "IC Porel",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 24,
+        "death_economy": 0.0,
+        "non_death_economy": 9.25,
+        "death_delta": -9.25,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "M Vijay",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 36,
+        "death_economy": 0.0,
+        "non_death_economy": 8.0,
+        "death_delta": -8.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "MB Parmar",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 18,
+        "death_economy": 0.0,
+        "non_death_economy": 10.667,
+        "death_delta": -10.667,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "LI Meriwala",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 19,
+        "death_economy": 0.0,
+        "non_death_economy": 9.789,
+        "death_delta": -9.789,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Mandeep Singh",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 12,
+        "death_economy": 0.0,
+        "non_death_economy": 13.0,
+        "death_delta": -13.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "GH Vihari",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 42,
+        "death_economy": 0.0,
+        "non_death_economy": 6.571,
+        "death_delta": -6.571,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "GD Phillips",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 30,
+        "death_economy": 0.0,
+        "non_death_economy": 7.8,
+        "death_delta": -7.8,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Gulbadin Naib",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 6,
+        "death_economy": 0.0,
+        "non_death_economy": 12.0,
+        "death_delta": -12.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "GR Napier",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 24,
+        "death_economy": 0.0,
+        "non_death_economy": 6.75,
+        "death_delta": -6.75,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Y Prithvi Raj",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 30,
+        "death_economy": 0.0,
+        "non_death_economy": 10.8,
+        "death_delta": -10.8,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Y Gnaneswara Rao",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 6,
+        "death_economy": 0.0,
+        "non_death_economy": 7.0,
+        "death_delta": -7.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "KS Williamson",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 18,
+        "death_economy": 0.0,
+        "non_death_economy": 10.333,
+        "death_delta": -10.333,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "KR Mayers",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 44,
+        "death_economy": 0.0,
+        "non_death_economy": 7.5,
+        "death_delta": -7.5,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "KA Maharaj",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 36,
+        "death_economy": 0.0,
+        "non_death_economy": 6.5,
+        "death_delta": -6.5,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "A Dananjaya",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 24,
+        "death_economy": 0.0,
+        "non_death_economy": 11.5,
+        "death_delta": -11.5,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Y Nagar",
+        "death_balls": 0,
+        "death_runs": 0.0,
+        "death_wickets": 0,
+        "non_death_balls": 70,
+        "death_economy": 0.0,
+        "non_death_economy": 10.029,
+        "death_delta": -10.029,
         "death_specialist": false,
         "death_liability": false
       },
@@ -471747,18 +471747,6 @@
         "death_liability": false
       },
       {
-        "bowler": "SD Chitnis",
-        "death_balls": 6,
-        "death_runs": 4.0,
-        "death_wickets": 1,
-        "non_death_balls": 30,
-        "death_economy": 4.0,
-        "non_death_economy": 10.0,
-        "death_delta": -6.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
         "bowler": "Naman Dhir",
         "death_balls": 12,
         "death_runs": 8.0,
@@ -471767,6 +471755,18 @@
         "death_economy": 4.0,
         "non_death_economy": 10.05,
         "death_delta": -6.05,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "SD Chitnis",
+        "death_balls": 6,
+        "death_runs": 4.0,
+        "death_wickets": 1,
+        "non_death_balls": 30,
+        "death_economy": 4.0,
+        "non_death_economy": 10.0,
+        "death_delta": -6.0,
         "death_specialist": false,
         "death_liability": false
       },
@@ -471795,18 +471795,6 @@
         "death_liability": false
       },
       {
-        "bowler": "AC Voges",
-        "death_balls": 6,
-        "death_runs": 5.0,
-        "death_wickets": 0,
-        "non_death_balls": 48,
-        "death_economy": 5.0,
-        "non_death_economy": 8.625,
-        "death_delta": -3.625,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
         "bowler": "T Stubbs",
         "death_balls": 6,
         "death_runs": 5.0,
@@ -471815,6 +471803,18 @@
         "death_economy": 5.0,
         "non_death_economy": 12.6,
         "death_delta": -7.6,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "AC Voges",
+        "death_balls": 6,
+        "death_runs": 5.0,
+        "death_wickets": 0,
+        "non_death_balls": 48,
+        "death_economy": 5.0,
+        "non_death_economy": 8.625,
+        "death_delta": -3.625,
         "death_specialist": false,
         "death_liability": false
       },
@@ -471915,30 +471915,6 @@
         "death_liability": false
       },
       {
-        "bowler": "A Chandila",
-        "death_balls": 6,
-        "death_runs": 6.0,
-        "death_wickets": 0,
-        "non_death_balls": 228,
-        "death_economy": 6.0,
-        "non_death_economy": 6.211,
-        "death_delta": -0.211,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "JM Kemp",
-        "death_balls": 1,
-        "death_runs": 1.0,
-        "death_wickets": 0,
-        "non_death_balls": 43,
-        "death_economy": 6.0,
-        "non_death_economy": 6.977,
-        "death_delta": -0.977,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
         "bowler": "SS Sarkar",
         "death_balls": 13,
         "death_runs": 13.0,
@@ -471963,6 +471939,30 @@
         "death_liability": false
       },
       {
+        "bowler": "Navdeep Saini",
+        "death_balls": 12,
+        "death_runs": 12.0,
+        "death_wickets": 1,
+        "non_death_balls": 79,
+        "death_economy": 6.0,
+        "non_death_economy": 11.924,
+        "death_delta": -5.924,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "JM Kemp",
+        "death_balls": 1,
+        "death_runs": 1.0,
+        "death_wickets": 0,
+        "non_death_balls": 43,
+        "death_economy": 6.0,
+        "non_death_economy": 6.977,
+        "death_delta": -0.977,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
         "bowler": "KMDN Kulasekara",
         "death_balls": 30,
         "death_runs": 30.0,
@@ -471975,14 +471975,14 @@
         "death_liability": false
       },
       {
-        "bowler": "Navdeep Saini",
-        "death_balls": 12,
-        "death_runs": 12.0,
-        "death_wickets": 1,
-        "non_death_balls": 79,
+        "bowler": "A Chandila",
+        "death_balls": 6,
+        "death_runs": 6.0,
+        "death_wickets": 0,
+        "non_death_balls": 228,
         "death_economy": 6.0,
-        "non_death_economy": 11.924,
-        "death_delta": -5.924,
+        "non_death_economy": 6.211,
+        "death_delta": -0.211,
         "death_specialist": false,
         "death_liability": false
       },
@@ -472011,14 +472011,14 @@
         "death_liability": false
       },
       {
-        "bowler": "RS Hangargekar",
+        "bowler": "AS Raut",
         "death_balls": 12,
         "death_runs": 13.0,
-        "death_wickets": 1,
-        "non_death_balls": 25,
+        "death_wickets": 0,
+        "non_death_balls": 18,
         "death_economy": 6.5,
-        "non_death_economy": 9.6,
-        "death_delta": -3.1,
+        "non_death_economy": 10.333,
+        "death_delta": -3.833,
         "death_specialist": false,
         "death_liability": false
       },
@@ -472035,14 +472035,14 @@
         "death_liability": false
       },
       {
-        "bowler": "AS Raut",
+        "bowler": "RS Hangargekar",
         "death_balls": 12,
         "death_runs": 13.0,
-        "death_wickets": 0,
-        "non_death_balls": 18,
+        "death_wickets": 1,
+        "non_death_balls": 25,
         "death_economy": 6.5,
-        "non_death_economy": 10.333,
-        "death_delta": -3.833,
+        "non_death_economy": 9.6,
+        "death_delta": -3.1,
         "death_specialist": false,
         "death_liability": false
       },
@@ -472119,26 +472119,14 @@
         "death_liability": false
       },
       {
-        "bowler": "M Shahrukh Khan",
+        "bowler": "SS Iyer",
         "death_balls": 6,
         "death_runs": 7.0,
         "death_wickets": 0,
-        "non_death_balls": 12,
+        "non_death_balls": 0,
         "death_economy": 7.0,
-        "non_death_economy": 10.5,
-        "death_delta": -3.5,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "D Salunkhe",
-        "death_balls": 6,
-        "death_runs": 7.0,
-        "death_wickets": 0,
-        "non_death_balls": 42,
-        "death_economy": 7.0,
-        "non_death_economy": 9.0,
-        "death_delta": -2.0,
+        "non_death_economy": 0.0,
+        "death_delta": 7.0,
         "death_specialist": false,
         "death_liability": false
       },
@@ -472155,14 +472143,26 @@
         "death_liability": false
       },
       {
-        "bowler": "SS Iyer",
+        "bowler": "D Salunkhe",
         "death_balls": 6,
         "death_runs": 7.0,
         "death_wickets": 0,
-        "non_death_balls": 0,
+        "non_death_balls": 42,
         "death_economy": 7.0,
-        "non_death_economy": 0.0,
-        "death_delta": 7.0,
+        "non_death_economy": 9.0,
+        "death_delta": -2.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "M Shahrukh Khan",
+        "death_balls": 6,
+        "death_runs": 7.0,
+        "death_wickets": 0,
+        "non_death_balls": 12,
+        "death_economy": 7.0,
+        "non_death_economy": 10.5,
+        "death_delta": -3.5,
         "death_specialist": false,
         "death_liability": false
       },
@@ -472335,18 +472335,6 @@
         "death_liability": false
       },
       {
-        "bowler": "Harmeet Singh",
-        "death_balls": 133,
-        "death_runs": 168.0,
-        "death_wickets": 13,
-        "non_death_balls": 396,
-        "death_economy": 7.579,
-        "non_death_economy": 7.53,
-        "death_delta": 0.049,
-        "death_specialist": true,
-        "death_liability": false
-      },
-      {
         "bowler": "MM Ali",
         "death_balls": 57,
         "death_runs": 72.0,
@@ -472355,6 +472343,18 @@
         "death_economy": 7.579,
         "non_death_economy": 7.083,
         "death_delta": 0.496,
+        "death_specialist": true,
+        "death_liability": false
+      },
+      {
+        "bowler": "Harmeet Singh",
+        "death_balls": 133,
+        "death_runs": 168.0,
+        "death_wickets": 13,
+        "non_death_balls": 396,
+        "death_economy": 7.579,
+        "non_death_economy": 7.53,
+        "death_delta": 0.049,
         "death_specialist": true,
         "death_liability": false
       },
@@ -472563,6 +472563,18 @@
         "death_liability": false
       },
       {
+        "bowler": "DL Vettori",
+        "death_balls": 165,
+        "death_runs": 220.0,
+        "death_wickets": 9,
+        "non_death_balls": 612,
+        "death_economy": 8.0,
+        "non_death_economy": 6.382,
+        "death_delta": 1.618,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
         "bowler": "RS Gavaskar",
         "death_balls": 6,
         "death_runs": 8.0,
@@ -472571,18 +472583,6 @@
         "death_economy": 8.0,
         "non_death_economy": 0.0,
         "death_delta": 8.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "M Manhas",
-        "death_balls": 6,
-        "death_runs": 8.0,
-        "death_wickets": 0,
-        "non_death_balls": 36,
-        "death_economy": 8.0,
-        "non_death_economy": 5.667,
-        "death_delta": 2.333,
         "death_specialist": false,
         "death_liability": false
       },
@@ -472611,14 +472611,14 @@
         "death_liability": false
       },
       {
-        "bowler": "DL Vettori",
-        "death_balls": 165,
-        "death_runs": 220.0,
-        "death_wickets": 9,
-        "non_death_balls": 612,
+        "bowler": "M Manhas",
+        "death_balls": 6,
+        "death_runs": 8.0,
+        "death_wickets": 0,
+        "non_death_balls": 36,
         "death_economy": 8.0,
-        "non_death_economy": 6.382,
-        "death_delta": 1.618,
+        "non_death_economy": 5.667,
+        "death_delta": 2.333,
         "death_specialist": false,
         "death_liability": false
       },
@@ -472755,18 +472755,6 @@
         "death_liability": false
       },
       {
-        "bowler": "M Ntini",
-        "death_balls": 36,
-        "death_runs": 50.0,
-        "death_wickets": 3,
-        "non_death_balls": 176,
-        "death_economy": 8.333,
-        "non_death_economy": 6.409,
-        "death_delta": 1.924,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
         "bowler": "A Uniyal",
         "death_balls": 18,
         "death_runs": 25.0,
@@ -472775,6 +472763,18 @@
         "death_economy": 8.333,
         "non_death_economy": 13.0,
         "death_delta": -4.667,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "M Ntini",
+        "death_balls": 36,
+        "death_runs": 50.0,
+        "death_wickets": 3,
+        "non_death_balls": 176,
+        "death_economy": 8.333,
+        "non_death_economy": 6.409,
+        "death_delta": 1.924,
         "death_specialist": false,
         "death_liability": false
       },
@@ -472803,6 +472803,18 @@
         "death_liability": false
       },
       {
+        "bowler": "DP Nannes",
+        "death_balls": 210,
+        "death_runs": 294.0,
+        "death_wickets": 21,
+        "non_death_balls": 440,
+        "death_economy": 8.4,
+        "non_death_economy": 6.0,
+        "death_delta": 2.4,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
         "bowler": "OC McCoy",
         "death_balls": 65,
         "death_runs": 91.0,
@@ -472823,18 +472835,6 @@
         "death_economy": 8.4,
         "non_death_economy": 10.185,
         "death_delta": -1.785,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "DP Nannes",
-        "death_balls": 210,
-        "death_runs": 294.0,
-        "death_wickets": 21,
-        "non_death_balls": 440,
-        "death_economy": 8.4,
-        "non_death_economy": 6.0,
-        "death_delta": 2.4,
         "death_specialist": false,
         "death_liability": false
       },
@@ -472947,18 +472947,6 @@
         "death_liability": false
       },
       {
-        "bowler": "TM Head",
-        "death_balls": 24,
-        "death_runs": 34.0,
-        "death_wickets": 4,
-        "non_death_balls": 40,
-        "death_economy": 8.5,
-        "non_death_economy": 12.9,
-        "death_delta": -4.4,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
         "bowler": "LE Plunkett",
         "death_balls": 48,
         "death_runs": 68.0,
@@ -472967,6 +472955,18 @@
         "death_economy": 8.5,
         "non_death_economy": 9.0,
         "death_delta": -0.5,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "TM Head",
+        "death_balls": 24,
+        "death_runs": 34.0,
+        "death_wickets": 4,
+        "non_death_balls": 40,
+        "death_economy": 8.5,
+        "non_death_economy": 12.9,
+        "death_delta": -4.4,
         "death_specialist": false,
         "death_liability": false
       },
@@ -473223,18 +473223,6 @@
         "death_liability": false
       },
       {
-        "bowler": "AS Roy",
-        "death_balls": 35,
-        "death_runs": 51.0,
-        "death_wickets": 3,
-        "non_death_balls": 288,
-        "death_economy": 8.743,
-        "non_death_economy": 8.312,
-        "death_delta": 0.43,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
         "bowler": "Kamran Khan",
         "death_balls": 35,
         "death_runs": 51.0,
@@ -473243,6 +473231,18 @@
         "death_economy": 8.743,
         "non_death_economy": 8.045,
         "death_delta": 0.697,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "AS Roy",
+        "death_balls": 35,
+        "death_runs": 51.0,
+        "death_wickets": 3,
+        "non_death_balls": 288,
+        "death_economy": 8.743,
+        "non_death_economy": 8.312,
+        "death_delta": 0.43,
         "death_specialist": false,
         "death_liability": false
       },
@@ -473319,18 +473319,6 @@
         "death_liability": false
       },
       {
-        "bowler": "MJ Santner",
-        "death_balls": 51,
-        "death_runs": 75.0,
-        "death_wickets": 5,
-        "non_death_balls": 637,
-        "death_economy": 8.824,
-        "non_death_economy": 7.159,
-        "death_delta": 1.665,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
         "bowler": "RG More",
         "death_balls": 17,
         "death_runs": 25.0,
@@ -473339,6 +473327,18 @@
         "death_economy": 8.824,
         "non_death_economy": 10.667,
         "death_delta": -1.843,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "MJ Santner",
+        "death_balls": 51,
+        "death_runs": 75.0,
+        "death_wickets": 5,
+        "non_death_balls": 637,
+        "death_economy": 8.824,
+        "non_death_economy": 7.159,
+        "death_delta": 1.665,
         "death_specialist": false,
         "death_liability": false
       },
@@ -473511,18 +473511,6 @@
         "death_liability": false
       },
       {
-        "bowler": "B Kumar",
-        "death_balls": 1612,
-        "death_runs": 2408.0,
-        "death_wickets": 129,
-        "non_death_balls": 3001,
-        "death_economy": 8.963,
-        "non_death_economy": 6.598,
-        "death_delta": 2.365,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
         "bowler": "IK Pathan",
         "death_balls": 490,
         "death_runs": 732.0,
@@ -473531,6 +473519,18 @@
         "death_economy": 8.963,
         "non_death_economy": 7.093,
         "death_delta": 1.871,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "B Kumar",
+        "death_balls": 1612,
+        "death_runs": 2408.0,
+        "death_wickets": 129,
+        "non_death_balls": 3001,
+        "death_economy": 8.963,
+        "non_death_economy": 6.598,
+        "death_delta": 2.365,
         "death_specialist": false,
         "death_liability": false
       },
@@ -473559,74 +473559,14 @@
         "death_liability": false
       },
       {
-        "bowler": "T Henderson",
-        "death_balls": 18,
-        "death_runs": 27.0,
-        "death_wickets": 0,
-        "non_death_balls": 18,
+        "bowler": "MG Johnson",
+        "death_balls": 306,
+        "death_runs": 459.0,
+        "death_wickets": 30,
+        "non_death_balls": 938,
         "death_economy": 9.0,
-        "non_death_economy": 4.333,
-        "death_delta": 4.667,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "RJ Harris",
-        "death_balls": 274,
-        "death_runs": 411.0,
-        "death_wickets": 27,
-        "non_death_balls": 559,
-        "death_economy": 9.0,
-        "non_death_economy": 6.301,
-        "death_delta": 2.699,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "AM Nayar",
-        "death_balls": 6,
-        "death_runs": 9.0,
-        "death_wickets": 1,
-        "non_death_balls": 223,
-        "death_economy": 9.0,
-        "non_death_economy": 8.126,
-        "death_delta": 0.874,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "AS Joseph",
-        "death_balls": 128,
-        "death_runs": 192.0,
-        "death_wickets": 13,
-        "non_death_balls": 307,
-        "death_economy": 9.0,
-        "non_death_economy": 9.322,
-        "death_delta": -0.322,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "AM Salvi",
-        "death_balls": 30,
-        "death_runs": 45.0,
-        "death_wickets": 2,
-        "non_death_balls": 120,
-        "death_economy": 9.0,
-        "non_death_economy": 7.25,
-        "death_delta": 1.75,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "MJ Clarke",
-        "death_balls": 6,
-        "death_runs": 9.0,
-        "death_wickets": 0,
-        "non_death_balls": 60,
-        "death_economy": 9.0,
-        "non_death_economy": 5.8,
-        "death_delta": 3.2,
+        "non_death_economy": 7.51,
+        "death_delta": 1.49,
         "death_specialist": false,
         "death_liability": false
       },
@@ -473643,6 +473583,66 @@
         "death_liability": false
       },
       {
+        "bowler": "AM Nayar",
+        "death_balls": 6,
+        "death_runs": 9.0,
+        "death_wickets": 1,
+        "non_death_balls": 223,
+        "death_economy": 9.0,
+        "non_death_economy": 8.126,
+        "death_delta": 0.874,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "MJ Clarke",
+        "death_balls": 6,
+        "death_runs": 9.0,
+        "death_wickets": 0,
+        "non_death_balls": 60,
+        "death_economy": 9.0,
+        "non_death_economy": 5.8,
+        "death_delta": 3.2,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "AS Joseph",
+        "death_balls": 128,
+        "death_runs": 192.0,
+        "death_wickets": 13,
+        "non_death_balls": 307,
+        "death_economy": 9.0,
+        "non_death_economy": 9.322,
+        "death_delta": -0.322,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "T Henderson",
+        "death_balls": 18,
+        "death_runs": 27.0,
+        "death_wickets": 0,
+        "non_death_balls": 18,
+        "death_economy": 9.0,
+        "non_death_economy": 4.333,
+        "death_delta": 4.667,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "AM Salvi",
+        "death_balls": 30,
+        "death_runs": 45.0,
+        "death_wickets": 2,
+        "non_death_balls": 120,
+        "death_economy": 9.0,
+        "non_death_economy": 7.25,
+        "death_delta": 1.75,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
         "bowler": "S Randiv",
         "death_balls": 18,
         "death_runs": 27.0,
@@ -473655,14 +473655,14 @@
         "death_liability": false
       },
       {
-        "bowler": "MG Johnson",
-        "death_balls": 306,
-        "death_runs": 459.0,
-        "death_wickets": 30,
-        "non_death_balls": 938,
+        "bowler": "RJ Harris",
+        "death_balls": 274,
+        "death_runs": 411.0,
+        "death_wickets": 27,
+        "non_death_balls": 559,
         "death_economy": 9.0,
-        "non_death_economy": 7.51,
-        "death_delta": 1.49,
+        "non_death_economy": 6.301,
+        "death_delta": 2.699,
         "death_specialist": false,
         "death_liability": false
       },
@@ -473943,14 +473943,14 @@
         "death_liability": false
       },
       {
-        "bowler": "Shahid Afridi",
-        "death_balls": 36,
-        "death_runs": 56.0,
+        "bowler": "SE Bond",
+        "death_balls": 54,
+        "death_runs": 84.0,
         "death_wickets": 2,
-        "non_death_balls": 145,
+        "non_death_balls": 132,
         "death_economy": 9.333,
-        "non_death_economy": 6.786,
-        "death_delta": 2.547,
+        "non_death_economy": 6.091,
+        "death_delta": 3.242,
         "death_specialist": false,
         "death_liability": false
       },
@@ -473967,14 +473967,14 @@
         "death_liability": false
       },
       {
-        "bowler": "SE Bond",
-        "death_balls": 54,
-        "death_runs": 84.0,
+        "bowler": "Shahid Afridi",
+        "death_balls": 36,
+        "death_runs": 56.0,
         "death_wickets": 2,
-        "non_death_balls": 132,
+        "non_death_balls": 145,
         "death_economy": 9.333,
-        "non_death_economy": 6.091,
-        "death_delta": 3.242,
+        "non_death_economy": 6.786,
+        "death_delta": 2.547,
         "death_specialist": false,
         "death_liability": false
       },
@@ -474171,30 +474171,6 @@
         "death_liability": false
       },
       {
-        "bowler": "STR Binny",
-        "death_balls": 60,
-        "death_runs": 96.0,
-        "death_wickets": 3,
-        "non_death_balls": 535,
-        "death_economy": 9.6,
-        "non_death_economy": 7.234,
-        "death_delta": 2.366,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "Shoaib Malik",
-        "death_balls": 15,
-        "death_runs": 24.0,
-        "death_wickets": 1,
-        "non_death_balls": 37,
-        "death_economy": 9.6,
-        "non_death_economy": 8.595,
-        "death_delta": 1.005,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
         "bowler": "CJ Green",
         "death_balls": 5,
         "death_runs": 8.0,
@@ -474207,6 +474183,18 @@
         "death_liability": false
       },
       {
+        "bowler": "STR Binny",
+        "death_balls": 60,
+        "death_runs": 96.0,
+        "death_wickets": 3,
+        "non_death_balls": 535,
+        "death_economy": 9.6,
+        "non_death_economy": 7.234,
+        "death_delta": 2.366,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
         "bowler": "Abhinandan Singh",
         "death_balls": 10,
         "death_runs": 16.0,
@@ -474215,6 +474203,18 @@
         "death_economy": 9.6,
         "non_death_economy": 13.0,
         "death_delta": -3.4,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Shoaib Malik",
+        "death_balls": 15,
+        "death_runs": 24.0,
+        "death_wickets": 1,
+        "non_death_balls": 37,
+        "death_economy": 9.6,
+        "non_death_economy": 8.595,
+        "death_delta": 1.005,
         "death_specialist": false,
         "death_liability": false
       },
@@ -474459,18 +474459,6 @@
         "death_liability": false
       },
       {
-        "bowler": "PJ Cummins",
-        "death_balls": 490,
-        "death_runs": 803.0,
-        "death_wickets": 30,
-        "non_death_balls": 1323,
-        "death_economy": 9.833,
-        "non_death_economy": 8.059,
-        "death_delta": 1.774,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
         "bowler": "DJ Willey",
         "death_balls": 36,
         "death_runs": 59.0,
@@ -474479,6 +474467,18 @@
         "death_economy": 9.833,
         "non_death_economy": 6.933,
         "death_delta": 2.9,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "PJ Cummins",
+        "death_balls": 490,
+        "death_runs": 803.0,
+        "death_wickets": 30,
+        "non_death_balls": 1323,
+        "death_economy": 9.833,
+        "non_death_economy": 8.059,
+        "death_delta": 1.774,
         "death_specialist": false,
         "death_liability": false
       },
@@ -474687,66 +474687,6 @@
         "death_liability": false
       },
       {
-        "bowler": "RN ten Doeschate",
-        "death_balls": 6,
-        "death_runs": 10.0,
-        "death_wickets": 0,
-        "non_death_balls": 72,
-        "death_economy": 10.0,
-        "non_death_economy": 6.5,
-        "death_delta": 3.5,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "P Sahu",
-        "death_balls": 18,
-        "death_runs": 30.0,
-        "death_wickets": 0,
-        "non_death_balls": 87,
-        "death_economy": 10.0,
-        "non_death_economy": 7.862,
-        "death_delta": 2.138,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "JE Taylor",
-        "death_balls": 51,
-        "death_runs": 85.0,
-        "death_wickets": 6,
-        "non_death_balls": 67,
-        "death_economy": 10.0,
-        "non_death_economy": 6.0,
-        "death_delta": 4.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "DJ Harris",
-        "death_balls": 6,
-        "death_runs": 10.0,
-        "death_wickets": 0,
-        "non_death_balls": 12,
-        "death_economy": 10.0,
-        "non_death_economy": 8.0,
-        "death_delta": 2.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "DT Christian",
-        "death_balls": 213,
-        "death_runs": 355.0,
-        "death_wickets": 13,
-        "non_death_balls": 673,
-        "death_economy": 10.0,
-        "non_death_economy": 7.105,
-        "death_delta": 2.895,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
         "bowler": "G Coetzee",
         "death_balls": 99,
         "death_runs": 165.0,
@@ -474755,90 +474695,6 @@
         "death_economy": 10.0,
         "non_death_economy": 9.6,
         "death_delta": 0.4,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "FY Fazal",
-        "death_balls": 12,
-        "death_runs": 20.0,
-        "death_wickets": 1,
-        "non_death_balls": 0,
-        "death_economy": 10.0,
-        "non_death_economy": 0.0,
-        "death_delta": 10.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "RV Patel",
-        "death_balls": 6,
-        "death_runs": 10.0,
-        "death_wickets": 0,
-        "non_death_balls": 12,
-        "death_economy": 10.0,
-        "non_death_economy": 5.0,
-        "death_delta": 5.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "C Sakariya",
-        "death_balls": 129,
-        "death_runs": 215.0,
-        "death_wickets": 8,
-        "non_death_balls": 320,
-        "death_economy": 10.0,
-        "non_death_economy": 7.237,
-        "death_delta": 2.763,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "CJ McKay",
-        "death_balls": 12,
-        "death_runs": 20.0,
-        "death_wickets": 0,
-        "non_death_balls": 30,
-        "death_economy": 10.0,
-        "non_death_economy": 8.0,
-        "death_delta": 2.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "B Geeves",
-        "death_balls": 6,
-        "death_runs": 10.0,
-        "death_wickets": 0,
-        "non_death_balls": 42,
-        "death_economy": 10.0,
-        "non_death_economy": 11.429,
-        "death_delta": -1.429,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "Simarjeet Singh",
-        "death_balls": 36,
-        "death_runs": 60.0,
-        "death_wickets": 2,
-        "non_death_balls": 206,
-        "death_economy": 10.0,
-        "non_death_economy": 9.32,
-        "death_delta": 0.68,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "Mohammad Nabi",
-        "death_balls": 21,
-        "death_runs": 35.0,
-        "death_wickets": 2,
-        "non_death_balls": 396,
-        "death_economy": 10.0,
-        "non_death_economy": 7.258,
-        "death_delta": 2.742,
         "death_specialist": false,
         "death_liability": false
       },
@@ -474855,14 +474711,86 @@
         "death_liability": false
       },
       {
-        "bowler": "V Pratap Singh",
-        "death_balls": 42,
-        "death_runs": 70.0,
-        "death_wickets": 6,
-        "non_death_balls": 162,
+        "bowler": "RV Patel",
+        "death_balls": 6,
+        "death_runs": 10.0,
+        "death_wickets": 0,
+        "non_death_balls": 12,
         "death_economy": 10.0,
-        "non_death_economy": 8.111,
-        "death_delta": 1.889,
+        "non_death_economy": 5.0,
+        "death_delta": 5.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "RN ten Doeschate",
+        "death_balls": 6,
+        "death_runs": 10.0,
+        "death_wickets": 0,
+        "non_death_balls": 72,
+        "death_economy": 10.0,
+        "non_death_economy": 6.5,
+        "death_delta": 3.5,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "C Sakariya",
+        "death_balls": 129,
+        "death_runs": 215.0,
+        "death_wickets": 8,
+        "non_death_balls": 320,
+        "death_economy": 10.0,
+        "non_death_economy": 7.237,
+        "death_delta": 2.763,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "DJ Harris",
+        "death_balls": 6,
+        "death_runs": 10.0,
+        "death_wickets": 0,
+        "non_death_balls": 12,
+        "death_economy": 10.0,
+        "non_death_economy": 8.0,
+        "death_delta": 2.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "CJ McKay",
+        "death_balls": 12,
+        "death_runs": 20.0,
+        "death_wickets": 0,
+        "non_death_balls": 30,
+        "death_economy": 10.0,
+        "non_death_economy": 8.0,
+        "death_delta": 2.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "P Sahu",
+        "death_balls": 18,
+        "death_runs": 30.0,
+        "death_wickets": 0,
+        "non_death_balls": 87,
+        "death_economy": 10.0,
+        "non_death_economy": 7.862,
+        "death_delta": 2.138,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "DT Christian",
+        "death_balls": 213,
+        "death_runs": 355.0,
+        "death_wickets": 13,
+        "non_death_balls": 673,
+        "death_economy": 10.0,
+        "non_death_economy": 7.105,
+        "death_delta": 2.895,
         "death_specialist": false,
         "death_liability": false
       },
@@ -474875,6 +474803,78 @@
         "death_economy": 10.0,
         "non_death_economy": 9.0,
         "death_delta": 1.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "JE Taylor",
+        "death_balls": 51,
+        "death_runs": 85.0,
+        "death_wickets": 6,
+        "non_death_balls": 67,
+        "death_economy": 10.0,
+        "non_death_economy": 6.0,
+        "death_delta": 4.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "V Pratap Singh",
+        "death_balls": 42,
+        "death_runs": 70.0,
+        "death_wickets": 6,
+        "non_death_balls": 162,
+        "death_economy": 10.0,
+        "non_death_economy": 8.111,
+        "death_delta": 1.889,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Simarjeet Singh",
+        "death_balls": 36,
+        "death_runs": 60.0,
+        "death_wickets": 2,
+        "non_death_balls": 206,
+        "death_economy": 10.0,
+        "non_death_economy": 9.32,
+        "death_delta": 0.68,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "B Geeves",
+        "death_balls": 6,
+        "death_runs": 10.0,
+        "death_wickets": 0,
+        "non_death_balls": 42,
+        "death_economy": 10.0,
+        "non_death_economy": 11.429,
+        "death_delta": -1.429,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "FY Fazal",
+        "death_balls": 12,
+        "death_runs": 20.0,
+        "death_wickets": 1,
+        "non_death_balls": 0,
+        "death_economy": 10.0,
+        "non_death_economy": 0.0,
+        "death_delta": 10.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Mohammad Nabi",
+        "death_balls": 21,
+        "death_runs": 35.0,
+        "death_wickets": 2,
+        "non_death_balls": 396,
+        "death_economy": 10.0,
+        "non_death_economy": 7.258,
+        "death_delta": 2.742,
         "death_specialist": false,
         "death_liability": false
       },
@@ -475383,26 +475383,14 @@
         "death_liability": false
       },
       {
-        "bowler": "AP Dole",
+        "bowler": "M Tiwari",
         "death_balls": 12,
         "death_runs": 21.0,
-        "death_wickets": 1,
-        "non_death_balls": 55,
+        "death_wickets": 2,
+        "non_death_balls": 54,
         "death_economy": 10.5,
-        "non_death_economy": 9.164,
-        "death_delta": 1.336,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "M Siddharth",
-        "death_balls": 24,
-        "death_runs": 42.0,
-        "death_wickets": 3,
-        "non_death_balls": 165,
-        "death_economy": 10.5,
-        "non_death_economy": 8.4,
-        "death_delta": 2.1,
+        "non_death_economy": 7.889,
+        "death_delta": 2.611,
         "death_specialist": false,
         "death_liability": false
       },
@@ -475419,14 +475407,26 @@
         "death_liability": false
       },
       {
-        "bowler": "M Tiwari",
+        "bowler": "M Siddharth",
+        "death_balls": 24,
+        "death_runs": 42.0,
+        "death_wickets": 3,
+        "non_death_balls": 165,
+        "death_economy": 10.5,
+        "non_death_economy": 8.4,
+        "death_delta": 2.1,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "AP Dole",
         "death_balls": 12,
         "death_runs": 21.0,
-        "death_wickets": 2,
-        "non_death_balls": 54,
+        "death_wickets": 1,
+        "non_death_balls": 55,
         "death_economy": 10.5,
-        "non_death_economy": 7.889,
-        "death_delta": 2.611,
+        "non_death_economy": 9.164,
+        "death_delta": 1.336,
         "death_specialist": false,
         "death_liability": false
       },
@@ -475539,18 +475539,6 @@
         "death_liability": false
       },
       {
-        "bowler": "N Wadhera",
-        "death_balls": 5,
-        "death_runs": 9.0,
-        "death_wickets": 0,
-        "non_death_balls": 12,
-        "death_economy": 10.8,
-        "non_death_economy": 6.5,
-        "death_delta": 4.3,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
         "bowler": "P Negi",
         "death_balls": 80,
         "death_runs": 144.0,
@@ -475559,6 +475547,18 @@
         "death_economy": 10.8,
         "non_death_economy": 7.34,
         "death_delta": 3.46,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "N Wadhera",
+        "death_balls": 5,
+        "death_runs": 9.0,
+        "death_wickets": 0,
+        "non_death_balls": 12,
+        "death_economy": 10.8,
+        "non_death_economy": 6.5,
+        "death_delta": 4.3,
         "death_specialist": false,
         "death_liability": false
       },
@@ -475707,38 +475707,14 @@
         "death_liability": false
       },
       {
-        "bowler": "SM Harwood",
-        "death_balls": 24,
-        "death_runs": 44.0,
-        "death_wickets": 1,
-        "non_death_balls": 36,
-        "death_economy": 11.0,
-        "non_death_economy": 2.833,
-        "death_delta": 8.167,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "B Stanlake",
-        "death_balls": 6,
-        "death_runs": 11.0,
-        "death_wickets": 0,
-        "non_death_balls": 138,
-        "death_economy": 11.0,
-        "non_death_economy": 7.957,
-        "death_delta": 3.043,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "MJ Suthar",
+        "bowler": "J Syed Mohammad",
         "death_balls": 18,
         "death_runs": 33.0,
         "death_wickets": 1,
-        "non_death_balls": 30,
+        "non_death_balls": 174,
         "death_economy": 11.0,
-        "non_death_economy": 11.8,
-        "death_delta": -0.8,
+        "non_death_economy": 8.483,
+        "death_delta": 2.517,
         "death_specialist": false,
         "death_liability": false
       },
@@ -475755,14 +475731,38 @@
         "death_liability": false
       },
       {
-        "bowler": "J Syed Mohammad",
+        "bowler": "SM Harwood",
+        "death_balls": 24,
+        "death_runs": 44.0,
+        "death_wickets": 1,
+        "non_death_balls": 36,
+        "death_economy": 11.0,
+        "non_death_economy": 2.833,
+        "death_delta": 8.167,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "MJ Suthar",
         "death_balls": 18,
         "death_runs": 33.0,
         "death_wickets": 1,
-        "non_death_balls": 174,
+        "non_death_balls": 30,
         "death_economy": 11.0,
-        "non_death_economy": 8.483,
-        "death_delta": 2.517,
+        "non_death_economy": 11.8,
+        "death_delta": -0.8,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "B Stanlake",
+        "death_balls": 6,
+        "death_runs": 11.0,
+        "death_wickets": 0,
+        "non_death_balls": 138,
+        "death_economy": 11.0,
+        "non_death_economy": 7.957,
+        "death_delta": 3.043,
         "death_specialist": false,
         "death_liability": false
       },
@@ -476031,18 +476031,6 @@
         "death_liability": true
       },
       {
-        "bowler": "V Puthur",
-        "death_balls": 12,
-        "death_runs": 23.0,
-        "death_wickets": 0,
-        "non_death_balls": 60,
-        "death_economy": 11.5,
-        "non_death_economy": 8.5,
-        "death_delta": 3.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
         "bowler": "MA Khote",
         "death_balls": 12,
         "death_runs": 23.0,
@@ -476055,26 +476043,14 @@
         "death_liability": false
       },
       {
-        "bowler": "JR Hopes",
-        "death_balls": 108,
-        "death_runs": 207.0,
-        "death_wickets": 6,
-        "non_death_balls": 252,
-        "death_economy": 11.5,
-        "non_death_economy": 7.905,
-        "death_delta": 3.595,
-        "death_specialist": false,
-        "death_liability": true
-      },
-      {
-        "bowler": "Shivang Kumar",
+        "bowler": "V Puthur",
         "death_balls": 12,
         "death_runs": 23.0,
-        "death_wickets": 2,
-        "non_death_balls": 222,
+        "death_wickets": 0,
+        "non_death_balls": 60,
         "death_economy": 11.5,
-        "non_death_economy": 9.351,
-        "death_delta": 2.149,
+        "non_death_economy": 8.5,
+        "death_delta": 3.0,
         "death_specialist": false,
         "death_liability": false
       },
@@ -476089,6 +476065,30 @@
         "death_delta": 4.3,
         "death_specialist": false,
         "death_liability": false
+      },
+      {
+        "bowler": "Shivang Kumar",
+        "death_balls": 12,
+        "death_runs": 23.0,
+        "death_wickets": 2,
+        "non_death_balls": 222,
+        "death_economy": 11.5,
+        "non_death_economy": 9.351,
+        "death_delta": 2.149,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "JR Hopes",
+        "death_balls": 108,
+        "death_runs": 207.0,
+        "death_wickets": 6,
+        "non_death_balls": 252,
+        "death_economy": 11.5,
+        "non_death_economy": 7.905,
+        "death_delta": 3.595,
+        "death_specialist": false,
+        "death_liability": true
       },
       {
         "bowler": "HH Pandya",
@@ -476247,50 +476247,14 @@
         "death_liability": true
       },
       {
-        "bowler": "Tilak Varma",
-        "death_balls": 4,
-        "death_runs": 8.0,
-        "death_wickets": 0,
-        "non_death_balls": 18,
-        "death_economy": 12.0,
-        "non_death_economy": 6.333,
-        "death_delta": 5.667,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "AA Jhunjhunwala",
-        "death_balls": 1,
-        "death_runs": 2.0,
-        "death_wickets": 0,
-        "non_death_balls": 84,
-        "death_economy": 12.0,
-        "non_death_economy": 8.857,
-        "death_delta": 3.143,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "R Shukla",
-        "death_balls": 33,
-        "death_runs": 66.0,
-        "death_wickets": 2,
-        "non_death_balls": 90,
-        "death_economy": 12.0,
-        "non_death_economy": 8.8,
-        "death_delta": 3.2,
-        "death_specialist": false,
-        "death_liability": true
-      },
-      {
-        "bowler": "PVSN Raju",
+        "bowler": "LMP Simmons",
         "death_balls": 12,
         "death_runs": 24.0,
-        "death_wickets": 2,
-        "non_death_balls": 12,
+        "death_wickets": 1,
+        "non_death_balls": 6,
         "death_economy": 12.0,
-        "non_death_economy": 12.0,
-        "death_delta": 0.0,
+        "non_death_economy": 10.0,
+        "death_delta": 2.0,
         "death_specialist": false,
         "death_liability": false
       },
@@ -476307,14 +476271,14 @@
         "death_liability": true
       },
       {
-        "bowler": "JA Richardson",
-        "death_balls": 18,
-        "death_runs": 36.0,
-        "death_wickets": 1,
-        "non_death_balls": 72,
+        "bowler": "PVSN Raju",
+        "death_balls": 12,
+        "death_runs": 24.0,
+        "death_wickets": 2,
+        "non_death_balls": 12,
         "death_economy": 12.0,
-        "non_death_economy": 9.667,
-        "death_delta": 2.333,
+        "non_death_economy": 12.0,
+        "death_delta": 0.0,
         "death_specialist": false,
         "death_liability": false
       },
@@ -476327,6 +476291,54 @@
         "death_economy": 12.0,
         "non_death_economy": 9.188,
         "death_delta": 2.812,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "R Shukla",
+        "death_balls": 33,
+        "death_runs": 66.0,
+        "death_wickets": 2,
+        "non_death_balls": 90,
+        "death_economy": 12.0,
+        "non_death_economy": 8.8,
+        "death_delta": 3.2,
+        "death_specialist": false,
+        "death_liability": true
+      },
+      {
+        "bowler": "Tilak Varma",
+        "death_balls": 4,
+        "death_runs": 8.0,
+        "death_wickets": 0,
+        "non_death_balls": 18,
+        "death_economy": 12.0,
+        "non_death_economy": 6.333,
+        "death_delta": 5.667,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Yudhvir Singh",
+        "death_balls": 18,
+        "death_runs": 36.0,
+        "death_wickets": 1,
+        "non_death_balls": 121,
+        "death_economy": 12.0,
+        "non_death_economy": 10.215,
+        "death_delta": 1.785,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "AA Jhunjhunwala",
+        "death_balls": 1,
+        "death_runs": 2.0,
+        "death_wickets": 0,
+        "non_death_balls": 84,
+        "death_economy": 12.0,
+        "non_death_economy": 8.857,
+        "death_delta": 3.143,
         "death_specialist": false,
         "death_liability": false
       },
@@ -476355,26 +476367,14 @@
         "death_liability": false
       },
       {
-        "bowler": "LMP Simmons",
-        "death_balls": 12,
-        "death_runs": 24.0,
-        "death_wickets": 1,
-        "non_death_balls": 6,
-        "death_economy": 12.0,
-        "non_death_economy": 10.0,
-        "death_delta": 2.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "Yudhvir Singh",
+        "bowler": "JA Richardson",
         "death_balls": 18,
         "death_runs": 36.0,
         "death_wickets": 1,
-        "non_death_balls": 121,
+        "non_death_balls": 72,
         "death_economy": 12.0,
-        "non_death_economy": 10.215,
-        "death_delta": 1.785,
+        "non_death_economy": 9.667,
+        "death_delta": 2.333,
         "death_specialist": false,
         "death_liability": false
       },
@@ -476487,18 +476487,6 @@
         "death_liability": true
       },
       {
-        "bowler": "GS Sandhu",
-        "death_balls": 24,
-        "death_runs": 50.0,
-        "death_wickets": 1,
-        "non_death_balls": 24,
-        "death_economy": 12.5,
-        "non_death_economy": 8.0,
-        "death_delta": 4.5,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
         "bowler": "RV Gomez",
         "death_balls": 12,
         "death_runs": 25.0,
@@ -476519,6 +476507,18 @@
         "death_economy": 12.5,
         "non_death_economy": 7.947,
         "death_delta": 4.553,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "GS Sandhu",
+        "death_balls": 24,
+        "death_runs": 50.0,
+        "death_wickets": 1,
+        "non_death_balls": 24,
+        "death_economy": 12.5,
+        "non_death_economy": 8.0,
+        "death_delta": 4.5,
         "death_specialist": false,
         "death_liability": false
       },
@@ -476679,6 +476679,18 @@
         "death_liability": true
       },
       {
+        "bowler": "RJ Peterson",
+        "death_balls": 18,
+        "death_runs": 39.0,
+        "death_wickets": 2,
+        "non_death_balls": 30,
+        "death_economy": 13.0,
+        "non_death_economy": 6.2,
+        "death_delta": 6.8,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
         "bowler": "KJ Abbott",
         "death_balls": 24,
         "death_runs": 52.0,
@@ -476699,18 +476711,6 @@
         "death_economy": 13.0,
         "non_death_economy": 10.0,
         "death_delta": 3.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "RJ Peterson",
-        "death_balls": 18,
-        "death_runs": 39.0,
-        "death_wickets": 2,
-        "non_death_balls": 30,
-        "death_economy": 13.0,
-        "non_death_economy": 6.2,
-        "death_delta": 6.8,
         "death_specialist": false,
         "death_liability": false
       },
@@ -476823,18 +476823,6 @@
         "death_liability": false
       },
       {
-        "bowler": "MK Tiwary",
-        "death_balls": 12,
-        "death_runs": 27.0,
-        "death_wickets": 1,
-        "non_death_balls": 30,
-        "death_economy": 13.5,
-        "non_death_economy": 10.2,
-        "death_delta": 3.3,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
         "bowler": "J Suchith",
         "death_balls": 12,
         "death_runs": 27.0,
@@ -476855,6 +476843,18 @@
         "death_economy": 13.5,
         "non_death_economy": 9.345,
         "death_delta": 4.155,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "MK Tiwary",
+        "death_balls": 12,
+        "death_runs": 27.0,
+        "death_wickets": 1,
+        "non_death_balls": 30,
+        "death_economy": 13.5,
+        "non_death_economy": 10.2,
+        "death_delta": 3.3,
         "death_specialist": false,
         "death_liability": false
       },
@@ -476943,18 +476943,6 @@
         "death_liability": false
       },
       {
-        "bowler": "Shoaib Ahmed",
-        "death_balls": 18,
-        "death_runs": 42.0,
-        "death_wickets": 0,
-        "non_death_balls": 84,
-        "death_economy": 14.0,
-        "non_death_economy": 7.786,
-        "death_delta": 6.214,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
         "bowler": "SB Bangar",
         "death_balls": 24,
         "death_runs": 56.0,
@@ -476967,14 +476955,14 @@
         "death_liability": false
       },
       {
-        "bowler": "K Yadav",
-        "death_balls": 12,
-        "death_runs": 28.0,
-        "death_wickets": 2,
-        "non_death_balls": 42,
+        "bowler": "Raghu Sharma",
+        "death_balls": 6,
+        "death_runs": 14.0,
+        "death_wickets": 0,
+        "non_death_balls": 84,
         "death_economy": 14.0,
-        "non_death_economy": 8.0,
-        "death_delta": 6.0,
+        "non_death_economy": 8.286,
+        "death_delta": 5.714,
         "death_specialist": false,
         "death_liability": false
       },
@@ -476991,14 +476979,26 @@
         "death_liability": false
       },
       {
-        "bowler": "Raghu Sharma",
-        "death_balls": 6,
-        "death_runs": 14.0,
+        "bowler": "K Yadav",
+        "death_balls": 12,
+        "death_runs": 28.0,
+        "death_wickets": 2,
+        "non_death_balls": 42,
+        "death_economy": 14.0,
+        "non_death_economy": 8.0,
+        "death_delta": 6.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Shoaib Ahmed",
+        "death_balls": 18,
+        "death_runs": 42.0,
         "death_wickets": 0,
         "non_death_balls": 84,
         "death_economy": 14.0,
-        "non_death_economy": 8.286,
-        "death_delta": 5.714,
+        "non_death_economy": 7.786,
+        "death_delta": 6.214,
         "death_specialist": false,
         "death_liability": false
       },
@@ -477039,18 +477039,6 @@
         "death_liability": false
       },
       {
-        "bowler": "Shashank Singh",
-        "death_balls": 18,
-        "death_runs": 43.0,
-        "death_wickets": 1,
-        "non_death_balls": 72,
-        "death_economy": 14.333,
-        "non_death_economy": 7.833,
-        "death_delta": 6.5,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
         "bowler": "OF Smith",
         "death_balls": 18,
         "death_runs": 43.0,
@@ -477059,6 +477047,18 @@
         "death_economy": 14.333,
         "non_death_economy": 10.685,
         "death_delta": 3.648,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Shashank Singh",
+        "death_balls": 18,
+        "death_runs": 43.0,
+        "death_wickets": 1,
+        "non_death_balls": 72,
+        "death_economy": 14.333,
+        "non_death_economy": 7.833,
+        "death_delta": 6.5,
         "death_specialist": false,
         "death_liability": false
       },
@@ -477171,18 +477171,6 @@
         "death_liability": false
       },
       {
-        "bowler": "R Ninan",
-        "death_balls": 6,
-        "death_runs": 16.0,
-        "death_wickets": 0,
-        "non_death_balls": 30,
-        "death_economy": 16.0,
-        "non_death_economy": 9.8,
-        "death_delta": 6.2,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
         "bowler": "SC Ganguly",
         "death_balls": 12,
         "death_runs": 32.0,
@@ -477207,10 +477195,10 @@
         "death_liability": false
       },
       {
-        "bowler": "D Brevis",
-        "death_balls": 3,
-        "death_runs": 8.0,
-        "death_wickets": 1,
+        "bowler": "PWA Mulder",
+        "death_balls": 6,
+        "death_runs": 16.0,
+        "death_wickets": 0,
         "non_death_balls": 0,
         "death_economy": 16.0,
         "non_death_economy": 0.0,
@@ -477231,14 +477219,14 @@
         "death_liability": false
       },
       {
-        "bowler": "F du Plessis",
+        "bowler": "R Ninan",
         "death_balls": 6,
         "death_runs": 16.0,
         "death_wickets": 0,
-        "non_death_balls": 0,
+        "non_death_balls": 30,
         "death_economy": 16.0,
-        "non_death_economy": 0.0,
-        "death_delta": 16.0,
+        "non_death_economy": 9.8,
+        "death_delta": 6.2,
         "death_specialist": false,
         "death_liability": false
       },
@@ -477255,10 +477243,22 @@
         "death_liability": false
       },
       {
-        "bowler": "PWA Mulder",
+        "bowler": "F du Plessis",
         "death_balls": 6,
         "death_runs": 16.0,
         "death_wickets": 0,
+        "non_death_balls": 0,
+        "death_economy": 16.0,
+        "non_death_economy": 0.0,
+        "death_delta": 16.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "D Brevis",
+        "death_balls": 3,
+        "death_runs": 8.0,
+        "death_wickets": 1,
         "non_death_balls": 0,
         "death_economy": 16.0,
         "non_death_economy": 0.0,
@@ -477291,18 +477291,6 @@
         "death_liability": false
       },
       {
-        "bowler": "SA Abbott",
-        "death_balls": 6,
-        "death_runs": 17.0,
-        "death_wickets": 0,
-        "non_death_balls": 48,
-        "death_economy": 17.0,
-        "non_death_economy": 10.25,
-        "death_delta": 6.75,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
         "bowler": "D Kalyankrishna",
         "death_balls": 6,
         "death_runs": 17.0,
@@ -477315,14 +477303,14 @@
         "death_liability": false
       },
       {
-        "bowler": "Abdul Samad",
-        "death_balls": 9,
-        "death_runs": 27.0,
+        "bowler": "SA Abbott",
+        "death_balls": 6,
+        "death_runs": 17.0,
         "death_wickets": 0,
         "non_death_balls": 48,
-        "death_economy": 18.0,
-        "non_death_economy": 11.625,
-        "death_delta": 6.375,
+        "death_economy": 17.0,
+        "non_death_economy": 10.25,
+        "death_delta": 6.75,
         "death_specialist": false,
         "death_liability": false
       },
@@ -477339,18 +477327,6 @@
         "death_liability": false
       },
       {
-        "bowler": "Sumit Kumar",
-        "death_balls": 2,
-        "death_runs": 6.0,
-        "death_wickets": 0,
-        "non_death_balls": 18,
-        "death_economy": 18.0,
-        "non_death_economy": 10.0,
-        "death_delta": 8.0,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
         "bowler": "Tejas Baroka",
         "death_balls": 3,
         "death_runs": 9.0,
@@ -477363,6 +477339,30 @@
         "death_liability": false
       },
       {
+        "bowler": "Sumit Kumar",
+        "death_balls": 2,
+        "death_runs": 6.0,
+        "death_wickets": 0,
+        "non_death_balls": 18,
+        "death_economy": 18.0,
+        "non_death_economy": 10.0,
+        "death_delta": 8.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Abdul Samad",
+        "death_balls": 9,
+        "death_runs": 27.0,
+        "death_wickets": 0,
+        "non_death_balls": 48,
+        "death_economy": 18.0,
+        "non_death_economy": 11.625,
+        "death_delta": 6.375,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
         "bowler": "R Sathish",
         "death_balls": 25,
         "death_runs": 76.0,
@@ -477371,18 +477371,6 @@
         "death_economy": 18.24,
         "non_death_economy": 7.947,
         "death_delta": 10.293,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
-        "bowler": "JPR Scantlebury-Searles",
-        "death_balls": 6,
-        "death_runs": 19.0,
-        "death_wickets": 1,
-        "non_death_balls": 36,
-        "death_economy": 19.0,
-        "non_death_economy": 11.167,
-        "death_delta": 7.833,
         "death_specialist": false,
         "death_liability": false
       },
@@ -477407,6 +477395,18 @@
         "death_economy": 19.0,
         "non_death_economy": 7.6,
         "death_delta": 11.4,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "JPR Scantlebury-Searles",
+        "death_balls": 6,
+        "death_runs": 19.0,
+        "death_wickets": 1,
+        "non_death_balls": 36,
+        "death_economy": 19.0,
+        "non_death_economy": 11.167,
+        "death_delta": 7.833,
         "death_specialist": false,
         "death_liability": false
       },
@@ -477495,18 +477495,6 @@
         "death_liability": false
       },
       {
-        "bowler": "Ankit Soni",
-        "death_balls": 1,
-        "death_runs": 4.0,
-        "death_wickets": 0,
-        "non_death_balls": 108,
-        "death_economy": 24.0,
-        "non_death_economy": 7.611,
-        "death_delta": 16.389,
-        "death_specialist": false,
-        "death_liability": false
-      },
-      {
         "bowler": "Ishan Kishan",
         "death_balls": 1,
         "death_runs": 4.0,
@@ -477539,6 +477527,18 @@
         "death_economy": 24.0,
         "non_death_economy": 0.0,
         "death_delta": 24.0,
+        "death_specialist": false,
+        "death_liability": false
+      },
+      {
+        "bowler": "Ankit Soni",
+        "death_balls": 1,
+        "death_runs": 4.0,
+        "death_wickets": 0,
+        "non_death_balls": 108,
+        "death_economy": 24.0,
+        "non_death_economy": 7.611,
+        "death_delta": 16.389,
         "death_specialist": false,
         "death_liability": false
       },
@@ -896666,1409 +896666,610 @@
     "leaderboards": {
       "orange_cap": [
         {
-          "player": "JE Root",
-          "recent_scores": [
-            70,
-            28,
-            66,
-            39,
-            123,
-            9,
-            166,
-            15,
-            58,
-            153
-          ],
-          "recent_avg": 72.7,
-          "recent_sr": 60.0,
-          "total_runs": 14278,
-          "total_sixes": 46,
-          "total_fours": 1545,
-          "matches": 169
-        },
-        {
-          "player": "AN Cook",
-          "recent_scores": [
-            218,
-            29,
-            46,
-            21,
-            13,
-            46,
-            71,
-            16,
-            7,
-            49
-          ],
-          "recent_avg": 51.6,
-          "recent_sr": 44.0,
-          "total_runs": 12472,
-          "total_sixes": 11,
-          "total_fours": 1445,
-          "matches": 161
-        },
-        {
-          "player": "SPD Smith",
-          "recent_scores": [
-            31,
-            52,
-            42,
-            115,
-            150,
-            33,
-            84,
-            19,
-            53,
-            74
-          ],
-          "recent_avg": 65.3,
-          "recent_sr": 57.7,
-          "total_runs": 11003,
-          "total_sixes": 72,
-          "total_fours": 1207,
-          "matches": 126
-        },
-        {
-          "player": "KS Williamson",
-          "recent_scores": [
-            18,
-            36,
-            71,
-            53,
-            61,
-            200,
-            41,
-            154,
-            53,
-            85
-          ],
-          "recent_avg": 77.2,
-          "recent_sr": 58.9,
-          "total_runs": 9515,
-          "total_sixes": 28,
-          "total_fours": 1068,
-          "matches": 110
-        },
-        {
           "player": "V Kohli",
-          "recent_scores": [
-            23,
-            41,
-            3,
-            18,
-            105,
-            5,
-            18,
-            70,
-            76,
-            23
-          ],
-          "recent_avg": 38.2,
-          "recent_sr": 55.7,
-          "total_runs": 9230,
-          "total_sixes": 30,
-          "total_fours": 1028,
-          "matches": 121
+          "total_runs": 9346,
+          "total_sixes": 317,
+          "total_fours": 847,
+          "matches": 275
         },
         {
-          "player": "HM Amla",
-          "recent_scores": [
-            32,
-            19,
-            112,
-            26,
-            71,
-            25,
-            15,
-            43,
-            62,
-            83
-          ],
-          "recent_avg": 48.8,
-          "recent_sr": 40.8,
-          "total_runs": 9146,
-          "total_sixes": 14,
-          "total_fours": 1150,
-          "matches": 121
+          "player": "RG Sharma",
+          "total_runs": 7331,
+          "total_sixes": 324,
+          "total_fours": 661,
+          "matches": 275
+        },
+        {
+          "player": "S Dhawan",
+          "total_runs": 6769,
+          "total_sixes": 153,
+          "total_fours": 768,
+          "matches": 221
         },
         {
           "player": "DA Warner",
-          "recent_scores": [
-            91,
-            44,
-            164,
-            84,
-            60,
-            5,
-            91,
-            45,
-            44,
-            15
-          ],
-          "recent_avg": 64.3,
-          "recent_sr": 59.5,
-          "total_runs": 8786,
-          "total_sixes": 70,
-          "total_fours": 1055,
-          "matches": 112
+          "total_runs": 6567,
+          "total_sixes": 236,
+          "total_fours": 663,
+          "matches": 184
         },
         {
-          "player": "KC Sangakkara",
-          "recent_scores": [
-            50,
-            45,
-            34,
-            68,
-            208,
-            7,
-            81,
-            242,
-            72,
-            100
-          ],
-          "recent_avg": 90.7,
-          "recent_sr": 54.6,
-          "total_runs": 8489,
-          "total_sixes": 39,
-          "total_fours": 961,
-          "matches": 84
+          "player": "KL Rahul",
+          "total_runs": 5828,
+          "total_sixes": 239,
+          "total_fours": 509,
+          "matches": 149
+        },
+        {
+          "player": "SK Raina",
+          "total_runs": 5536,
+          "total_sixes": 204,
+          "total_fours": 506,
+          "matches": 200
+        },
+        {
+          "player": "MS Dhoni",
+          "total_runs": 5439,
+          "total_sixes": 264,
+          "total_fours": 375,
+          "matches": 241
+        },
+        {
+          "player": "AM Rahane",
+          "total_runs": 5367,
+          "total_sixes": 141,
+          "total_fours": 540,
+          "matches": 197
+        },
+        {
+          "player": "SV Samson",
+          "total_runs": 5181,
+          "total_sixes": 243,
+          "total_fours": 432,
+          "matches": 185
         },
         {
           "player": "AB de Villiers",
-          "recent_scores": [
-            75,
-            127,
-            154,
-            71,
-            11,
-            100,
-            100,
-            53,
-            0,
-            36
-          ],
-          "recent_avg": 72.7,
-          "recent_sr": 65.7,
-          "total_runs": 8182,
-          "total_sixes": 63,
-          "total_fours": 944,
-          "matches": 105
+          "total_runs": 5181,
+          "total_sixes": 253,
+          "total_fours": 414,
+          "matches": 170
         },
         {
-          "player": "MJ Clarke",
-          "recent_scores": [
-            15,
-            23,
-            13,
-            39,
-            42,
-            61,
-            18,
-            135,
-            52,
-            5
-          ],
-          "recent_avg": 40.3,
-          "recent_sr": 57.7,
-          "total_runs": 8146,
-          "total_sixes": 32,
-          "total_fours": 921,
-          "matches": 107
+          "player": "CH Gayle",
+          "total_runs": 4997,
+          "total_sixes": 359,
+          "total_fours": 408,
+          "matches": 141
         },
         {
-          "player": "KP Pietersen",
-          "recent_scores": [
-            9,
-            120,
-            64,
-            57,
-            44,
-            112,
-            70,
-            121,
-            7,
-            78
-          ],
-          "recent_avg": 68.2,
-          "recent_sr": 52.1,
-          "total_runs": 8079,
-          "total_sixes": 79,
-          "total_fours": 979,
-          "matches": 100
+          "player": "RV Uthappa",
+          "total_runs": 4954,
+          "total_sixes": 182,
+          "total_fours": 481,
+          "matches": 197
         },
         {
-          "player": "AD Mathews",
-          "recent_scores": [
-            47,
-            77,
-            48,
-            76,
-            26,
-            88,
-            86,
-            35,
-            58,
-            65
-          ],
-          "recent_avg": 60.6,
-          "recent_sr": 45.4,
-          "total_runs": 8073,
-          "total_sixes": 88,
-          "total_fours": 821,
-          "matches": 116
+          "player": "KD Karthik",
+          "total_runs": 4843,
+          "total_sixes": 161,
+          "total_fours": 466,
+          "matches": 233
         },
         {
-          "player": "LRPL Taylor",
-          "recent_scores": [
-            28,
-            71,
-            7,
-            13,
-            58,
-            80,
-            47,
-            12,
-            82,
-            9
-          ],
-          "recent_avg": 40.7,
-          "recent_sr": 49.2,
-          "total_runs": 7597,
-          "total_sixes": 53,
-          "total_fours": 929,
-          "matches": 109
+          "player": "F du Plessis",
+          "total_runs": 4773,
+          "total_sixes": 174,
+          "total_fours": 440,
+          "matches": 147
         },
         {
-          "player": "GC Smith",
-          "recent_scores": [
-            8,
-            23,
-            14,
-            74,
-            112,
-            234,
-            47,
-            5,
-            48,
-            76
-          ],
-          "recent_avg": 64.1,
-          "recent_sr": 59.7,
-          "total_runs": 7584,
-          "total_sixes": 19,
-          "total_fours": 954,
-          "matches": 94
+          "player": "JC Buttler",
+          "total_runs": 4647,
+          "total_sixes": 211,
+          "total_fours": 459,
+          "matches": 136
         },
         {
-          "player": "IR Bell",
-          "recent_scores": [
-            40,
-            50,
-            68,
-            23,
-            1,
-            118,
-            12,
-            61,
-            13,
-            30
-          ],
-          "recent_avg": 41.6,
-          "recent_sr": 41.6,
-          "total_runs": 7416,
-          "total_sixes": 38,
-          "total_fours": 889,
-          "matches": 114
+          "player": "Shubman Gill",
+          "total_runs": 4598,
+          "total_sixes": 152,
+          "total_fours": 446,
+          "matches": 130
         },
         {
-          "player": "JH Kallis",
-          "recent_scores": [
-            115,
-            34,
-            7,
-            5,
-            23,
-            57,
-            8,
-            60,
-            39,
-            104
-          ],
-          "recent_avg": 45.2,
-          "recent_sr": 48.3,
-          "total_runs": 7405,
+          "player": "SA Yadav",
+          "total_runs": 4581,
+          "total_sixes": 178,
+          "total_fours": 482,
+          "matches": 164
+        },
+        {
+          "player": "AT Rayudu",
+          "total_runs": 4348,
+          "total_sixes": 173,
+          "total_fours": 359,
+          "matches": 185
+        },
+        {
+          "player": "SS Iyer",
+          "total_runs": 4233,
+          "total_sixes": 182,
+          "total_fours": 354,
+          "matches": 144
+        },
+        {
+          "player": "G Gambhir",
+          "total_runs": 4217,
           "total_sixes": 59,
-          "total_fours": 824,
-          "matches": 89
-        },
-        {
-          "player": "BA Stokes",
-          "recent_scores": [
-            45,
-            12,
-            1,
-            18,
-            88,
-            69,
-            8,
-            141,
-            77,
-            33
-          ],
-          "recent_avg": 49.2,
-          "recent_sr": 46.3,
-          "total_runs": 7273,
-          "total_sixes": 138,
-          "total_fours": 833,
-          "matches": 121
-        },
-        {
-          "player": "CA Pujara",
-          "recent_scores": [
-            41,
-            42,
-            60,
-            31,
-            7,
-            30,
-            192,
-            79,
-            52,
-            56
-          ],
-          "recent_avg": 59.0,
-          "recent_sr": 46.2,
-          "total_runs": 7160,
-          "total_sixes": 16,
-          "total_fours": 858,
-          "matches": 100
-        },
-        {
-          "player": "Azhar Ali",
-          "recent_scores": [
-            45,
-            67,
-            9,
-            95,
-            20,
-            185,
-            56,
-            24,
-            22,
-            40
-          ],
-          "recent_avg": 56.3,
-          "recent_sr": 41.7,
-          "total_runs": 7142,
-          "total_sixes": 23,
-          "total_fours": 697,
-          "matches": 97
-        },
-        {
-          "player": "Younis Khan",
-          "recent_scores": [
-            53,
-            5,
-            64,
-            188,
-            45,
-            65,
-            13,
-            3,
-            51,
-            156
-          ],
-          "recent_avg": 64.3,
-          "recent_sr": 46.5,
-          "total_runs": 7135,
-          "total_sixes": 53,
-          "total_fours": 724,
-          "matches": 80
+          "total_fours": 492,
+          "matches": 151
         }
       ],
       "purple_cap": [
         {
-          "player": "JM Anderson",
-          "wickets_last5": [
-            4,
-            2,
-            2,
-            2,
-            5
-          ],
-          "recent_economy": 2.81,
-          "recent_wickets_per_match": 3.0,
-          "total_wickets": 705,
-          "balls": 39114,
-          "matches": 181
+          "player": "YS Chahal",
+          "total_wickets": 233,
+          "balls": 4167,
+          "runs": 5265,
+          "matches": 184,
+          "economy": 7.58
         },
         {
-          "player": "SCJ Broad",
-          "wickets_last5": [
-            4,
-            2,
-            5,
-            5,
-            6
-          ],
-          "recent_economy": 3.26,
-          "recent_wickets_per_match": 4.4,
-          "total_wickets": 616,
-          "balls": 33896,
-          "matches": 166
+          "player": "B Kumar",
+          "total_wickets": 226,
+          "balls": 4769,
+          "runs": 5708,
+          "matches": 206,
+          "economy": 7.18
         },
         {
-          "player": "NM Lyon",
-          "wickets_last5": [
-            5,
-            2,
-            3,
-            1,
-            5
-          ],
-          "recent_economy": 2.67,
-          "recent_wickets_per_match": 3.2,
-          "total_wickets": 599,
-          "balls": 35776,
-          "matches": 144
+          "player": "SP Narine",
+          "total_wickets": 209,
+          "balls": 4730,
+          "runs": 5178,
+          "matches": 200,
+          "economy": 6.57
+        },
+        {
+          "player": "PP Chawla",
+          "total_wickets": 192,
+          "balls": 3895,
+          "runs": 5027,
+          "matches": 191,
+          "economy": 7.74
+        },
+        {
+          "player": "JJ Bumrah",
+          "total_wickets": 190,
+          "balls": 3792,
+          "runs": 4309,
+          "matches": 158,
+          "economy": 6.82
         },
         {
           "player": "R Ashwin",
-          "wickets_last5": [
-            1,
-            3,
-            5,
-            1,
-            5
-          ],
-          "recent_economy": 3.55,
-          "recent_wickets_per_match": 3.0,
-          "total_wickets": 553,
-          "balls": 27140,
-          "matches": 105
+          "total_wickets": 187,
+          "balls": 4868,
+          "runs": 5458,
+          "matches": 217,
+          "economy": 6.73
         },
         {
-          "player": "MA Starc",
-          "wickets_last5": [
-            9,
-            3,
-            3,
-            10,
-            2
-          ],
-          "recent_economy": 3.03,
-          "recent_wickets_per_match": 5.4,
-          "total_wickets": 476,
-          "balls": 21050,
-          "matches": 110
-        },
-        {
-          "player": "DW Steyn",
-          "wickets_last5": [
-            0,
-            6,
-            2,
-            7,
-            3
-          ],
-          "recent_economy": 3.6,
-          "recent_wickets_per_match": 3.6,
-          "total_wickets": 439,
-          "balls": 18172,
-          "matches": 90
-        },
-        {
-          "player": "HMRKB Herath",
-          "wickets_last5": [
-            3,
-            7,
-            5,
-            3,
-            4
-          ],
-          "recent_economy": 2.68,
-          "recent_wickets_per_match": 4.4,
-          "total_wickets": 416,
-          "balls": 23563,
-          "matches": 82
-        },
-        {
-          "player": "TG Southee",
-          "wickets_last5": [
-            2,
-            2,
-            2,
-            1,
-            2
-          ],
-          "recent_economy": 4.31,
-          "recent_wickets_per_match": 1.8,
-          "total_wickets": 400,
-          "balls": 23557,
-          "matches": 107
-        },
-        {
-          "player": "K Rabada",
-          "wickets_last5": [
-            4,
-            8,
-            4,
-            6,
-            3
-          ],
-          "recent_economy": 3.22,
-          "recent_wickets_per_match": 5.0,
-          "total_wickets": 373,
-          "balls": 14469,
-          "matches": 76
+          "player": "DJ Bravo",
+          "total_wickets": 183,
+          "balls": 3296,
+          "runs": 4178,
+          "matches": 158,
+          "economy": 7.61
         },
         {
           "player": "RA Jadeja",
-          "wickets_last5": [
-            4,
-            4,
-            6,
-            4,
-            4
-          ],
-          "recent_economy": 2.54,
-          "recent_wickets_per_match": 4.4,
-          "total_wickets": 358,
-          "balls": 20887,
-          "matches": 89
+          "total_wickets": 180,
+          "balls": 4329,
+          "runs": 5369,
+          "matches": 237,
+          "economy": 7.44
         },
         {
-          "player": "PJ Cummins",
-          "wickets_last5": [
-            2,
-            0,
-            4,
-            6,
-            1
-          ],
-          "recent_economy": 2.95,
-          "recent_wickets_per_match": 2.6,
-          "total_wickets": 334,
-          "balls": 15385,
-          "matches": 77
+          "player": "Rashid Khan",
+          "total_wickets": 179,
+          "balls": 3585,
+          "runs": 4231,
+          "matches": 153,
+          "economy": 7.08
+        },
+        {
+          "player": "A Mishra",
+          "total_wickets": 174,
+          "balls": 3444,
+          "runs": 4065,
+          "matches": 162,
+          "economy": 7.08
+        },
+        {
+          "player": "SL Malinga",
+          "total_wickets": 170,
+          "balls": 2974,
+          "runs": 3194,
+          "matches": 122,
+          "economy": 6.44
+        },
+        {
+          "player": "Sandeep Sharma",
+          "total_wickets": 151,
+          "balls": 3295,
+          "runs": 4174,
+          "matches": 142,
+          "economy": 7.6
+        },
+        {
+          "player": "HV Patel",
+          "total_wickets": 151,
+          "balls": 2654,
+          "runs": 3552,
+          "matches": 121,
+          "economy": 8.03
+        },
+        {
+          "player": "K Rabada",
+          "total_wickets": 151,
+          "balls": 2395,
+          "runs": 3257,
+          "matches": 101,
+          "economy": 8.16
+        },
+        {
+          "player": "Harbhajan Singh",
+          "total_wickets": 150,
+          "balls": 3496,
+          "runs": 3928,
+          "matches": 160,
+          "economy": 6.74
         },
         {
           "player": "TA Boult",
-          "wickets_last5": [
-            5,
-            8,
-            4,
-            5,
-            4
-          ],
-          "recent_economy": 3.31,
-          "recent_wickets_per_match": 5.2,
-          "total_wickets": 323,
-          "balls": 17491,
-          "matches": 78
+          "total_wickets": 145,
+          "balls": 2892,
+          "runs": 3817,
+          "matches": 124,
+          "economy": 7.92
         },
         {
-          "player": "MG Johnson",
-          "wickets_last5": [
-            3,
-            4,
-            4,
-            1,
-            2
-          ],
-          "recent_economy": 4.12,
-          "recent_wickets_per_match": 2.8,
-          "total_wickets": 320,
-          "balls": 16179,
-          "matches": 73
+          "player": "Mohammed Shami",
+          "total_wickets": 145,
+          "balls": 3035,
+          "runs": 4050,
+          "matches": 132,
+          "economy": 8.01
         },
         {
-          "player": "JR Hazlewood",
-          "wickets_last5": [
-            2,
-            0,
-            8,
-            1,
-            7
-          ],
-          "recent_economy": 2.98,
-          "recent_wickets_per_match": 3.6,
-          "total_wickets": 319,
-          "balls": 16272,
-          "matches": 81
+          "player": "UT Yadav",
+          "total_wickets": 144,
+          "balls": 3190,
+          "runs": 4185,
+          "matches": 147,
+          "economy": 7.87
         },
         {
-          "player": "M Morkel",
-          "wickets_last5": [
-            4,
-            9,
-            3,
-            5,
-            5
-          ],
-          "recent_economy": 2.79,
-          "recent_wickets_per_match": 5.2,
-          "total_wickets": 317,
-          "balls": 16836,
-          "matches": 86
+          "player": "AR Patel",
+          "total_wickets": 139,
+          "balls": 3639,
+          "runs": 4369,
+          "matches": 173,
+          "economy": 7.2
         },
         {
-          "player": "I Sharma",
-          "wickets_last5": [
-            0,
-            0,
-            5,
-            3,
-            0
-          ],
-          "recent_economy": 2.57,
-          "recent_wickets_per_match": 1.6,
-          "total_wickets": 312,
-          "balls": 19461,
-          "matches": 104
-        },
-        {
-          "player": "KAJ Roach",
-          "wickets_last5": [
-            0,
-            4,
-            6,
-            1,
-            2
-          ],
-          "recent_economy": 3.19,
-          "recent_wickets_per_match": 2.6,
-          "total_wickets": 309,
-          "balls": 15965,
-          "matches": 89
-        },
-        {
-          "player": "Taijul Islam",
-          "wickets_last5": [
-            2,
-            2,
-            1,
-            1,
-            8
-          ],
-          "recent_economy": 3.37,
-          "recent_wickets_per_match": 2.8,
-          "total_wickets": 276,
-          "balls": 16238,
-          "matches": 62
-        },
-        {
-          "player": "N Wagner",
-          "wickets_last5": [
-            2,
-            0,
-            5,
-            6,
-            1
-          ],
-          "recent_economy": 4.51,
-          "recent_wickets_per_match": 2.8,
-          "total_wickets": 265,
-          "balls": 13860,
-          "matches": 64
-        },
-        {
-          "player": "GP Swann",
-          "wickets_last5": [
-            3,
-            2,
-            2,
-            3,
-            4
-          ],
-          "recent_economy": 3.65,
-          "recent_wickets_per_match": 2.8,
-          "total_wickets": 264,
-          "balls": 15350,
-          "matches": 60
+          "player": "MM Sharma",
+          "total_wickets": 134,
+          "balls": 2471,
+          "runs": 3444,
+          "matches": 119,
+          "economy": 8.36
         }
       ],
       "most_sixes": [
         {
-          "player": "Karanbir Singh",
-          "recent_scores": [
-            7,
-            27,
-            15,
-            16,
-            18,
-            85,
-            164,
-            11,
-            47,
-            0
-          ],
-          "recent_avg": 39.0,
-          "recent_sr": 176.5,
-          "total_runs": 2537,
-          "total_sixes": 211,
-          "total_fours": 207,
-          "matches": 56
-        },
-        {
-          "player": "N Pooran",
-          "recent_scores": [
-            212,
-            172,
-            12,
-            38,
-            40,
-            32,
-            38,
-            140,
-            6,
-            136
-          ],
-          "recent_avg": 82.6,
-          "recent_sr": 140.5,
-          "total_runs": 2704,
-          "total_sixes": 178,
-          "total_fours": 188,
-          "matches": 39
-        },
-        {
-          "player": "WIA Fernando",
-          "recent_scores": [
-            40,
-            38,
-            72,
-            4,
-            132,
-            12,
-            68,
-            30,
-            68,
-            22
-          ],
-          "recent_avg": 48.6,
-          "recent_sr": 142.9,
-          "total_runs": 3552,
-          "total_sixes": 176,
-          "total_fours": 316,
-          "matches": 57
-        },
-        {
-          "player": "FH Allen",
-          "recent_scores": [
-            28,
-            0,
-            130,
-            2,
-            40,
-            10,
-            24,
-            90,
-            0,
-            6
-          ],
-          "recent_avg": 33.0,
-          "recent_sr": 151.4,
-          "total_runs": 1808,
-          "total_sixes": 142,
-          "total_fours": 144,
-          "matches": 35
-        },
-        {
-          "player": "BA Stokes",
-          "recent_scores": [
-            45,
-            12,
-            1,
-            18,
-            88,
-            69,
-            8,
-            141,
-            77,
-            33
-          ],
-          "recent_avg": 49.2,
-          "recent_sr": 46.3,
-          "total_runs": 7273,
-          "total_sixes": 138,
-          "total_fours": 833,
-          "matches": 121
-        },
-        {
-          "player": "Abhishek Sharma",
-          "recent_scores": [
-            1,
-            27,
-            113,
-            27,
-            29,
-            6,
-            29,
-            69,
-            20,
-            21
-          ],
-          "recent_avg": 34.2,
-          "recent_sr": 189.0,
-          "total_runs": 2039,
-          "total_sixes": 137,
-          "total_fours": 198,
-          "matches": 68
-        },
-        {
-          "player": "Rahmanullah Gurbaz",
-          "recent_scores": [
-            60,
-            0,
-            46,
-            114,
-            54,
-            72,
-            40,
-            58,
-            34,
-            38
-          ],
-          "recent_avg": 51.6,
-          "recent_sr": 141.0,
-          "total_runs": 2052,
-          "total_sixes": 132,
-          "total_fours": 186,
-          "matches": 43
-        },
-        {
-          "player": "MW Short",
-          "recent_scores": [
-            242,
-            188,
-            86,
-            86,
-            38,
-            42,
-            78,
-            68,
-            20,
-            56
-          ],
-          "recent_avg": 90.4,
-          "recent_sr": 137.8,
-          "total_runs": 2390,
-          "total_sixes": 126,
-          "total_fours": 198,
-          "matches": 31
-        },
-        {
-          "player": "KA Pollard",
-          "recent_scores": [
-            128,
-            6,
-            108,
-            32,
-            4,
-            126,
-            24,
-            0,
-            0,
-            14
-          ],
-          "recent_avg": 44.2,
-          "recent_sr": 142.6,
-          "total_runs": 1618,
-          "total_sixes": 110,
-          "total_fours": 108,
-          "matches": 35
-        },
-        {
-          "player": "MJ Owen",
-          "recent_scores": [
-            18,
-            84,
-            2,
-            14,
-            14,
-            34,
-            2,
-            12,
-            78,
-            154
-          ],
-          "recent_avg": 41.2,
-          "recent_sr": 170.2,
-          "total_runs": 1480,
-          "total_sixes": 110,
-          "total_fours": 126,
-          "matches": 24
-        },
-        {
-          "player": "AGS Gous",
-          "recent_scores": [
-            80,
-            146,
-            264,
-            192,
-            18,
-            74,
-            18,
-            12,
-            166,
-            12
-          ],
-          "recent_avg": 98.2,
-          "recent_sr": 159.9,
-          "total_runs": 2116,
-          "total_sixes": 108,
-          "total_fours": 194,
-          "matches": 37
-        },
-        {
-          "player": "RR Pant",
-          "recent_scores": [
-            23,
-            128,
-            63,
-            105,
-            20,
-            29,
-            54,
-            83,
-            90,
-            252
-          ],
-          "recent_avg": 84.7,
-          "recent_sr": 77.2,
-          "total_runs": 3795,
-          "total_sixes": 107,
-          "total_fours": 402,
-          "matches": 53
-        },
-        {
-          "player": "BB McCullum",
-          "recent_scores": [
-            170,
-            10,
-            36,
-            92,
-            24,
-            27,
-            86,
-            96,
-            42,
-            22
-          ],
-          "recent_avg": 60.5,
-          "recent_sr": 89.0,
-          "total_runs": 5778,
-          "total_sixes": 101,
-          "total_fours": 698,
-          "matches": 89
-        },
-        {
-          "player": "TG Southee",
-          "recent_scores": [
-            25,
-            8,
-            27,
-            5,
-            65,
-            12,
-            5,
-            26,
-            8,
-            5
-          ],
-          "recent_avg": 18.6,
-          "recent_sr": 78.8,
-          "total_runs": 2245,
-          "total_sixes": 98,
-          "total_fours": 216,
-          "matches": 98
-        },
-        {
-          "player": "JJ Peirson",
-          "recent_scores": [
-            2,
-            16,
-            20,
-            28,
-            26,
-            26,
-            22,
-            100,
-            48,
-            2
-          ],
-          "recent_avg": 29.0,
-          "recent_sr": 123.9,
-          "total_runs": 3828,
-          "total_sixes": 96,
-          "total_fours": 324,
-          "matches": 111
-        },
-        {
-          "player": "P Simran Singh",
-          "recent_scores": [
-            69,
-            2,
-            57,
-            18,
-            3,
-            15,
-            59,
-            76,
-            0,
-            80
-          ],
-          "recent_avg": 37.9,
-          "recent_sr": 165.5,
-          "total_runs": 1865,
-          "total_sixes": 94,
-          "total_fours": 196,
-          "matches": 65
-        },
-        {
-          "player": "K Kadowaki-Fleming",
-          "recent_scores": [
-            12,
-            8,
-            45,
-            37,
-            6,
-            12,
-            11,
-            6,
-            34,
-            1
-          ],
-          "recent_avg": 17.2,
-          "recent_sr": 93.5,
-          "total_runs": 1799,
-          "total_sixes": 90,
-          "total_fours": 136,
-          "matches": 52
-        },
-        {
-          "player": "PBB Rajapaksa",
-          "recent_scores": [
-            6,
-            14,
-            2,
-            2,
-            16,
-            0,
-            122,
-            4,
-            164,
-            16
-          ],
-          "recent_avg": 34.6,
-          "recent_sr": 154.5,
-          "total_runs": 1782,
-          "total_sixes": 90,
-          "total_fours": 158,
-          "matches": 50
-        },
-        {
-          "player": "AD Mathews",
-          "recent_scores": [
-            47,
-            77,
-            48,
-            76,
-            26,
-            88,
-            86,
-            35,
-            58,
-            65
-          ],
-          "recent_avg": 60.6,
-          "recent_sr": 45.4,
-          "total_runs": 8073,
-          "total_sixes": 88,
-          "total_fours": 821,
-          "matches": 116
+          "player": "CH Gayle",
+          "total_runs": 4997,
+          "total_sixes": 359,
+          "total_fours": 408,
+          "matches": 141
         },
         {
           "player": "RG Sharma",
-          "recent_scores": [
-            12,
-            10,
-            9,
-            29,
-            8,
-            54,
-            31,
-            11,
-            103,
-            57
-          ],
-          "recent_avg": 32.4,
-          "recent_sr": 60.1,
-          "total_runs": 4301,
-          "total_sixes": 88,
-          "total_fours": 473,
-          "matches": 66
+          "total_runs": 7331,
+          "total_sixes": 324,
+          "total_fours": 661,
+          "matches": 275
+        },
+        {
+          "player": "V Kohli",
+          "total_runs": 9346,
+          "total_sixes": 317,
+          "total_fours": 847,
+          "matches": 275
+        },
+        {
+          "player": "MS Dhoni",
+          "total_runs": 5439,
+          "total_sixes": 264,
+          "total_fours": 375,
+          "matches": 241
+        },
+        {
+          "player": "AB de Villiers",
+          "total_runs": 5181,
+          "total_sixes": 253,
+          "total_fours": 414,
+          "matches": 170
+        },
+        {
+          "player": "SV Samson",
+          "total_runs": 5181,
+          "total_sixes": 243,
+          "total_fours": 432,
+          "matches": 185
+        },
+        {
+          "player": "KL Rahul",
+          "total_runs": 5828,
+          "total_sixes": 239,
+          "total_fours": 509,
+          "matches": 149
+        },
+        {
+          "player": "DA Warner",
+          "total_runs": 6567,
+          "total_sixes": 236,
+          "total_fours": 663,
+          "matches": 184
+        },
+        {
+          "player": "KA Pollard",
+          "total_runs": 3437,
+          "total_sixes": 224,
+          "total_fours": 221,
+          "matches": 168
+        },
+        {
+          "player": "AD Russell",
+          "total_runs": 2655,
+          "total_sixes": 223,
+          "total_fours": 187,
+          "matches": 114
+        },
+        {
+          "player": "JC Buttler",
+          "total_runs": 4647,
+          "total_sixes": 211,
+          "total_fours": 459,
+          "matches": 136
+        },
+        {
+          "player": "SK Raina",
+          "total_runs": 5536,
+          "total_sixes": 204,
+          "total_fours": 506,
+          "matches": 200
+        },
+        {
+          "player": "SR Watson",
+          "total_runs": 3880,
+          "total_sixes": 190,
+          "total_fours": 377,
+          "matches": 141
+        },
+        {
+          "player": "N Pooran",
+          "total_runs": 2527,
+          "total_sixes": 186,
+          "total_fours": 169,
+          "matches": 100
+        },
+        {
+          "player": "RV Uthappa",
+          "total_runs": 4954,
+          "total_sixes": 182,
+          "total_fours": 481,
+          "matches": 197
+        },
+        {
+          "player": "SS Iyer",
+          "total_runs": 4233,
+          "total_sixes": 182,
+          "total_fours": 354,
+          "matches": 144
+        },
+        {
+          "player": "RR Pant",
+          "total_runs": 3879,
+          "total_sixes": 181,
+          "total_fours": 351,
+          "matches": 136
+        },
+        {
+          "player": "SA Yadav",
+          "total_runs": 4581,
+          "total_sixes": 178,
+          "total_fours": 482,
+          "matches": 164
+        },
+        {
+          "player": "F du Plessis",
+          "total_runs": 4773,
+          "total_sixes": 174,
+          "total_fours": 440,
+          "matches": 147
+        },
+        {
+          "player": "AT Rayudu",
+          "total_runs": 4348,
+          "total_sixes": 173,
+          "total_fours": 359,
+          "matches": 185
         }
       ],
       "best_economy": [
         {
-          "player": "SV Collyer",
-          "wickets_last5": [
-            1
-          ],
-          "recent_economy": 0.58,
-          "recent_wickets_per_match": 1.0,
-          "total_wickets": 1,
-          "balls": 229,
-          "matches": 1
-        },
-        {
-          "player": "NKD Murtiari",
-          "wickets_last5": [
-            2,
-            1,
-            1,
-            1,
-            2
-          ],
-          "recent_economy": 0.65,
-          "recent_wickets_per_match": 1.4,
-          "total_wickets": 7,
-          "balls": 101,
-          "matches": 5
-        },
-        {
-          "player": "Hilva Noor",
-          "wickets_last5": [
-            1,
-            3,
-            0,
-            1,
-            2
-          ],
-          "recent_economy": 0.66,
-          "recent_wickets_per_match": 1.4,
-          "total_wickets": 7,
-          "balls": 64,
-          "matches": 5
-        },
-        {
-          "player": "TA McGregor",
-          "wickets_last5": [
-            0
-          ],
-          "recent_economy": 0.75,
-          "recent_wickets_per_match": 0.0,
-          "total_wickets": 0,
-          "balls": 72,
-          "matches": 1
-        },
-        {
-          "player": "YP Molina",
-          "wickets_last5": [
-            4,
-            2,
-            5,
-            1,
-            2
-          ],
-          "recent_economy": 0.93,
-          "recent_wickets_per_match": 2.8,
-          "total_wickets": 18,
-          "balls": 190,
-          "matches": 7
-        },
-        {
-          "player": "NKDP Putri",
-          "wickets_last5": [
-            2,
-            0,
-            1,
-            1
-          ],
-          "recent_economy": 0.95,
-          "recent_wickets_per_match": 1.0,
-          "total_wickets": 4,
-          "balls": 82,
-          "matches": 4
-        },
-        {
-          "player": "SRE Lara",
-          "wickets_last5": [
-            0,
-            1
-          ],
-          "recent_economy": 0.98,
-          "recent_wickets_per_match": 0.5,
-          "total_wickets": 1,
-          "balls": 61,
-          "matches": 2
-        },
-        {
-          "player": "KM Beams",
-          "wickets_last5": [
-            0
-          ],
-          "recent_economy": 1.09,
-          "recent_wickets_per_match": 0.0,
-          "total_wickets": 0,
-          "balls": 66,
-          "matches": 1
-        },
-        {
-          "player": "SI Bara",
-          "wickets_last5": [
-            0,
-            1,
-            1,
-            4,
-            3
-          ],
-          "recent_economy": 1.09,
-          "recent_wickets_per_match": 1.8,
-          "total_wickets": 11,
-          "balls": 149,
-          "matches": 6
-        },
-        {
-          "player": "RJ Quiney",
-          "wickets_last5": [
-            0,
-            0
-          ],
-          "recent_economy": 1.11,
-          "recent_wickets_per_match": 0.0,
-          "total_wickets": 0,
-          "balls": 151,
-          "matches": 2
-        },
-        {
-          "player": "CJ Connor",
-          "wickets_last5": [
-            2,
-            0
-          ],
-          "recent_economy": 1.14,
-          "recent_wickets_per_match": 1.0,
-          "total_wickets": 2,
-          "balls": 342,
-          "matches": 2
-        },
-        {
-          "player": "E Bisht",
-          "wickets_last5": [
-            3
-          ],
-          "recent_economy": 1.16,
-          "recent_wickets_per_match": 3.0,
+          "player": "SM Harwood",
           "total_wickets": 3,
-          "balls": 228,
-          "matches": 1
+          "balls": 67,
+          "runs": 61,
+          "matches": 3,
+          "economy": 5.46
         },
         {
-          "player": "RM Farrell",
-          "wickets_last5": [
-            7,
-            3
-          ],
-          "recent_economy": 1.26,
-          "recent_wickets_per_match": 5.0,
-          "total_wickets": 10,
-          "balls": 427,
-          "matches": 2
+          "player": "Sohail Tanvir",
+          "total_wickets": 22,
+          "balls": 265,
+          "runs": 246,
+          "matches": 11,
+          "economy": 5.57
         },
         {
-          "player": "D Koralalage",
-          "wickets_last5": [
-            0,
-            1,
-            4,
-            2,
-            1
-          ],
-          "recent_economy": 1.3,
-          "recent_wickets_per_match": 1.6,
-          "total_wickets": 33,
-          "balls": 468,
-          "matches": 19
-        },
-        {
-          "player": "APC Kilowan",
-          "wickets_last5": [
-            1,
-            4,
-            2,
-            1
-          ],
-          "recent_economy": 1.35,
-          "recent_wickets_per_match": 2.0,
-          "total_wickets": 8,
-          "balls": 209,
-          "matches": 4
-        },
-        {
-          "player": "SA Fritz",
-          "wickets_last5": [
-            4,
-            1,
-            0
-          ],
-          "recent_economy": 1.39,
-          "recent_wickets_per_match": 1.67,
+          "player": "FH Edwards",
           "total_wickets": 5,
-          "balls": 125,
-          "matches": 3
+          "balls": 150,
+          "runs": 144,
+          "matches": 6,
+          "economy": 5.76
         },
         {
-          "player": "N David",
-          "wickets_last5": [
-            3,
-            2
-          ],
-          "recent_economy": 1.41,
-          "recent_wickets_per_match": 2.5,
-          "total_wickets": 5,
-          "balls": 98,
-          "matches": 2
-        },
-        {
-          "player": "EFB Estrada",
-          "wickets_last5": [
-            0,
-            1,
-            3,
-            1,
-            0
-          ],
-          "recent_economy": 1.42,
-          "recent_wickets_per_match": 1.0,
-          "total_wickets": 5,
-          "balls": 127,
-          "matches": 5
-        },
-        {
-          "player": "SJ Coyte",
-          "wickets_last5": [
-            4,
-            1,
-            1
-          ],
-          "recent_economy": 1.49,
-          "recent_wickets_per_match": 2.0,
-          "total_wickets": 6,
-          "balls": 523,
-          "matches": 3
-        },
-        {
-          "player": "KM Leng",
-          "wickets_last5": [
-            2
-          ],
-          "recent_economy": 1.51,
-          "recent_wickets_per_match": 2.0,
+          "player": "Mohammad Hafeez",
           "total_wickets": 2,
-          "balls": 123,
-          "matches": 1
+          "balls": 63,
+          "runs": 61,
+          "matches": 4,
+          "economy": 5.81
+        },
+        {
+          "player": "MJ Clarke",
+          "total_wickets": 2,
+          "balls": 66,
+          "runs": 67,
+          "matches": 5,
+          "economy": 6.09
+        },
+        {
+          "player": "JW Hastings",
+          "total_wickets": 3,
+          "balls": 61,
+          "runs": 63,
+          "matches": 3,
+          "economy": 6.2
+        },
+        {
+          "player": "A Chandila",
+          "total_wickets": 11,
+          "balls": 234,
+          "runs": 242,
+          "matches": 12,
+          "economy": 6.21
+        },
+        {
+          "player": "M Muralitharan",
+          "total_wickets": 64,
+          "balls": 1581,
+          "runs": 1642,
+          "matches": 66,
+          "economy": 6.23
+        },
+        {
+          "player": "SW Tait",
+          "total_wickets": 23,
+          "balls": 534,
+          "runs": 557,
+          "matches": 21,
+          "economy": 6.26
+        },
+        {
+          "player": "A Kumble",
+          "total_wickets": 45,
+          "balls": 983,
+          "runs": 1027,
+          "matches": 42,
+          "economy": 6.27
+        },
+        {
+          "player": "T Thushara",
+          "total_wickets": 8,
+          "balls": 144,
+          "runs": 152,
+          "matches": 6,
+          "economy": 6.33
+        },
+        {
+          "player": "DW Steyn",
+          "total_wickets": 97,
+          "balls": 2282,
+          "runs": 2406,
+          "matches": 95,
+          "economy": 6.33
+        },
+        {
+          "player": "SR Dubey",
+          "total_wickets": 5,
+          "balls": 87,
+          "runs": 92,
+          "matches": 4,
+          "economy": 6.34
+        },
+        {
+          "player": "SMSM Senanayake",
+          "total_wickets": 9,
+          "balls": 195,
+          "runs": 206,
+          "matches": 8,
+          "economy": 6.34
+        },
+        {
+          "player": "RN ten Doeschate",
+          "total_wickets": 2,
+          "balls": 83,
+          "runs": 88,
+          "matches": 10,
+          "economy": 6.36
+        },
+        {
+          "player": "SM Pollock",
+          "total_wickets": 11,
+          "balls": 280,
+          "runs": 297,
+          "matches": 13,
+          "economy": 6.36
+        },
+        {
+          "player": "DP Nannes",
+          "total_wickets": 28,
+          "balls": 689,
+          "runs": 734,
+          "matches": 29,
+          "economy": 6.39
+        },
+        {
+          "player": "RE van der Merwe",
+          "total_wickets": 21,
+          "balls": 455,
+          "runs": 486,
+          "matches": 21,
+          "economy": 6.41
+        },
+        {
+          "player": "GD McGrath",
+          "total_wickets": 12,
+          "balls": 329,
+          "runs": 352,
+          "matches": 14,
+          "economy": 6.42
+        },
+        {
+          "player": "SL Malinga",
+          "total_wickets": 170,
+          "balls": 2974,
+          "runs": 3194,
+          "matches": 122,
+          "economy": 6.44
         }
       ]
     },

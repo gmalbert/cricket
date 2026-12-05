@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T01:01:53.976191+00:00",
-  "source_run_id": "c075e20c-0141-4156-99ef-3e5300997d09",
+  "generated_at": "2026-12-05T15:25:32.090844+00:00",
+  "source_run_id": "e3987a47-c7f0-4ba1-b33f-dedc80c73857",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
   "data": {
     "records": [],
     "status": "source_unavailable",
-    "checked_at": "2026-12-05T01:01:52.317990+00:00",
+    "checked_at": "2026-12-05T15:25:29.832752+00:00",
     "source": "ESPNcricinfo",
     "error": "403 Client Error: Forbidden for url: https://www.espncricinfo.com/cricket-match/live-cricket-scores"
   }
