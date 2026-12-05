@@ -16,9 +16,7 @@ from pipeline.prediction_ledger import append_predictions
 from pipeline.run_pipeline import build_player_props_output, build_value_bets, step_matchup_edge, step_weather
 from pipeline.run_models import _fallback_match_winner, _fallback_totals, predict_player_props
 from pipeline.team_elo import build_team_elo
-from utils.captain_selector import select_optimal_captain
 from utils.dew_factor import compute_dew_factor
-from utils.fantasy_optimizer import optimize_dream11_lineup
 from utils.toss_analysis import compute_toss_advantage
 from utils.venue_batting_position import build_batting_position_venue_matrix
 from utils.redaction import redact_sensitive
@@ -140,18 +138,6 @@ def test_team_elo_is_chronological_and_format_aware():
     elo = build_team_elo(frame)
     assert list(elo["match_id"]) == ["1", "2"]
     assert elo.iloc[0]["home_elo_post"] > elo.iloc[0]["home_elo_pre"]
-
-
-def test_fantasy_and_captain_optimizers_respect_constraints():
-    players = pd.DataFrame([
-        {"player": f"P{i}", "role": role, "credits": 8, "proj_pts": 100 - i, "team": "A" if i % 2 else "B"}
-        for i, role in enumerate(["WK", "BAT", "BAT", "BAT", "AR", "AR", "BOWL", "BOWL", "BOWL", "BAT", "BOWL", "WK"])
-    ])
-    lineup = optimize_dream11_lineup(players)
-    assert len(lineup) == 11
-    assert lineup["credits"].sum() <= 100
-    pairs = select_optimal_captain(lineup, n_lineups=2)
-    assert pairs and pairs[0]["captain"] != pairs[0]["vc"]
 
 
 def test_venue_position_is_based_on_batter_entry_not_delivery_count():

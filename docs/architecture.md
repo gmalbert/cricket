@@ -1,7 +1,7 @@
 # Wicket Oracle — Architecture
 
 ## Overview
-IPL T20 cricket betting analytics. A nightly GitHub Actions pipeline fetches live data, runs ML models, and writes results to `cache/*.json`. `pipeline/export_site_data.py` materialises the caches into `web/public/data/*.json`, and a **pure static React site** (Cloudflare Pages) renders 16 pages client-side. In production nothing is ever mocked: missing caches render explicit empty states.
+IPL T20 cricket betting analytics. A nightly GitHub Actions pipeline fetches live data, runs ML models, and writes results to `cache/*.json`. `pipeline/export_site_data.py` materialises the caches into `web/public/data/*.json`, and a **pure static React site** (Cloudflare Pages) renders 15 pages client-side. In production nothing is ever mocked: missing caches render explicit empty states.
 
 ## Data Flow
 ```
@@ -26,7 +26,7 @@ pipeline/fetch_fixtures.py   pipeline/fetch_cricsheet.py  fetch_odds.py  fetch_w
                       web/public/data/*.json (committed)
                                     ↓
                 web/ static React build (Cloudflare Pages)
-                  src/pages/*.tsx (16 pages, client-side)
+                  src/pages/*.tsx (15 pages, client-side)
 ```
 
 ## Architecture Rule: Cache-First

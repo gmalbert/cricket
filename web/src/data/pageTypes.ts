@@ -8,7 +8,6 @@ export type {
   CalibrationBin,
   CompetitionStatusRow,
   DataCoverage,
-  FantasyPlayer,
   FormRow,
   LedgerRow,
   Leaderboards,

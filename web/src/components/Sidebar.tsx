@@ -46,7 +46,6 @@ export const NAV_SECTIONS: NavSection[] = [
       { to: "/matchup-explorer", title: "Matchup Explorer" },
       { to: "/advanced-intelligence", title: "Advanced Intelligence" },
       { to: "/leaderboards", title: "Leaderboards" },
-      { to: "/fantasy-lab", title: "Fantasy Lab" },
       { to: "/statistics", title: "Statistics", icon: "📋" },
       { to: "/rivalry-analyzer", title: "Rivalry Analyzer", icon: "⚔️" },
     ],

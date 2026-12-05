@@ -4,7 +4,7 @@
 
 ## What This App Does
 
-IPL T20 cricket betting analytics. A nightly GitHub Actions pipeline fetches live data, runs XGBoost and LightGBM models, and writes results to `cache/*.json`. `pipeline/export_site_data.py` materialises those caches into `web/public/data/*.json`, and a **pure static React site** (hosted on Cloudflare Pages) renders 16 research pages from that JSON. In production the site never shows mock data — missing caches render explicit empty states.
+IPL T20 cricket betting analytics. A nightly GitHub Actions pipeline fetches live data, runs XGBoost and LightGBM models, and writes results to `cache/*.json`. `pipeline/export_site_data.py` materialises those caches into `web/public/data/*.json`, and a **pure static React site** (hosted on Cloudflare Pages) renders 15 research pages from that JSON. In production the site never shows mock data — missing caches render explicit empty states.
 
 ## Quick Start
 

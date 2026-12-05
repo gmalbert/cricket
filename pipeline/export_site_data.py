@@ -62,7 +62,6 @@ VERBATIM_EXPORTS = (
     "rivalries",
     "shot_locations",
     "match_previews",
-    "fantasy_players",
     "live_win_probability",
     "live_scoreboard",
     "data_coverage",

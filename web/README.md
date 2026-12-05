@@ -76,7 +76,6 @@ Optional: set build watch paths to `web/**` so Python-only pushes skip site rebu
 | `/matchup-explorer` | `pages_app/matchup_explorer.py` (shrinkage edge ported to TS) |
 | `/advanced-intelligence` | `pages_app/advanced_analytics.py` |
 | `/leaderboards` | `pages_app/leaderboards.py` |
-| `/fantasy-lab` | `pages_app/fantasy_lab.py` (optimizer + captain selector ported to TS) |
 | `/statistics` | `pages_app/statistics.py` (profiles exported nightly) |
 | `/rivalry-analyzer` | `pages_app/rivalry_analyzer.py` |
 | `/performance` | `pages_app/model_performance.py` |

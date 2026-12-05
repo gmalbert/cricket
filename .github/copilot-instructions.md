@@ -2,7 +2,7 @@
 
 ## What this project is
 
-IPL T20 cricket betting analytics. A nightly GitHub Actions pipeline fetches live data, runs ML models, and writes results to `cache/*.json`. `pipeline/export_site_data.py` materialises those caches into `web/public/data/*.json`, and a **pure static React site** (`web/`, hosted on Cloudflare Pages) renders 16 pages client-side. In production nothing is ever mocked: missing caches render explicit empty states.
+IPL T20 cricket betting analytics. A nightly GitHub Actions pipeline fetches live data, runs ML models, and writes results to `cache/*.json`. `pipeline/export_site_data.py` materialises those caches into `web/public/data/*.json`, and a **pure static React site** (`web/`, hosted on Cloudflare Pages) renders 15 pages client-side. In production nothing is ever mocked: missing caches render explicit empty states.
 
 ## Key architecture rules
 
@@ -10,7 +10,7 @@ IPL T20 cricket betting analytics. A nightly GitHub Actions pipeline fetches liv
 - **No mock data in production.** The export preserves nulls when caches are missing; pages render empty states.
 - **Pipeline writes cache; the export reads cache; the site only reads the export.** Nothing in `web/` writes to disk.
 - **One file per page.** Each `web/src/pages/*.tsx` component mirrors one page; shared Streamlit-style primitives live in `web/src/components/ui.tsx`.
-- **Request-time Python logic belongs in the export.** If a value needs Python (profile shaping, health fallbacks, seeded research tables), compute it in `pipeline/export_site_data.py` — do not hand-port it approximately into JS unless it must be interactive (see `web/src/data/frontierModels.ts`, `matchup edge`, `fantasy optimizer` ports).
+- **Request-time Python logic belongs in the export.** If a value needs Python (profile shaping, health fallbacks, seeded research tables), compute it in `pipeline/export_site_data.py` — do not hand-port it approximately into JS unless it must be interactive (see `web/src/data/frontierModels.ts` and the matchup-edge port).
 
 ## Project layout
 

@@ -289,19 +289,6 @@ export interface BowlerProfile {
   team?: string;
 }
 
-export interface FantasyPlayer {
-  player?: string;
-  name?: string;
-  role?: string;
-  credits?: number;
-  proj_pts?: number;
-  team?: string;
-  lineup_confirmed?: boolean;
-  captain_floor?: number;
-  captain_ceiling?: number;
-  [key: string]: unknown;
-}
-
 export interface LiveWinRow {
   innings?: number;
   over?: number;

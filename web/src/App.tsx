@@ -12,7 +12,6 @@ import { ModelHealthPage } from "./pages/ModelHealthPage";
 import { MatchupExplorerPage } from "./pages/MatchupExplorerPage";
 import { AdvancedAnalyticsPage } from "./pages/AdvancedAnalyticsPage";
 import { LeaderboardsPage } from "./pages/LeaderboardsPage";
-import { FantasyLabPage } from "./pages/FantasyLabPage";
 import { StatisticsPage } from "./pages/StatisticsPage";
 import { RivalryAnalyzerPage } from "./pages/RivalryAnalyzerPage";
 import { ModelPerformancePage } from "./pages/ModelPerformancePage";
@@ -41,7 +40,6 @@ export default function App() {
               <Route path="/matchup-explorer" element={<MatchupExplorerPage />} />
               <Route path="/advanced-intelligence" element={<AdvancedAnalyticsPage />} />
               <Route path="/leaderboards" element={<LeaderboardsPage />} />
-              <Route path="/fantasy-lab" element={<FantasyLabPage />} />
               <Route path="/statistics" element={<StatisticsPage />} />
               <Route path="/rivalry-analyzer" element={<RivalryAnalyzerPage />} />
               <Route path="/performance" element={<ModelPerformancePage />} />
