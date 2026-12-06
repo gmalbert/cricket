@@ -1,307 +1,18 @@
 {
-  "generated_at": "2026-12-05T15:25:30.613209+00:00",
-  "source_run_id": "e3987a47-c7f0-4ba1-b33f-dedc80c73857",
+  "generated_at": "2026-12-06T15:27:12.516390+00:00",
+  "source_run_id": "d2b6ea22-0751-4df6-a110-1071378e0bf3",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
   "data": {
     "schema_version": 1,
-    "generated_at": "2026-12-05T15:25:18.325288+00:00",
+    "generated_at": "2026-12-06T15:27:04.717002+00:00",
     "matches": {
-      "3da553bb-1b0a-457b-91c9-afcb41f7269f": {
+      "26c90ef7-0584-4739-bed7-9047b6084b3d": {
         "match": {
-          "match_id": "3da553bb-1b0a-457b-91c9-afcb41f7269f",
-          "team1": "Nepal A",
-          "team2": "Thailand",
-          "venue": "Gelephu International Cricket Ground, Gelephu",
-          "time": "00:00 IST",
-          "status": null,
-          "format": "T20",
-          "competition": "international_t20",
-          "competition_name": "International T20",
-          "lineup_confirmed": false,
-          "forecast_horizon": "pre_toss",
-          "toss_winner": null,
-          "toss_decision": null
-        },
-        "prediction": {
-          "team1_win_prob": 0.2397,
-          "team2_win_prob": 0.7603,
-          "predicted_total": 348,
-          "predicted_first_innings": 179,
-          "toss_scenarios": [
-            {
-              "decision": "bat",
-              "team1_probability": 0.5717,
-              "pitch_degradation": 0.08,
-              "dew_multiplier": 1.0
-            },
-            {
-              "decision": "field",
-              "team1_probability": 0.5653,
-              "pitch_degradation": 0.08,
-              "dew_multiplier": 1.0
-            }
-          ],
-          "winner_market_status": "disabled",
-          "totals_market_status": "research_only"
-        },
-        "market": {
-          "team1_implied_prob": null,
-          "team2_implied_prob": null,
-          "total_line": null
-        },
-        "venue": {},
-        "weather": {
-          "temperature": null,
-          "humidity": null,
-          "dew_flag": null,
-          "windspeed": null
-        },
-        "team_form": {
-          "team1": [],
-          "team2": [
-            {
-              "match_id": 1549212,
-              "date": "2026-08-17",
-              "innings": 2,
-              "opponent": "Papua New Guinea",
-              "result": "W",
-              "score": 126,
-              "opp_score": 122,
-              "wickets": 5,
-              "powerplay_runs": 30,
-              "death_economy": 1.75
-            },
-            {
-              "match_id": 1549211,
-              "date": "2026-08-15",
-              "innings": 1,
-              "opponent": "Papua New Guinea",
-              "result": "W",
-              "score": 191,
-              "opp_score": 151,
-              "wickets": 10,
-              "powerplay_runs": 12,
-              "death_economy": 3.0
-            },
-            {
-              "match_id": 1549210,
-              "date": "2026-08-13",
-              "innings": 1,
-              "opponent": "Papua New Guinea",
-              "result": "W",
-              "score": 237,
-              "opp_score": 116,
-              "wickets": 8,
-              "powerplay_runs": 16,
-              "death_economy": 7.0
-            },
-            {
-              "match_id": 1477023,
-              "date": "2025-04-19",
-              "innings": 1,
-              "opponent": "West Indies",
-              "result": "L",
-              "score": 166,
-              "opp_score": 168,
-              "wickets": 10,
-              "powerplay_runs": 30,
-              "death_economy": null
-            },
-            {
-              "match_id": 1477020,
-              "date": "2025-04-17",
-              "innings": 2,
-              "opponent": "Pakistan",
-              "result": "L",
-              "score": 118,
-              "opp_score": 205,
-              "wickets": 10,
-              "powerplay_runs": 16,
-              "death_economy": 2.75
-            }
-          ]
-        },
-        "key_rivalries": [],
-        "top_props": [],
-        "data_status": {
-          "fixtures": "available",
-          "h2h_odds": "unavailable",
-          "totals_odds": "unavailable",
-          "weather": "unavailable",
-          "rivalries": "unavailable",
-          "playing_xi": "unconfirmed"
-        }
-      },
-      "dc25443c-c471-4675-907a-7d2ecefa2ce5": {
-        "match": {
-          "match_id": "dc25443c-c471-4675-907a-7d2ecefa2ce5",
-          "team1": "Bahrain",
-          "team2": "Bhutan",
-          "venue": "Gelephu International Cricket Ground, Gelephu",
-          "time": "00:00 IST",
-          "status": null,
-          "format": "T20",
-          "competition": "international_t20",
-          "competition_name": "International T20",
-          "lineup_confirmed": false,
-          "forecast_horizon": "pre_toss",
-          "toss_winner": null,
-          "toss_decision": null
-        },
-        "prediction": {
-          "team1_win_prob": 0.195,
-          "team2_win_prob": 0.805,
-          "predicted_total": 284,
-          "predicted_first_innings": 147,
-          "toss_scenarios": [
-            {
-              "decision": "bat",
-              "team1_probability": 0.413033,
-              "pitch_degradation": 0.08,
-              "dew_multiplier": 1.0
-            },
-            {
-              "decision": "field",
-              "team1_probability": 0.406633,
-              "pitch_degradation": 0.08,
-              "dew_multiplier": 1.0
-            }
-          ],
-          "winner_market_status": "disabled",
-          "totals_market_status": "research_only"
-        },
-        "market": {
-          "team1_implied_prob": null,
-          "team2_implied_prob": null,
-          "total_line": null
-        },
-        "venue": {},
-        "weather": {
-          "temperature": null,
-          "humidity": null,
-          "dew_flag": null,
-          "windspeed": null
-        },
-        "team_form": {
-          "team1": [
-            {
-              "match_id": 1142221,
-              "date": "2018-04-26",
-              "innings": 1,
-              "opponent": "Qatar",
-              "result": "L",
-              "score": 112,
-              "opp_score": 115,
-              "wickets": 8,
-              "powerplay_runs": 28,
-              "death_economy": 3.25
-            },
-            {
-              "match_id": 1142219,
-              "date": "2018-04-24",
-              "innings": 2,
-              "opponent": "Kuwait",
-              "result": "L",
-              "score": 130,
-              "opp_score": 153,
-              "wickets": 10,
-              "powerplay_runs": 33,
-              "death_economy": 17.25
-            },
-            {
-              "match_id": 1142216,
-              "date": "2018-04-23",
-              "innings": 2,
-              "opponent": "United Arab Emirates",
-              "result": "L",
-              "score": 98,
-              "opp_score": 149,
-              "wickets": 8,
-              "powerplay_runs": 20,
-              "death_economy": 9.5
-            },
-            {
-              "match_id": 1142212,
-              "date": "2018-04-21",
-              "innings": 2,
-              "opponent": "Maldives",
-              "result": "W",
-              "score": 142,
-              "opp_score": 140,
-              "wickets": 4,
-              "powerplay_runs": 35,
-              "death_economy": 14.0
-            },
-            {
-              "match_id": 1142209,
-              "date": "2018-04-20",
-              "innings": 1,
-              "opponent": "Saudi Arabia",
-              "result": "L",
-              "score": 106,
-              "opp_score": 107,
-              "wickets": 10,
-              "powerplay_runs": 20,
-              "death_economy": 0.5
-            }
-          ],
-          "team2": [
-            {
-              "match_id": 1160961,
-              "date": "2018-10-10",
-              "innings": 2,
-              "opponent": "Singapore",
-              "result": "L",
-              "score": 66,
-              "opp_score": 161,
-              "wickets": 10,
-              "powerplay_runs": 31,
-              "death_economy": 6.25
-            },
-            {
-              "match_id": 1160958,
-              "date": "2018-10-09",
-              "innings": 2,
-              "opponent": "Nepal",
-              "result": "L",
-              "score": 33,
-              "opp_score": 150,
-              "wickets": 10,
-              "powerplay_runs": 8,
-              "death_economy": 12.0
-            },
-            {
-              "match_id": 1160948,
-              "date": "2018-10-04",
-              "innings": 2,
-              "opponent": "China",
-              "result": "W",
-              "score": 47,
-              "opp_score": 45,
-              "wickets": 1,
-              "powerplay_runs": 45,
-              "death_economy": null
-            }
-          ]
-        },
-        "key_rivalries": [],
-        "top_props": [],
-        "data_status": {
-          "fixtures": "available",
-          "h2h_odds": "unavailable",
-          "totals_odds": "unavailable",
-          "weather": "unavailable",
-          "rivalries": "unavailable",
-          "playing_xi": "unconfirmed"
-        }
-      },
-      "576a2223-eb50-4583-b7db-3719bc38c7b5": {
-        "match": {
-          "match_id": "576a2223-eb50-4583-b7db-3719bc38c7b5",
-          "team1": "Kuwait",
-          "team2": "Canada",
+          "match_id": "26c90ef7-0584-4739-bed7-9047b6084b3d",
+          "team1": "Italy",
+          "team2": "Namibia",
           "venue": "Mulpani Cricket Ground, Kathmandu",
           "time": "00:00 IST",
           "status": null,
@@ -314,20 +25,20 @@
           "toss_decision": null
         },
         "prediction": {
-          "team1_win_prob": 0.2322,
-          "team2_win_prob": 0.7678,
-          "predicted_total": 364,
-          "predicted_first_innings": 187,
+          "team1_win_prob": 0.2879,
+          "team2_win_prob": 0.7121,
+          "predicted_total": 396,
+          "predicted_first_innings": 203,
           "toss_scenarios": [
             {
               "decision": "bat",
-              "team1_probability": 0.6402,
+              "team1_probability": 0.7032,
               "pitch_degradation": 0.08,
               "dew_multiplier": 1.0
             },
             {
               "decision": "field",
-              "team1_probability": 0.6338,
+              "team1_probability": 0.6968,
               "pitch_degradation": 0.08,
               "dew_multiplier": 1.0
             }
@@ -350,126 +61,78 @@
         "team_form": {
           "team1": [
             {
-              "match_id": 1142223,
-              "date": "2018-04-27",
-              "innings": 1,
-              "opponent": "Saudi Arabia",
-              "result": "W",
-              "score": 104,
-              "opp_score": 99,
-              "wickets": 10,
-              "powerplay_runs": 18,
-              "death_economy": 5.0
-            },
-            {
-              "match_id": 1142220,
-              "date": "2018-04-26",
+              "match_id": 1561100,
+              "date": "2026-12-04",
               "innings": 2,
-              "opponent": "United Arab Emirates",
-              "result": "L",
-              "score": 115,
-              "opp_score": 201,
-              "wickets": 8,
-              "powerplay_runs": 41,
-              "death_economy": 13.75
-            },
-            {
-              "match_id": 1142219,
-              "date": "2018-04-24",
-              "innings": 1,
-              "opponent": "Bahrain",
+              "opponent": "Nepal",
               "result": "W",
-              "score": 153,
-              "opp_score": 130,
-              "wickets": 6,
-              "powerplay_runs": 31,
-              "death_economy": 8.75
-            },
-            {
-              "match_id": 1142215,
-              "date": "2018-04-23",
-              "innings": 1,
-              "opponent": "Saudi Arabia",
-              "result": "L",
-              "score": 92,
-              "opp_score": 96,
-              "wickets": 10,
-              "powerplay_runs": 12,
-              "death_economy": null
-            },
-            {
-              "match_id": 1142211,
-              "date": "2018-04-21",
-              "innings": 2,
-              "opponent": "Qatar",
-              "result": "L",
-              "score": 141,
-              "opp_score": 167,
-              "wickets": 9,
-              "powerplay_runs": 43,
-              "death_economy": 12.75
+              "score": 158,
+              "opp_score": 157,
+              "wickets": 3,
+              "powerplay_runs": 37,
+              "death_economy": 3.0
             }
           ],
           "team2": [
             {
-              "match_id": 1554419,
-              "date": "2026-10-17",
+              "match_id": 1561101,
+              "date": "2026-12-04",
               "innings": 1,
-              "opponent": "Nepal",
+              "opponent": "Uganda",
               "result": "W",
-              "score": 256,
-              "opp_score": 232,
-              "wickets": 10,
-              "powerplay_runs": 24,
-              "death_economy": 4.75
+              "score": 262,
+              "opp_score": 154,
+              "wickets": 8,
+              "powerplay_runs": 17,
+              "death_economy": 5.75
             },
             {
-              "match_id": 1554418,
-              "date": "2026-10-15",
+              "match_id": 1558235,
+              "date": "2026-11-01",
+              "innings": 2,
+              "opponent": "Ireland",
+              "result": "W",
+              "score": 131,
+              "opp_score": 129,
+              "wickets": 5,
+              "powerplay_runs": 36,
+              "death_economy": 8.25
+            },
+            {
+              "match_id": 1558234,
+              "date": "2026-10-30",
+              "innings": 2,
+              "opponent": "Ireland",
+              "result": "L",
+              "score": 168,
+              "opp_score": 298,
+              "wickets": 10,
+              "powerplay_runs": 15,
+              "death_economy": 10.25
+            },
+            {
+              "match_id": 1558233,
+              "date": "2026-10-27",
               "innings": 1,
-              "opponent": "Oman",
+              "opponent": "Ireland",
               "result": "W",
-              "score": 256,
-              "opp_score": 198,
-              "wickets": 10,
-              "powerplay_runs": 30,
-              "death_economy": 3.75
+              "score": 316,
+              "opp_score": 253,
+              "wickets": 7,
+              "powerplay_runs": 28,
+              "death_economy": 9.0
             },
             {
-              "match_id": 1554416,
-              "date": "2026-10-11",
-              "innings": 2,
-              "opponent": "Nepal",
-              "result": "L",
-              "score": 211,
-              "opp_score": 235,
-              "wickets": 10,
-              "powerplay_runs": 17,
-              "death_economy": 4.5
-            },
-            {
-              "match_id": 1554415,
-              "date": "2026-10-09",
-              "innings": 2,
-              "opponent": "Oman",
-              "result": "L",
-              "score": 222,
-              "opp_score": 263,
-              "wickets": 10,
-              "powerplay_runs": 17,
-              "death_economy": 4.5
-            },
-            {
-              "match_id": 1546003,
-              "date": "2026-08-13",
-              "innings": 2,
-              "opponent": "Scotland",
-              "result": "L",
-              "score": 177,
-              "opp_score": 347,
-              "wickets": 10,
-              "powerplay_runs": 22,
-              "death_economy": 9.5
+              "match_id": 1558232,
+              "date": "2026-10-24",
+              "innings": 1,
+              "opponent": "Ireland",
+              "result": "W",
+              "score": 321,
+              "opp_score": 290,
+              "wickets": 6,
+              "powerplay_runs": 23,
+              "death_economy": 5.5
             }
           ]
         },
@@ -484,11 +147,11 @@
           "playing_xi": "unconfirmed"
         }
       },
-      "c395d6d0-e219-491b-b168-9692b883829f": {
+      "0f28e951-2b1c-4900-aadd-dab6b9fa1ec2": {
         "match": {
-          "match_id": "c395d6d0-e219-491b-b168-9692b883829f",
-          "team1": "United Arab Emirates",
-          "team2": "Jersey",
+          "match_id": "0f28e951-2b1c-4900-aadd-dab6b9fa1ec2",
+          "team1": "Nepal",
+          "team2": "Uganda",
           "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
           "time": "00:00 IST",
           "status": null,
@@ -501,20 +164,20 @@
           "toss_decision": null
         },
         "prediction": {
-          "team1_win_prob": 0.2029,
-          "team2_win_prob": 0.7971,
-          "predicted_total": 406,
-          "predicted_first_innings": 208,
+          "team1_win_prob": 0.3228,
+          "team2_win_prob": 0.6772,
+          "predicted_total": 364,
+          "predicted_first_innings": 187,
           "toss_scenarios": [
             {
               "decision": "bat",
-              "team1_probability": 0.6007,
+              "team1_probability": 0.7032,
               "pitch_degradation": 0.08,
               "dew_multiplier": 1.0
             },
             {
               "decision": "field",
-              "team1_probability": 0.5943,
+              "team1_probability": 0.6968,
               "pitch_degradation": 0.08,
               "dew_multiplier": 1.0
             }
@@ -540,114 +203,78 @@
         "team_form": {
           "team1": [
             {
+              "match_id": 1561100,
+              "date": "2026-12-04",
+              "innings": 1,
+              "opponent": "Italy",
+              "result": "L",
+              "score": 157,
+              "opp_score": 158,
+              "wickets": 10,
+              "powerplay_runs": 19,
+              "death_economy": 4.0
+            },
+            {
               "match_id": 1562348,
               "date": "2026-11-22",
+              "innings": 2,
+              "opponent": "United Arab Emirates",
+              "result": "W",
+              "score": 123,
+              "opp_score": 121,
+              "wickets": 4,
+              "powerplay_runs": 36,
+              "death_economy": 2.5
+            },
+            {
+              "match_id": 1554420,
+              "date": "2026-10-19",
               "innings": 1,
-              "opponent": "Nepal",
-              "result": "L",
-              "score": 121,
-              "opp_score": 123,
+              "opponent": "Oman",
+              "result": "W",
+              "score": 280,
+              "opp_score": 270,
               "wickets": 10,
-              "powerplay_runs": 25,
-              "death_economy": 6.25
+              "powerplay_runs": 20,
+              "death_economy": 5.5
             },
             {
-              "match_id": 1559568,
-              "date": "2026-11-04",
-              "innings": 1,
-              "opponent": "Oman",
-              "result": "W",
-              "score": 226,
-              "opp_score": 184,
-              "wickets": 8,
-              "powerplay_runs": 33,
-              "death_economy": 3.25
-            },
-            {
-              "match_id": 1559566,
-              "date": "2026-10-31",
+              "match_id": 1554419,
+              "date": "2026-10-17",
               "innings": 2,
-              "opponent": "Netherlands",
-              "result": "W",
-              "score": 266,
-              "opp_score": 263,
-              "wickets": 5,
-              "powerplay_runs": 41,
-              "death_economy": 3.0
-            },
-            {
-              "match_id": 1559565,
-              "date": "2026-10-29",
-              "innings": 2,
-              "opponent": "Oman",
-              "result": "W",
-              "score": 199,
-              "opp_score": 196,
-              "wickets": 6,
-              "powerplay_runs": 22,
-              "death_economy": 8.0
-            },
-            {
-              "match_id": 1559563,
-              "date": "2026-10-25",
-              "innings": 1,
-              "opponent": "Netherlands",
+              "opponent": "Canada",
               "result": "L",
-              "score": 244,
-              "opp_score": 245,
+              "score": 232,
+              "opp_score": 256,
+              "wickets": 10,
+              "powerplay_runs": 34,
+              "death_economy": 5.5
+            },
+            {
+              "match_id": 1554417,
+              "date": "2026-10-13",
+              "innings": 1,
+              "opponent": "Oman",
+              "result": "W",
+              "score": 263,
+              "opp_score": 150,
               "wickets": 8,
-              "powerplay_runs": 30,
-              "death_economy": 7.0
+              "powerplay_runs": 17,
+              "death_economy": 5.0
             }
           ],
           "team2": [
             {
-              "match_id": 1365105,
-              "date": "2023-04-05",
+              "match_id": 1561101,
+              "date": "2026-12-04",
               "innings": 2,
-              "opponent": "United Arab Emirates",
-              "result": "L",
-              "score": 218,
-              "opp_score": 284,
-              "wickets": 10,
-              "powerplay_runs": 20,
-              "death_economy": 7.25
-            },
-            {
-              "match_id": 1365104,
-              "date": "2023-04-04",
-              "innings": 2,
-              "opponent": "United States of America",
-              "result": "L",
-              "score": 206,
-              "opp_score": 231,
-              "wickets": 10,
-              "powerplay_runs": 13,
-              "death_economy": 5.5
-            },
-            {
-              "match_id": 1365100,
-              "date": "2023-04-01",
-              "innings": 1,
-              "opponent": "Papua New Guinea",
-              "result": "W",
-              "score": 291,
-              "opp_score": 280,
-              "wickets": 4,
-              "powerplay_runs": 33,
-              "death_economy": 4.25
-            },
-            {
-              "match_id": 1365097,
-              "date": "2023-03-30",
-              "innings": 1,
               "opponent": "Namibia",
               "result": "L",
-              "score": 213,
-              "opp_score": 216,
-              "wickets": 9,
-              "powerplay_runs": 17,
-              "death_economy": 7.5
+              "score": 154,
+              "opp_score": 262,
+              "wickets": 10,
+              "powerplay_runs": 12,
+              "death_economy": 4.25
             }
           ]
         },
@@ -701,8 +328,8 @@
           "totals_market_status": "research_only"
         },
         "market": {
-          "team1_implied_prob": 0.8541,
-          "team2_implied_prob": 0.1459,
+          "team1_implied_prob": 0.8421,
+          "team2_implied_prob": 0.1579,
           "total_line": null
         },
         "venue": {},
