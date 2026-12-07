@@ -1,17 +1,27 @@
 {
-  "generated_at": "2026-12-06T15:27:13.533853+00:00",
-  "source_run_id": "d2b6ea22-0751-4df6-a110-1071378e0bf3",
+  "generated_at": "2026-12-07T18:52:13.798910+00:00",
+  "source_run_id": "b498d0eb-9abe-4be0-9632-11dcb5840a36",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
   "data": {
-    "26c90ef7-0584-4739-bed7-9047b6084b3d": {
-      "text": "Italy face Namibia at Mulpani Cricket Ground, Kathmandu in ODI conditions. The research model gives Italy a 29% chance. The toss and playing XIs remain important scenario inputs. Weather, role certainty, recent form, and batter-bowler matchups should be checked against the data-coverage badges. Winner betting is disabled and totals remain research-only until the forward-validation release gates pass.",
+    "d45e1f27-c9f6-48c5-b6dc-1d74a2f99340": {
+      "text": "Kuwait face Jersey at Tribhuvan University International Cricket Ground, Kirtipur in ODI conditions. The research model gives Kuwait a 26% chance. The toss and playing XIs remain important scenario inputs. Weather, role certainty, recent form, and batter-bowler matchups should be checked against the data-coverage badges. Winner betting is disabled and totals remain research-only until the forward-validation release gates pass.",
       "provider": "deterministic",
       "model": null
     },
-    "0f28e951-2b1c-4900-aadd-dab6b9fa1ec2": {
-      "text": "Nepal face Uganda at Tribhuvan University International Cricket Ground, Kirtipur in ODI conditions. The research model gives Nepal a 32% chance. The toss and playing XIs remain important scenario inputs. Weather, role certainty, recent form, and batter-bowler matchups should be checked against the data-coverage badges. Winner betting is disabled and totals remain research-only until the forward-validation release gates pass.",
+    "d50ffc7b-945b-4d2e-84e3-8d8d1a8fee0b": {
+      "text": "Canada face United Arab Emirates at Mulpani Cricket Ground, Kathmandu in ODI conditions. The research model gives Canada a 12% chance. The toss and playing XIs remain important scenario inputs. Weather, role certainty, recent form, and batter-bowler matchups should be checked against the data-coverage badges. Winner betting is disabled and totals remain research-only until the forward-validation release gates pass.",
+      "provider": "deterministic",
+      "model": null
+    },
+    "f4a28590-2a1f-42eb-906c-fcb965520466": {
+      "text": "Bhutan face Thailand at Gelephu International Cricket Ground, Gelephu in T20 conditions. The research model gives Bhutan a 20% chance. The toss and playing XIs remain important scenario inputs. Weather, role certainty, recent form, and batter-bowler matchups should be checked against the data-coverage badges. Winner betting is disabled and totals remain research-only until the forward-validation release gates pass.",
+      "provider": "deterministic",
+      "model": null
+    },
+    "0ab5503a-f88f-4a4d-9584-65ba4aafb875": {
+      "text": "Bahrain face Maldives at Gelephu International Cricket Ground, Gelephu in T20 conditions. The research model gives Bahrain a 25% chance. The toss and playing XIs remain important scenario inputs. Weather, role certainty, recent form, and batter-bowler matchups should be checked against the data-coverage badges. Winner betting is disabled and totals remain research-only until the forward-validation release gates pass.",
       "provider": "deterministic",
       "model": null
     },
