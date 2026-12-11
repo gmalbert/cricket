@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T22:14:34.945059+00:00",
-  "source_run_id": "fea135e7-1e31-4722-9bf0-fd4c0a79d468",
+  "generated_at": "2026-12-11T23:05:16.752598+00:00",
+  "source_run_id": "3a112650-d06f-4789-b778-e38d1282e2a5",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
@@ -269,20 +269,20 @@
         "economy": 6.74
       },
       {
-        "player": "TA Boult",
-        "total_wickets": 145,
-        "balls": 2892,
-        "runs": 3817,
-        "matches": 124,
-        "economy": 7.92
-      },
-      {
         "player": "Mohammed Shami",
         "total_wickets": 145,
         "balls": 3035,
         "runs": 4050,
         "matches": 132,
         "economy": 8.01
+      },
+      {
+        "player": "TA Boult",
+        "total_wickets": 145,
+        "balls": 2892,
+        "runs": 3817,
+        "matches": 124,
+        "economy": 7.92
       },
       {
         "player": "UT Yadav",
@@ -533,19 +533,19 @@
         "economy": 6.27
       },
       {
-        "player": "T Thushara",
-        "total_wickets": 8,
-        "balls": 144,
-        "runs": 152,
-        "matches": 6,
-        "economy": 6.33
-      },
-      {
         "player": "DW Steyn",
         "total_wickets": 97,
         "balls": 2282,
         "runs": 2406,
         "matches": 95,
+        "economy": 6.33
+      },
+      {
+        "player": "T Thushara",
+        "total_wickets": 8,
+        "balls": 144,
+        "runs": 152,
+        "matches": 6,
         "economy": 6.33
       },
       {
