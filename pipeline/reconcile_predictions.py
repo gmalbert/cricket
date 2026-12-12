@@ -92,15 +92,31 @@ def reconcile(
     """
     today = run_date or datetime.now(UTC).strftime("%Y-%m-%d")
 
-    # Build a lookup of actual results from the schedule
-    results_lookup: dict[str, dict] = {}
-    if schedule:
-        for m in schedule:
-            if m.get("played") and m.get("winner"):
-                key1 = f"{m['team1']}|{m['team2']}"
-                key2 = f"{m['team2']}|{m['team1']}"
-                results_lookup[key1] = m
-                results_lookup[key2] = m
+    # Resolve completed results by stable event ID. Team-pair joins can
+    # silently settle a prediction against a different meeting between teams.
+    candidate_results: dict[str, list[dict]] = {}
+    for match in schedule or []:
+        match_id = str(match.get("match_id") or "").strip()
+        team1, team2 = str(match.get("team1") or ""), str(match.get("team2") or "")
+        ended = match.get("matchEnded", match.get("played", False))
+        if not match_id or not ended:
+            continue
+        winner = str(match.get("winner") or "").strip()
+        if winner not in {team1, team2}:
+            status = str(match.get("status") or "").strip()
+            for team in (team1, team2):
+                if team and status.casefold().startswith(f"{team} won".casefold()):
+                    winner = team
+                    break
+        if winner in {team1, team2}:
+            candidate_results.setdefault(match_id, []).append({**match, "winner": winner})
+
+    # Duplicate event IDs are ambiguous and must remain unsettled.
+    results_lookup = {
+        match_id: matches[0]
+        for match_id, matches in candidate_results.items()
+        if len(matches) == 1
+    }
 
     # IDs already in the log — skip duplicates
     updated_log = [dict(row) for row in existing_log]
@@ -110,7 +126,7 @@ def reconcile(
             continue
         if row.get("market", "match_winner") != "match_winner":
             continue
-        result = results_lookup.get(f"{row.get('team1', '')}|{row.get('team2', '')}")
+        result = results_lookup.get(str(row.get("match_id") or "").strip())
         if not result or not result.get("winner"):
             continue
         actual_winner = result["winner"]
@@ -125,6 +141,7 @@ def reconcile(
                 "actual_winner": actual_winner,
                 "correct": model_pick == actual_winner,
                 "settled": True,
+                "settlement_status": "settled",
                 "settled_at": today,
                 "reconciled_at": today,
                 "profit": None,
@@ -137,21 +154,40 @@ def reconcile(
             row["clv"] = round(float(closing_probability) - float(captured), 6)
         n_settled += 1
 
-    logged_ids = {r.get("match_id") for r in updated_log}
+    logged_ids = {str(r.get("match_id") or "").strip() for r in updated_log if r.get("match_id")}
 
     new_records = []
-    for pred in predictions:
-        mid = pred.get("match_id", "")
-        if mid in logged_ids:
+    for pred in predictions or []:
+        mid = str(pred.get("match_id") or "").strip()
+        if not mid or mid in logged_ids:
             continue
 
         t1 = pred.get("team1", "")
         t2 = pred.get("team2", "")
 
         # Look up result
-        result = results_lookup.get(f"{t1}|{t2}")
+        result = results_lookup.get(mid)
         if not result:
-            # Match not yet played — skip
+            # Persist the forecast before the result exists so it cannot vanish
+            # when the daily upcoming-fixture cache is replaced.
+            new_records.append({
+                "match_id": mid,
+                "date": pred.get("date") or today,
+                "team1": t1,
+                "team2": t2,
+                "venue": pred.get("venue", ""),
+                "team1_win_prob": pred.get("team1_win_prob"),
+                "team2_win_prob": pred.get("team2_win_prob"),
+                "predicted_total": pred.get("predicted_total"),
+                "dk_total_line": pred.get("dk_total_line"),
+                "market": "match_winner",
+                "market_status": "disabled",
+                "settlement_status": "pending",
+                "settled": False,
+                "actual_winner": None,
+                "reconciled_at": today,
+            })
+            logged_ids.add(mid)
             continue
 
         actual_winner = result.get("winner", "")
@@ -209,6 +245,7 @@ def reconcile(
             "reconciled_at": today,
             "market": "match_winner",
             "market_status": "disabled",
+            "settlement_status": "settled",
             "settled": True,
         }
         new_records.append(record)
