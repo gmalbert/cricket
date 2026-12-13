@@ -1,23 +1,35 @@
 {
-  "generated_at": "2026-12-11T23:05:16.753735+00:00",
-  "source_run_id": "3a112650-d06f-4789-b778-e38d1282e2a5",
+  "generated_at": "2026-12-13T21:09:11.520347+00:00",
+  "source_run_id": "99a40b9e-34fa-41e3-b64d-20558bb95a3c",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
   "data": {
-    "status": "WARNING",
+    "status": "DEGRADED",
     "flags": [
-      "INSUFFICIENT_SETTLEMENTS"
+      "INSUFFICIENT_SETTLEMENTS",
+      "CALIBRATION_DEGRADED"
     ],
-    "checked_at": "2026-12-11T23:05:14.745036+00:00",
-    "matches": 4,
-    "ledger_rows": 470,
-    "settled_winners": 0,
+    "checked_at": "2026-12-13T21:09:07.970947+00:00",
+    "matches": 5,
+    "ledger_rows": 480,
+    "settled_winners": 2,
     "probability_metrics": {
-      "n": 0,
-      "brier": null,
-      "log_loss": null,
-      "calibration": {}
+      "n": 2,
+      "brier": 0.19822,
+      "log_loss": 0.589031,
+      "calibration": {
+        "reliability": 0.197847,
+        "resolution": 0.0,
+        "uncertainty": 0.0,
+        "bins": [
+          {
+            "forecast": 0.5552,
+            "observed": 1.0,
+            "n": 2
+          }
+        ]
+      }
     },
     "mean_clv": null,
     "release_gates": {
@@ -26,15 +38,97 @@
         "reasons": [
           "fewer than two forward seasons",
           "fewer than 300 settled bets",
+          "missing timestamped odds",
           "CLV is not positive",
-          "missing segment dimensions: format, competition, toss_state, forecast_horizon, innings, line_bucket, rain_dls, debutant_state, venue_context, coverage_tier"
+          "missing segment dimensions: innings, line_bucket, rain_dls, debutant_state, venue_context, coverage_tier"
         ],
-        "n_settled": 0,
+        "n_settled": 2,
         "forward_seasons": [],
         "mean_clv": null,
         "roi": null,
         "win_rate_interval_95": null,
-        "segments": {}
+        "segments": {
+          "format": {
+            "T20": {
+              "n": 0,
+              "brier": null,
+              "log_loss": null,
+              "calibration": {}
+            }
+          },
+          "competition": {
+            "international_t20": {
+              "n": 0,
+              "brier": null,
+              "log_loss": null,
+              "calibration": {}
+            }
+          },
+          "toss_state": {
+            "pre_toss": {
+              "n": 0,
+              "brier": null,
+              "log_loss": null,
+              "calibration": {}
+            }
+          },
+          "forecast_horizon": {
+            "pre_toss": {
+              "n": 0,
+              "brier": null,
+              "log_loss": null,
+              "calibration": {}
+            }
+          },
+          "innings": {
+            "None": {
+              "n": 0,
+              "brier": null,
+              "log_loss": null,
+              "calibration": {}
+            }
+          },
+          "line_bucket": {
+            "None": {
+              "n": 0,
+              "brier": null,
+              "log_loss": null,
+              "calibration": {}
+            }
+          },
+          "rain_dls": {
+            "None": {
+              "n": 0,
+              "brier": null,
+              "log_loss": null,
+              "calibration": {}
+            }
+          },
+          "debutant_state": {
+            "None": {
+              "n": 0,
+              "brier": null,
+              "log_loss": null,
+              "calibration": {}
+            }
+          },
+          "venue_context": {
+            "None": {
+              "n": 0,
+              "brier": null,
+              "log_loss": null,
+              "calibration": {}
+            }
+          },
+          "coverage_tier": {
+            "None": {
+              "n": 0,
+              "brier": null,
+              "log_loss": null,
+              "calibration": {}
+            }
+          }
+        }
       },
       "totals": {
         "passed": false,
