@@ -145,8 +145,8 @@ def release_gate(records: list[dict[str, Any]], min_bets: int = 300) -> dict[str
     missing_segments = [field for field in SEGMENT_FIELDS if not any(row.get(field) is not None for row in settled)]
     if missing_segments:
         reasons.append("missing segment dimensions: " + ", ".join(missing_segments))
-    wins = sum(row.get("profit", 0) > 0 for row in settled)
     profits = [float(row["profit"]) for row in settled if row.get("profit") is not None]
+    wins = sum(profit > 0 for profit in profits)
     return {
         "passed": not reasons,
         "reasons": reasons,
