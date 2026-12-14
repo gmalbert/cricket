@@ -204,7 +204,7 @@ COMPETITIONS = {
     "womens_bbl": Competition(
         "womens_bbl",
         "Women’s Big Bash",
-        "https://cricsheet.org/downloads/wbbl_csv2.zip",
+        "https://cricsheet.org/downloads/wbb_csv2.zip",
         "T20",
         20,
         aliases=("WBBL", "Women's Big Bash"),
@@ -216,7 +216,7 @@ COMPETITIONS = {
     "womens_international_t20": Competition(
         "womens_international_t20",
         "Women’s International T20",
-        "https://cricsheet.org/downloads/wt20s_csv2.zip",
+        "https://cricsheet.org/downloads/t20s_female_csv2.zip",
         "T20",
         20,
         aliases=("WT20I", "Women's T20 internationals"),
