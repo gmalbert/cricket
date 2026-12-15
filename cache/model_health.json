@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T21:09:11.520347+00:00",
-  "source_run_id": "99a40b9e-34fa-41e3-b64d-20558bb95a3c",
+  "generated_at": "2026-12-15T01:04:39.255598+00:00",
+  "source_run_id": "cac452e8-ae66-4de3-a741-6f231dfb23d3",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
@@ -10,22 +10,32 @@
       "INSUFFICIENT_SETTLEMENTS",
       "CALIBRATION_DEGRADED"
     ],
-    "checked_at": "2026-12-13T21:09:07.970947+00:00",
-    "matches": 5,
-    "ledger_rows": 480,
-    "settled_winners": 2,
+    "checked_at": "2026-12-15T01:04:36.929260+00:00",
+    "matches": 1,
+    "ledger_rows": 482,
+    "settled_winners": 6,
     "probability_metrics": {
-      "n": 2,
-      "brier": 0.19822,
-      "log_loss": 0.589031,
+      "n": 6,
+      "brier": 0.399914,
+      "log_loss": 1.071634,
       "calibration": {
-        "reliability": 0.197847,
-        "resolution": 0.0,
-        "uncertainty": 0.0,
+        "reliability": 0.323549,
+        "resolution": 0.166667,
+        "uncertainty": 0.25,
         "bins": [
           {
             "forecast": 0.5552,
             "observed": 1.0,
+            "n": 2
+          },
+          {
+            "forecast": 0.76735,
+            "observed": 0.5,
+            "n": 2
+          },
+          {
+            "forecast": 0.83745,
+            "observed": 0.0,
             "n": 2
           }
         ]
@@ -42,7 +52,7 @@
           "CLV is not positive",
           "missing segment dimensions: innings, line_bucket, rain_dls, debutant_state, venue_context, coverage_tier"
         ],
-        "n_settled": 2,
+        "n_settled": 6,
         "forward_seasons": [],
         "mean_clv": null,
         "roi": null,
@@ -54,10 +64,22 @@
               "brier": null,
               "log_loss": null,
               "calibration": {}
+            },
+            "ODI": {
+              "n": 0,
+              "brier": null,
+              "log_loss": null,
+              "calibration": {}
             }
           },
           "competition": {
             "international_t20": {
+              "n": 0,
+              "brier": null,
+              "log_loss": null,
+              "calibration": {}
+            },
+            "odi_world_cup": {
               "n": 0,
               "brier": null,
               "log_loss": null,
