@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T16:55:34.876259+00:00",
-  "source_run_id": "e5faa086-f600-47e7-aa17-f115ac914444",
+  "generated_at": "2026-12-17T12:41:43.836526+00:00",
+  "source_run_id": "b726c7f1-b790-49bc-9196-a3527beb0b02",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
@@ -63,7 +63,7 @@
         "completed_matches": 5912,
         "team_identity_rate": 1.0,
         "player_identity_rate": 1.0,
-        "last_update": "2026-12-16T16:54:29.144581+00:00",
+        "last_update": "2026-12-17T12:40:46.895186+00:00",
         "ready": true
       },
       "odi_internationals": {
@@ -124,7 +124,7 @@
         "completed_matches": 3250,
         "team_identity_rate": 1.0,
         "player_identity_rate": 1.0,
-        "last_update": "2026-12-16T16:54:40.226099+00:00",
+        "last_update": "2026-12-17T12:40:54.792061+00:00",
         "ready": true
       },
       "big_bash": {
@@ -150,7 +150,7 @@
         "completed_matches": 662,
         "team_identity_rate": 1.0,
         "player_identity_rate": 1.0,
-        "last_update": "2026-12-16T16:54:42.380729+00:00",
+        "last_update": "2026-12-17T12:40:56.344540+00:00",
         "ready": true
       },
       "the_hundred": {
@@ -167,7 +167,7 @@
         "completed_matches": 201,
         "team_identity_rate": 1.0,
         "player_identity_rate": 1.0,
-        "last_update": "2026-12-16T16:54:43.181675+00:00",
+        "last_update": "2026-12-17T12:40:56.954548+00:00",
         "ready": true
       },
       "psl": {
@@ -190,7 +190,7 @@
         "completed_matches": 357,
         "team_identity_rate": 1.0,
         "player_identity_rate": 1.0,
-        "last_update": "2026-12-16T16:54:44.475419+00:00",
+        "last_update": "2026-12-17T12:40:57.928803+00:00",
         "ready": true
       },
       "cpl": {
@@ -215,7 +215,7 @@
         "completed_matches": 445,
         "team_identity_rate": 1.0,
         "player_identity_rate": 1.0,
-        "last_update": "2026-12-16T16:54:46.078356+00:00",
+        "last_update": "2026-12-17T12:40:59.088138+00:00",
         "ready": true
       },
       "t20_world_cup": {
@@ -239,7 +239,7 @@
         "completed_matches": 320,
         "team_identity_rate": 1.0,
         "player_identity_rate": 1.0,
-        "last_update": "2026-12-16T16:54:48.266657+00:00",
+        "last_update": "2026-12-17T12:41:00.835089+00:00",
         "ready": true
       },
       "odi_world_cup": {
@@ -300,7 +300,7 @@
         "completed_matches": 3250,
         "team_identity_rate": 1.0,
         "player_identity_rate": 1.0,
-        "last_update": "2026-12-16T16:54:59.438193+00:00",
+        "last_update": "2026-12-17T12:41:08.806765+00:00",
         "ready": true
       },
       "mlc": {
@@ -315,7 +315,7 @@
         "completed_matches": 109,
         "team_identity_rate": 1.0,
         "player_identity_rate": 1.0,
-        "last_update": "2026-12-16T16:54:59.942962+00:00",
+        "last_update": "2026-12-17T12:41:09.191833+00:00",
         "ready": true
       },
       "lanka_premier_league": {
@@ -332,7 +332,7 @@
         "completed_matches": 143,
         "team_identity_rate": 1.0,
         "player_identity_rate": 1.0,
-        "last_update": "2026-12-16T16:55:00.720055+00:00",
+        "last_update": "2026-12-17T12:41:09.800106+00:00",
         "ready": true
       },
       "test_matches": {
@@ -393,7 +393,7 @@
         "completed_matches": 930,
         "team_identity_rate": 1.0,
         "player_identity_rate": 1.0,
-        "last_update": "2026-12-16T16:55:05.910501+00:00",
+        "last_update": "2026-12-17T12:41:13.675413+00:00",
         "ready": true
       },
       "womens_bbl": {
@@ -416,7 +416,7 @@
         "completed_matches": 562,
         "team_identity_rate": 1.0,
         "player_identity_rate": 1.0,
-        "last_update": "2026-12-16T16:55:07.668426+00:00",
+        "last_update": "2026-12-17T12:41:14.964634+00:00",
         "ready": true
       },
       "womens_international_t20": {
@@ -462,13 +462,13 @@
         "completed_matches": 2256,
         "team_identity_rate": 1.0,
         "player_identity_rate": 1.0,
-        "last_update": "2026-12-16T16:55:15.371662+00:00",
+        "last_update": "2026-12-17T12:41:20.679797+00:00",
         "ready": true
       }
     },
-    "fixtures": 2,
+    "fixtures": 1,
     "odds_events": 4,
-    "predictions_logged": 492,
+    "predictions_logged": 494,
     "abstention_supported": true
   }
 }
