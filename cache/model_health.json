@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T12:41:43.838445+00:00",
-  "source_run_id": "b726c7f1-b790-49bc-9196-a3527beb0b02",
+  "generated_at": "2026-12-18T12:18:19.298975+00:00",
+  "source_run_id": "0188d9de-859b-4a58-86d8-4851d509685a",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
@@ -10,9 +10,9 @@
       "INSUFFICIENT_SETTLEMENTS",
       "CALIBRATION_DEGRADED"
     ],
-    "checked_at": "2026-12-17T12:41:41.766703+00:00",
-    "matches": 1,
-    "ledger_rows": 494,
+    "checked_at": "2026-12-18T12:18:16.644470+00:00",
+    "matches": 5,
+    "ledger_rows": 504,
     "settled_winners": 10,
     "probability_metrics": {
       "n": 10,
