@@ -1,32 +1,17 @@
 {
-  "generated_at": "2026-12-19T11:43:45.294973+00:00",
-  "source_run_id": "4c2bd59b-3d1e-4908-a903-4e8eade49a25",
+  "generated_at": "2026-12-20T11:51:32.410893+00:00",
+  "source_run_id": "bc98f1c7-999b-4cfb-9a20-0a6288dc41dc",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
   "data": {
-    "90446fda-cd46-4b8d-9c0a-053b2eba4ff4": {
-      "text": "Thailand face Singapore at Terdthai Cricket Ground, Bangkok in T20 conditions. The research model gives Thailand a 56% chance. The toss and playing XIs remain important scenario inputs. Weather, role certainty, recent form, and batter-bowler matchups should be checked against the data-coverage badges. Winner betting is disabled and totals remain research-only until the forward-validation release gates pass.",
-      "provider": "deterministic",
-      "model": null
-    },
-    "7ec1b2d7-5ad9-473e-b5a4-8b3614d73a6b": {
+    "6452df27-9085-47ab-951e-4b8ed35b74a9": {
       "text": "Philippines face Singapore at Terdthai Cricket Ground, Bangkok in T20 conditions. The research model gives Philippines a 58% chance. The toss and playing XIs remain important scenario inputs. Weather, role certainty, recent form, and batter-bowler matchups should be checked against the data-coverage badges. Winner betting is disabled and totals remain research-only until the forward-validation release gates pass.",
       "provider": "deterministic",
       "model": null
     },
-    "e296002b-6f10-49ef-a2e2-424797af8565": {
-      "text": "Bahrain face Bhutan at Gelephu International Cricket Ground, Gelephu in T20 conditions. The research model gives Bahrain a 50% chance. The toss and playing XIs remain important scenario inputs. Weather, role certainty, recent form, and batter-bowler matchups should be checked against the data-coverage badges. Winner betting is disabled and totals remain research-only until the forward-validation release gates pass.",
-      "provider": "deterministic",
-      "model": null
-    },
-    "c345a37e-a839-40f5-a96c-2edd0536c302": {
-      "text": "Maldives face Bhutan at Gelephu International Cricket Ground, Gelephu in T20 conditions. The research model gives Maldives a 50% chance. The toss and playing XIs remain important scenario inputs. Weather, role certainty, recent form, and batter-bowler matchups should be checked against the data-coverage badges. Winner betting is disabled and totals remain research-only until the forward-validation release gates pass.",
-      "provider": "deterministic",
-      "model": null
-    },
-    "960526175174f1570e5b4169f617471f": {
-      "text": "India face Sri Lanka at a venue to be confirmed in ODI conditions. The research model gives India a 48% chance. The toss and playing XIs remain important scenario inputs. Weather, role certainty, recent form, and batter-bowler matchups should be checked against the data-coverage badges. Winner betting is disabled and totals remain research-only until the forward-validation release gates pass.",
+    "5a87647a-b9e6-4385-a117-5ee77033f496": {
+      "text": "Thailand face Philippines at Terdthai Cricket Ground, Bangkok in T20 conditions. The research model gives Thailand a 61% chance. The toss and playing XIs remain important scenario inputs. Weather, role certainty, recent form, and batter-bowler matchups should be checked against the data-coverage badges. Winner betting is disabled and totals remain research-only until the forward-validation release gates pass.",
       "provider": "deterministic",
       "model": null
     }

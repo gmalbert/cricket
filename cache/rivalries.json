@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T11:43:43.680384+00:00",
-  "source_run_id": "4c2bd59b-3d1e-4908-a903-4e8eade49a25",
+  "generated_at": "2026-12-20T11:51:30.954300+00:00",
+  "source_run_id": "bc98f1c7-999b-4cfb-9a20-0a6288dc41dc",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
   "data": {
     "schema_version": 1,
-    "generated_at": "2026-12-19T11:43:31.500710+00:00",
+    "generated_at": "2026-12-20T11:51:18.424713+00:00",
     "competition": "ipl_male",
     "source": {
       "provider": "Cricsheet",
