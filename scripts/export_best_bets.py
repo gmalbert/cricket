@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CACHE_DIR = ROOT / "cache"
 VALUE_BETS_PATH = CACHE_DIR / "value_bets.json"
 TODAYS_MATCHES_PATH = CACHE_DIR / "todays_matches.json"
+MARKET_POLICY_PATH = CACHE_DIR / "market_policy.json"
 OUT_PATH = ROOT / "data_files" / "best_bets_today.json"
 
 TIER_MAP = {
@@ -105,16 +106,38 @@ def build_bets(value_bets: list[dict], matches: dict[str, dict]) -> list[dict]:
     return bets
 
 
+def _empty_reason(run_id: str | None) -> str:
+    if run_id and MARKET_POLICY_PATH.exists():
+        with open(MARKET_POLICY_PATH, encoding="utf-8") as f:
+            policy = json.load(f)
+        if isinstance(policy, dict) and policy.get("source_run_id") == run_id:
+            markets = policy.get("data")
+            if isinstance(markets, dict) and markets and all(
+                isinstance(market, dict)
+                and market.get("status") in {"disabled", "research_only", "unavailable"}
+                for market in markets.values()
+            ):
+                return "all_markets_held_by_policy"
+    return "no_publishable_bets"
+
+
 def main() -> None:
     value_bets, value_bets_run_id = load_value_bets()
     matches, matches_run_id = load_todays_matches()
-    if value_bets_run_id and matches_run_id and value_bets_run_id != matches_run_id:
+    same_run = bool(value_bets_run_id and value_bets_run_id == matches_run_id)
+    empty_reason = None
+    if not VALUE_BETS_PATH.exists():
+        empty_reason = "missing_value_bets_cache"
+    elif value_bets_run_id != matches_run_id:
         print(
             "[cricket export] value_bets and todays_matches come from different pipeline runs — "
             "excluding stale bets"
         )
         value_bets = []
+        empty_reason = "cache_run_mismatch"
     bets = build_bets(value_bets, matches)
+    if not bets and empty_reason is None:
+        empty_reason = _empty_reason(value_bets_run_id if same_run else None)
 
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     payload = {
@@ -122,6 +145,8 @@ def main() -> None:
             "sport": "Cricket",
             "generated_at": datetime.now(UTC).isoformat(),
             "model_version": "1.0.0",
+            "source_run_id": value_bets_run_id if same_run else None,
+            "empty_reason": empty_reason,
             "season": str(datetime.now(UTC).year),
         },
         "bets": bets,
