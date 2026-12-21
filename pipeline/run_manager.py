@@ -198,8 +198,8 @@ class PipelineRun:
 
     @staticmethod
     def _should_preserve_existing(output_file: Path) -> bool:
-        """Reject empty prediction outputs when a usable production cache exists."""
-        if output_file.name not in {"todays_matches.json", "player_props.json", "value_bets.json"}:
+        """Preserve prior research predictions, never stale public bets."""
+        if output_file.name not in {"todays_matches.json", "player_props.json"}:
             return False
         try:
             with open(output_file) as f:
