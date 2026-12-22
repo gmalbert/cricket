@@ -1,20 +1,8 @@
 {
-  "generated_at": "2026-12-03T06:42:27.992706+00:00",
-  "source_run_id": "e7735750-6d8e-4f21-aefc-ddfb6058dc00",
+  "generated_at": "2026-12-22T13:45:19.517252+00:00",
+  "source_run_id": "9a91505e-69ae-403b-94ed-72dc203e3145",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
-  "data": [
-    {
-      "match": "South Africa vs Bangladesh",
-      "bet": "South Africa ML",
-      "type": "Match Winner",
-      "model_prob": 0.9993,
-      "implied_prob": 0.8292,
-      "edge": 0.1701,
-      "dk_odds": "-750",
-      "kelly_stake": "20.6%",
-      "tier": "Elite Pick"
-    }
-  ]
+  "data": []
 }

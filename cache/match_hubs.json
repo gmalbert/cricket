@@ -1,203 +1,13 @@
 {
-  "generated_at": "2026-12-21T14:41:37.530709+00:00",
-  "source_run_id": "d357150e-b7af-447a-a449-e281f0b2b150",
+  "generated_at": "2026-12-22T13:45:19.849120+00:00",
+  "source_run_id": "9a91505e-69ae-403b-94ed-72dc203e3145",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
   "data": {
     "schema_version": 1,
-    "generated_at": "2026-12-21T14:41:27.942031+00:00",
+    "generated_at": "2026-12-22T13:45:07.162303+00:00",
     "matches": {
-      "3ea967bb-e850-4e54-a8c7-8cd654e3af1d": {
-        "match": {
-          "match_id": "3ea967bb-e850-4e54-a8c7-8cd654e3af1d",
-          "team1": "Thailand",
-          "team2": "Philippines",
-          "venue": "Terdthai Cricket Ground, Bangkok",
-          "time": "00:00 IST",
-          "status": null,
-          "format": "T20",
-          "competition": "international_t20",
-          "competition_name": "International T20",
-          "lineup_confirmed": false,
-          "forecast_horizon": "pre_toss",
-          "toss_winner": null,
-          "toss_decision": null
-        },
-        "prediction": {
-          "team1_win_prob": 0.6123,
-          "team2_win_prob": 0.3877,
-          "predicted_total": 292,
-          "predicted_first_innings": 151,
-          "toss_scenarios": [
-            {
-              "decision": "bat",
-              "team1_probability": 0.5032,
-              "pitch_degradation": 0.08,
-              "dew_multiplier": 1.0
-            },
-            {
-              "decision": "field",
-              "team1_probability": 0.4968,
-              "pitch_degradation": 0.08,
-              "dew_multiplier": 1.0
-            }
-          ],
-          "winner_market_status": "disabled",
-          "totals_market_status": "research_only"
-        },
-        "market": {
-          "team1_implied_prob": null,
-          "team2_implied_prob": null,
-          "total_line": null
-        },
-        "venue": {
-          "avg_first_innings": 110.4,
-          "chase_win_rate": 0.373
-        },
-        "weather": {
-          "temperature": null,
-          "humidity": null,
-          "dew_flag": null,
-          "windspeed": null
-        },
-        "team_form": {
-          "team1": [
-            {
-              "match_id": 1557562,
-              "date": "2026-11-18",
-              "innings": 2,
-              "opponent": "Bangladesh",
-              "result": "L",
-              "score": 129,
-              "opp_score": 132,
-              "wickets": 5,
-              "powerplay_runs": 38,
-              "death_economy": 9.5
-            },
-            {
-              "match_id": 1557551,
-              "date": "2026-11-15",
-              "innings": 2,
-              "opponent": "Zimbabwe",
-              "result": "L",
-              "score": 82,
-              "opp_score": 110,
-              "wickets": 10,
-              "powerplay_runs": 30,
-              "death_economy": 7.5
-            },
-            {
-              "match_id": 1557549,
-              "date": "2026-11-13",
-              "innings": 2,
-              "opponent": "Pakistan",
-              "result": "L",
-              "score": 156,
-              "opp_score": 180,
-              "wickets": 8,
-              "powerplay_runs": 55,
-              "death_economy": 17.75
-            },
-            {
-              "match_id": 1557546,
-              "date": "2026-11-12",
-              "innings": 1,
-              "opponent": "Netherlands",
-              "result": "L",
-              "score": 136,
-              "opp_score": 137,
-              "wickets": 2,
-              "powerplay_runs": 44,
-              "death_economy": 9.0
-            },
-            {
-              "match_id": 1550475,
-              "date": "2026-09-17",
-              "innings": 1,
-              "opponent": "Pakistan",
-              "result": "L",
-              "score": 91,
-              "opp_score": 92,
-              "wickets": 4,
-              "powerplay_runs": 35,
-              "death_economy": null
-            }
-          ],
-          "team2": [
-            {
-              "match_id": 1536642,
-              "date": "2026-06-09",
-              "innings": 2,
-              "opponent": "United Arab Emirates",
-              "result": "L",
-              "score": 51,
-              "opp_score": 200,
-              "wickets": 10,
-              "powerplay_runs": 28,
-              "death_economy": 11.0
-            },
-            {
-              "match_id": 1536639,
-              "date": "2026-06-07",
-              "innings": 2,
-              "opponent": "Oman",
-              "result": "L",
-              "score": 97,
-              "opp_score": 141,
-              "wickets": 8,
-              "powerplay_runs": 37,
-              "death_economy": 8.75
-            },
-            {
-              "match_id": 1536629,
-              "date": "2026-06-06",
-              "innings": 1,
-              "opponent": "China",
-              "result": "L",
-              "score": 103,
-              "opp_score": 104,
-              "wickets": 6,
-              "powerplay_runs": 19,
-              "death_economy": null
-            },
-            {
-              "match_id": 1536625,
-              "date": "2026-06-04",
-              "innings": 1,
-              "opponent": "Saudi Arabia",
-              "result": "W",
-              "score": 203,
-              "opp_score": 70,
-              "wickets": 5,
-              "powerplay_runs": 51,
-              "death_economy": 3.0
-            },
-            {
-              "match_id": 1513759,
-              "date": "2025-12-17",
-              "innings": 1,
-              "opponent": "Malaysia",
-              "result": "L",
-              "score": 62,
-              "opp_score": 63,
-              "wickets": 9,
-              "powerplay_runs": 24,
-              "death_economy": null
-            }
-          ]
-        },
-        "key_rivalries": [],
-        "top_props": [],
-        "data_status": {
-          "fixtures": "available",
-          "h2h_odds": "unavailable",
-          "totals_odds": "unavailable",
-          "weather": "unavailable",
-          "rivalries": "unavailable",
-          "playing_xi": "unconfirmed"
-        }
-      },
       "ab6cccda16d56d9412b00f4f84dd74ce": {
         "match": {
           "match_id": "ab6cccda16d56d9412b00f4f84dd74ce",
@@ -215,8 +25,8 @@
           "toss_decision": null
         },
         "prediction": {
-          "team1_win_prob": 0.4785,
-          "team2_win_prob": 0.5215,
+          "team1_win_prob": 0.3513,
+          "team2_win_prob": 0.6487,
           "predicted_total": 312,
           "predicted_first_innings": 161,
           "toss_scenarios": [
@@ -237,8 +47,8 @@
           "totals_market_status": "research_only"
         },
         "market": {
-          "team1_implied_prob": 0.7685,
-          "team2_implied_prob": 0.2315,
+          "team1_implied_prob": 0.875,
+          "team2_implied_prob": 0.125,
           "total_line": null
         },
         "venue": {},
