@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T13:25:25.630219+00:00",
-  "source_run_id": "b2fc13c3-cf2d-4814-9c55-e57c11e4e43a",
+  "generated_at": "2026-12-24T13:33:31.312791+00:00",
+  "source_run_id": "8ce6d69b-7b7a-4d23-b7b5-1eef64c38ad5",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
   "data": {
     "schema_version": 1,
-    "generated_at": "2026-12-23T13:25:16.770844+00:00",
+    "generated_at": "2026-12-24T13:33:16.517615+00:00",
     "matches": {
       "25382e26fc54a66b3e71a6079a913381": {
         "match": {
@@ -14,7 +14,7 @@
           "team1": "India",
           "team2": "Sri Lanka",
           "venue": "",
-          "time": "2026-12-24T13:30:00Z",
+          "time": "2026-12-24T13:26:00Z",
           "status": null,
           "format": "T20",
           "competition": "international_t20",
@@ -47,8 +47,8 @@
           "totals_market_status": "research_only"
         },
         "market": {
-          "team1_implied_prob": 0.8108,
-          "team2_implied_prob": 0.1892,
+          "team1_implied_prob": 0.7746,
+          "team2_implied_prob": 0.2254,
           "total_line": null
         },
         "venue": {},
