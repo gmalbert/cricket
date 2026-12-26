@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-25T13:22:47.220951+00:00",
-  "source_run_id": "a457b5a2-9471-4aa6-9347-298f17c0947e",
+  "generated_at": "2026-12-26T12:43:18.297728+00:00",
+  "source_run_id": "cbb71648-ab1f-4b56-ae49-afad3ba0925b",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
   "data": {
-    "timestamp": "2026-12-25T13:22:47.220886+00:00",
-    "run_id": "a457b5a2-9471-4aa6-9347-298f17c0947e",
-    "matches_count": 3,
+    "timestamp": "2026-12-26T12:43:18.297666+00:00",
+    "run_id": "cbb71648-ab1f-4b56-ae49-afad3ba0925b",
+    "matches_count": 1,
     "props_count": 0,
     "value_bets_count": 0,
     "monte_carlo_sims": 0,
     "matchup_bets_analysed": 0,
-    "prediction_log_records": 534,
+    "prediction_log_records": 536,
     "rivalry_records": 3150,
-    "match_hubs_count": 3,
+    "match_hubs_count": 1,
     "advanced_analytics_errors": [],
     "market_policy": {
       "match_winner": {
@@ -64,7 +64,7 @@
     "errors": {},
     "competition_status": {
       "schema_version": 1,
-      "generated_at": "2026-12-25T13:22:38.138410+00:00",
+      "generated_at": "2026-12-26T12:43:02.228409+00:00",
       "competitions": {
         "ipl_male": {
           "competition": "ipl_male",
@@ -87,7 +87,7 @@
           "qualifying_bets": 0,
           "reason": "no_fixtures",
           "status": "no_fixtures",
-          "updated_at": "2026-12-25T13:22:38.138308+00:00"
+          "updated_at": "2026-12-26T12:43:02.228267+00:00"
         },
         "international_t20": {
           "competition": "international_t20",
@@ -95,10 +95,9 @@
           "format": "T20",
           "gender": "male",
           "fixtures_found": true,
-          "fixtures_count": 3,
+          "fixtures_count": 1,
           "provisional_fixtures": 1,
           "fixture_sources": [
-            "cricketdata",
             "odds_api"
           ],
           "odds_found": true,
@@ -158,14 +157,14 @@
             "completed_matches": 5912,
             "team_identity_rate": 1.0,
             "player_identity_rate": 1.0,
-            "last_update": "2026-12-25T13:22:05.502880+00:00",
+            "last_update": "2026-12-26T12:41:46.933120+00:00",
             "ready": true
           },
           "model_ready": false,
           "qualifying_bets": 0,
           "reason": "model_not_ready",
           "status": "model_not_ready",
-          "updated_at": "2026-12-25T13:22:38.138326+00:00"
+          "updated_at": "2026-12-26T12:43:02.228285+00:00"
         },
         "odi_internationals": {
           "competition": "odi_internationals",
@@ -238,14 +237,14 @@
             "completed_matches": 3250,
             "team_identity_rate": 1.0,
             "player_identity_rate": 1.0,
-            "last_update": "2026-12-25T13:22:12.014630+00:00",
+            "last_update": "2026-12-26T12:42:02.664328+00:00",
             "ready": true
           },
           "model_ready": false,
           "qualifying_bets": 0,
           "reason": "no_fixtures",
           "status": "no_fixtures",
-          "updated_at": "2026-12-25T13:22:38.138334+00:00"
+          "updated_at": "2026-12-26T12:43:02.228296+00:00"
         },
         "big_bash": {
           "competition": "big_bash",
@@ -283,14 +282,14 @@
             "completed_matches": 662,
             "team_identity_rate": 1.0,
             "player_identity_rate": 1.0,
-            "last_update": "2026-12-25T13:22:13.317756+00:00",
+            "last_update": "2026-12-26T12:42:05.719915+00:00",
             "ready": true
           },
           "model_ready": false,
           "qualifying_bets": 0,
           "reason": "no_fixtures",
           "status": "no_fixtures",
-          "updated_at": "2026-12-25T13:22:38.138342+00:00"
+          "updated_at": "2026-12-26T12:43:02.228308+00:00"
         },
         "the_hundred": {
           "competition": "the_hundred",
@@ -319,14 +318,14 @@
             "completed_matches": 201,
             "team_identity_rate": 1.0,
             "player_identity_rate": 1.0,
-            "last_update": "2026-12-25T13:22:13.807119+00:00",
+            "last_update": "2026-12-26T12:42:06.854945+00:00",
             "ready": true
           },
           "model_ready": false,
           "qualifying_bets": 0,
           "reason": "no_fixtures",
           "status": "no_fixtures",
-          "updated_at": "2026-12-25T13:22:38.138349+00:00"
+          "updated_at": "2026-12-26T12:43:02.228320+00:00"
         },
         "psl": {
           "competition": "psl",
@@ -361,14 +360,14 @@
             "completed_matches": 357,
             "team_identity_rate": 1.0,
             "player_identity_rate": 1.0,
-            "last_update": "2026-12-25T13:22:14.568334+00:00",
+            "last_update": "2026-12-26T12:42:08.688523+00:00",
             "ready": true
           },
           "model_ready": false,
           "qualifying_bets": 0,
           "reason": "no_fixtures",
           "status": "no_fixtures",
-          "updated_at": "2026-12-25T13:22:38.138355+00:00"
+          "updated_at": "2026-12-26T12:43:02.228329+00:00"
         },
         "cpl": {
           "competition": "cpl",
@@ -405,14 +404,14 @@
             "completed_matches": 445,
             "team_identity_rate": 1.0,
             "player_identity_rate": 1.0,
-            "last_update": "2026-12-25T13:22:15.535316+00:00",
+            "last_update": "2026-12-26T12:42:10.977033+00:00",
             "ready": true
           },
           "model_ready": false,
           "qualifying_bets": 0,
           "reason": "no_fixtures",
           "status": "no_fixtures",
-          "updated_at": "2026-12-25T13:22:38.138361+00:00"
+          "updated_at": "2026-12-26T12:43:02.228340+00:00"
         },
         "t20_world_cup": {
           "competition": "t20_world_cup",
@@ -448,14 +447,14 @@
             "completed_matches": 320,
             "team_identity_rate": 1.0,
             "player_identity_rate": 1.0,
-            "last_update": "2026-12-25T13:22:16.846083+00:00",
+            "last_update": "2026-12-26T12:42:14.138919+00:00",
             "ready": true
           },
           "model_ready": false,
           "qualifying_bets": 0,
           "reason": "no_fixtures",
           "status": "no_fixtures",
-          "updated_at": "2026-12-25T13:22:38.138372+00:00"
+          "updated_at": "2026-12-26T12:43:02.228354+00:00"
         },
         "odi_world_cup": {
           "competition": "odi_world_cup",
@@ -528,14 +527,14 @@
             "completed_matches": 3250,
             "team_identity_rate": 1.0,
             "player_identity_rate": 1.0,
-            "last_update": "2026-12-25T13:22:23.449534+00:00",
+            "last_update": "2026-12-26T12:42:30.059315+00:00",
             "ready": true
           },
           "model_ready": false,
           "qualifying_bets": 0,
           "reason": "no_fixtures",
           "status": "no_fixtures",
-          "updated_at": "2026-12-25T13:22:38.138379+00:00"
+          "updated_at": "2026-12-26T12:43:02.228364+00:00"
         },
         "mlc": {
           "competition": "mlc",
@@ -562,14 +561,14 @@
             "completed_matches": 109,
             "team_identity_rate": 1.0,
             "player_identity_rate": 1.0,
-            "last_update": "2026-12-25T13:22:23.749994+00:00",
+            "last_update": "2026-12-26T12:42:30.758773+00:00",
             "ready": true
           },
           "model_ready": false,
           "qualifying_bets": 0,
           "reason": "no_fixtures",
           "status": "no_fixtures",
-          "updated_at": "2026-12-25T13:22:38.138384+00:00"
+          "updated_at": "2026-12-26T12:43:02.228372+00:00"
         },
         "lanka_premier_league": {
           "competition": "lanka_premier_league",
@@ -598,14 +597,14 @@
             "completed_matches": 143,
             "team_identity_rate": 1.0,
             "player_identity_rate": 1.0,
-            "last_update": "2026-12-25T13:22:24.213990+00:00",
+            "last_update": "2026-12-26T12:42:31.840920+00:00",
             "ready": true
           },
           "model_ready": false,
           "qualifying_bets": 0,
           "reason": "no_fixtures",
           "status": "no_fixtures",
-          "updated_at": "2026-12-25T13:22:38.138389+00:00"
+          "updated_at": "2026-12-26T12:43:02.228380+00:00"
         },
         "test_matches": {
           "competition": "test_matches",
@@ -678,14 +677,14 @@
             "completed_matches": 930,
             "team_identity_rate": 1.0,
             "player_identity_rate": 1.0,
-            "last_update": "2026-12-25T13:22:27.282415+00:00",
+            "last_update": "2026-12-26T12:42:38.787673+00:00",
             "ready": true
           },
           "model_ready": false,
           "qualifying_bets": 0,
           "reason": "no_fixtures",
           "status": "no_fixtures",
-          "updated_at": "2026-12-25T13:22:38.138396+00:00"
+          "updated_at": "2026-12-26T12:43:02.228389+00:00"
         },
         "womens_bbl": {
           "competition": "womens_bbl",
@@ -720,14 +719,14 @@
             "completed_matches": 562,
             "team_identity_rate": 1.0,
             "player_identity_rate": 1.0,
-            "last_update": "2026-12-25T13:22:28.328735+00:00",
+            "last_update": "2026-12-26T12:42:41.292283+00:00",
             "ready": true
           },
           "model_ready": false,
           "qualifying_bets": 0,
           "reason": "no_fixtures",
           "status": "no_fixtures",
-          "updated_at": "2026-12-25T13:22:38.138402+00:00"
+          "updated_at": "2026-12-26T12:43:02.228398+00:00"
         },
         "womens_international_t20": {
           "competition": "womens_international_t20",
@@ -785,14 +784,14 @@
             "completed_matches": 2256,
             "team_identity_rate": 1.0,
             "player_identity_rate": 1.0,
-            "last_update": "2026-12-25T13:22:32.907001+00:00",
+            "last_update": "2026-12-26T12:42:52.402500+00:00",
             "ready": true
           },
           "model_ready": false,
           "qualifying_bets": 0,
           "reason": "no_fixtures",
           "status": "no_fixtures",
-          "updated_at": "2026-12-25T13:22:38.138408+00:00"
+          "updated_at": "2026-12-26T12:43:02.228405+00:00"
         }
       }
     }

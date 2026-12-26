@@ -1,27 +1,26 @@
 {
-  "generated_at": "2026-12-25T13:22:47.204346+00:00",
-  "source_run_id": "a457b5a2-9471-4aa6-9347-298f17c0947e",
+  "generated_at": "2026-12-26T12:43:18.271768+00:00",
+  "source_run_id": "cbb71648-ab1f-4b56-ae49-afad3ba0925b",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
   "data": {
     "status": "DEGRADED",
     "flags": [
-      "INSUFFICIENT_SETTLEMENTS",
       "CALIBRATION_DEGRADED"
     ],
-    "checked_at": "2026-12-25T13:22:45.419301+00:00",
-    "matches": 3,
-    "ledger_rows": 534,
-    "settled_winners": 18,
+    "checked_at": "2026-12-26T12:43:15.812660+00:00",
+    "matches": 1,
+    "ledger_rows": 536,
+    "settled_winners": 20,
     "probability_metrics": {
-      "n": 18,
-      "brier": 0.301523,
-      "log_loss": 0.821997,
+      "n": 20,
+      "brier": 0.286402,
+      "log_loss": 0.788851,
       "calibration": {
-        "reliability": 0.091264,
-        "resolution": 0.041667,
-        "uncertainty": 0.25,
+        "reliability": 0.092487,
+        "resolution": 0.055833,
+        "uncertainty": 0.2475,
         "bins": [
           {
             "forecast": 0.5607800000000001,
@@ -29,9 +28,9 @@
             "n": 10
           },
           {
-            "forecast": 0.6273,
-            "observed": 0.75,
-            "n": 4
+            "forecast": 0.6223,
+            "observed": 0.8333333333333334,
+            "n": 6
           },
           {
             "forecast": 0.76735,
@@ -57,7 +56,7 @@
           "CLV is not positive",
           "missing segment dimensions: innings, line_bucket, rain_dls, debutant_state, venue_context, coverage_tier"
         ],
-        "n_settled": 18,
+        "n_settled": 20,
         "forward_seasons": [],
         "mean_clv": null,
         "roi": null,
