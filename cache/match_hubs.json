@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T12:43:16.757868+00:00",
-  "source_run_id": "cbb71648-ab1f-4b56-ae49-afad3ba0925b",
+  "generated_at": "2026-12-27T12:55:04.057227+00:00",
+  "source_run_id": "3e896d9d-90f4-415c-9a31-415a9b14383e",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
   "data": {
     "schema_version": 1,
-    "generated_at": "2026-12-26T12:43:02.233958+00:00",
+    "generated_at": "2026-12-27T12:54:52.028382+00:00",
     "matches": {
       "aadc2c8c705bde95f9593c1aa63f2001": {
         "match": {
@@ -47,8 +47,8 @@
           "totals_market_status": "research_only"
         },
         "market": {
-          "team1_implied_prob": 0.7944,
-          "team2_implied_prob": 0.2056,
+          "team1_implied_prob": 0.7444,
+          "team2_implied_prob": 0.2556,
           "total_line": null
         },
         "venue": {},
