@@ -1,27 +1,8 @@
 {
-  "generated_at": "2026-12-27T12:55:03.763633+00:00",
-  "source_run_id": "3e896d9d-90f4-415c-9a31-415a9b14383e",
+  "generated_at": "2026-12-28T15:58:37.664696+00:00",
+  "source_run_id": "202b6109-4232-4758-bfb5-db48b7feb4dd",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
-  "data": [
-    {
-      "match_id": "aadc2c8c705bde95f9593c1aa63f2001",
-      "team1": "India",
-      "team2": "Sri Lanka",
-      "venue": "",
-      "city": "",
-      "time": "2026-12-27T13:30:00Z",
-      "scheduled_start": "2026-12-27T13:30:00Z",
-      "status": "Scheduled from DraftKings market",
-      "matchStarted": false,
-      "matchEnded": false,
-      "competition": "international_t20",
-      "competition_name": "International T20",
-      "format": "T20",
-      "gender": "male",
-      "fixture_source": "odds_api",
-      "fixture_status": "provisional"
-    }
-  ]
+  "data": []
 }
