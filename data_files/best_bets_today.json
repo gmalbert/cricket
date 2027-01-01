@@ -1,11 +1,11 @@
 {
   "meta": {
     "sport": "Cricket",
-    "generated_at": "2026-12-31T14:07:38.176325+00:00",
+    "generated_at": "2027-01-01T14:45:45.600176+00:00",
     "model_version": "1.0.0",
-    "source_run_id": "df5853ff-0161-40c0-9ef6-15046a01f85e",
+    "source_run_id": "4a03ce70-9bba-450a-bb0d-6b3fa47d7c05",
     "empty_reason": "all_markets_held_by_policy",
-    "season": "2026"
+    "season": "2027"
   },
   "bets": []
 }
