@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T14:45:43.660554+00:00",
-  "source_run_id": "4a03ce70-9bba-450a-bb0d-6b3fa47d7c05",
+  "generated_at": "2027-01-02T13:18:14.070957+00:00",
+  "source_run_id": "66d590de-a4bc-4f42-81ed-228abf9f6274",
   "source_status": "ready",
   "schema_version": 1,
   "is_mock": false,
@@ -48,7 +48,7 @@
       "edge_team2": 0.5594,
       "dk_odds_team1": -4000,
       "dk_odds_team2": 1100,
-      "odds_timestamp": "2027-01-01T14:44:34Z",
+      "odds_timestamp": "2027-01-02T13:17:41Z",
       "odds_event_id": "b378152d7f6026fced98b49692351227",
       "odds_bookmaker": "draftkings",
       "odds_market": "h2h",
